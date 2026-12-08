@@ -1,0 +1,26 @@
+DirtClodHat { keyword_tooltips.overwrite { HealthRegenUp 2 FragileDuringElement 1 BrittleDuringElement 1 Fragile 1 Brittle 1 } }
+DirtClodMask { keyword_tooltips.overwrite { HealthRegenUp 2 FragileDuringElement 1 BrittleDuringElement 1 Fragile 1 Brittle 1 } }
+DirtClodNeck { keyword_tooltips.overwrite { HealthRegenUp 2 FragileDuringElement 1 BrittleDuringElement 1 Fragile 1 Brittle 1 } }
+SludgeHat { keyword_tooltips.overwrite { shield 1 Cursed 1 } }
+SludgeMask { keyword_tooltips.overwrite { shield 1 Cursed 1 } }
+SludgeNeck { keyword_tooltips.overwrite { shield 1 Cursed 1 } }
+CardboardHat { keyword_tooltips.overwrite { shield 2 Flammable 1 Fragile 1 BrittleDuringElement 1 Brittle 1 } }
+CardboardMask { keyword_tooltips.overwrite { shield 2 Flammable 1 Fragile 1 BrittleDuringElement 1 Brittle 1 } }
+CardboardArmor { keyword_tooltips.overwrite { shield 2 Flammable 1 Fragile 1 BrittleDuringElement 1 Brittle 1 } }
+FlyHat { keyword_tooltips.overwrite { Cursed 1 } }
+FlyMask { keyword_tooltips.overwrite { Cursed 1 } }
+FlyNeck { keyword_tooltips.overwrite { Cursed 1 } }
+CrimsonMask_Cursed { keyword_tooltips.overwrite { DamageUp 1 DamageUp 1 Cursed 1 } }
+RedCap_Cursed { keyword_tooltips.overwrite { DamageUp 1 DamageUp 1 Cursed 1 } }
+PoundOfFlesh_Cursed { keyword_tooltips.overwrite { DamageUp 1 DamageUp 1 Cursed 1 } }
+FecalMask_Cursed { keyword_tooltips.overwrite { PoisonThorns 1 Cursed 1 } }
+FecalHood_Cursed { keyword_tooltips.overwrite { PoisonThorns 1 Cursed 1 } }
+FecalNecklace_Cursed { keyword_tooltips.overwrite { PoisonThorns 1 Cursed 1 } }
+SpaceBoosters { keyword_tooltips.overwrite { Metal 1 AbilityTooltip BasicJump } }
+MiniMoon { keyword_tooltips.overwrite { AbilityTooltip head_MiniMoonArmorAsteroid } }
+TinfoilHat { keyword_tooltips.overwrite { shield 2 Metal 1 Charmed 1 Madness 1 } }
+HeadBrand { keyword_tooltips.overwrite { AbilityTooltip head_HeadBrandJump } }
+IronJaw { keyword_tooltips.overwrite { shield 3 Metal 1 Leech 1 } }
+RadioactiveHat { keyword_tooltips.overwrite { shield 2 Metal 1 DepressionAura 1 AllStatsUp -1 } }
+RadioactiveMask { keyword_tooltips.overwrite { shield 2 Metal 1 DepressionAura 1 AllStatsUp -1 } }
+RadioactiveNecklace { keyword_tooltips.overwrite { shield 2 Metal 1 DepressionAura 1 AllStatsUp -1 } }

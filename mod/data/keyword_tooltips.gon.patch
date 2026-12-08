@@ -1,0 +1,22 @@
+// Box texts for keywords the game hides with tooltip_stackless none. Grey boxes only ever show the stackless text.
+StrengthUp { tooltip_stackless_pos "MOD_KEYWORD_STRUP_BOX" tooltip_stackless_neg "MOD_KEYWORD_STRDOWN_BOX" }
+DexterityUp { tooltip_stackless_pos "MOD_KEYWORD_DEXUP_BOX" tooltip_stackless_neg "MOD_KEYWORD_DEXDOWN_BOX" }
+ConstitutionUp { tooltip_stackless_pos "MOD_KEYWORD_CONUP_BOX" tooltip_stackless_neg "MOD_KEYWORD_CONDOWN_BOX" }
+IntelligenceUp { tooltip_stackless_pos "MOD_KEYWORD_INTUP_BOX" tooltip_stackless_neg "MOD_KEYWORD_INTDOWN_BOX" }
+CharismaUp { tooltip_stackless_pos "MOD_KEYWORD_CHAUP_BOX" tooltip_stackless_neg "MOD_KEYWORD_CHADOWN_BOX" }
+SpeedUp { tooltip_stackless_pos "MOD_KEYWORD_SPDUP_BOX" tooltip_stackless_neg "MOD_KEYWORD_SPWDDOWN_BOX" }
+LuckUp { tooltip_stackless_pos "MOD_KEYWORD_LCKUP_BOX" tooltip_stackless_neg "MOD_KEYWORD_LCKDOWN_BOX" }
+AllStatsUp { tooltip_stackless_pos "MOD_KEYWORD_ALLSTATSUP_BOX" tooltip_stackless_neg "MOD_KEYWORD_ALLSTATSDOWN_BOX" }
+CritChanceUp { tooltip_stackless "MOD_KEYWORD_CRITCHANCEUP_BOX" }
+DodgeChance_Status { tooltip_stackless "MOD_KEYWORD_DODGECHANCE_BOX" }
+ExtraBasicAttacks_Status { tooltip_stackless "MOD_KEYWORD_EXTRABASICATTACKS_BOX" }
+ExtraBasicMoves_Status { tooltip_stackless "MOD_KEYWORD_EXTRABASICMOVES_BOX" }
+HeavierHits { tooltip_stackless "MOD_KEYWORD_HEAVIERHITS_BOX" }
+HeavyHits { tooltip_stackless "MOD_KEYWORD_HEAVYHITS_BOX" }
+LateBloomer { tooltip_stackless "MOD_KEYWORD_LATEBLOOMER_BOX" }
+MissChance { tooltip_stackless "MOD_KEYWORD_MISSCHANCE_BOX" }
+TempInjuryImmunity { tooltip_stackless "MOD_KEYWORD_TEMPINJURYIMMUNITY_BOX" }
+Ammo { tooltip_stackless "KEYWORD_AMMO_DESC_STACKLESS" }
+Bloodzerked { tooltip_stackless "KEYWORD_BLOODZERK_DESC" }
+EventBounty { tooltip_stackless "KEYWORD_EVENTBOUNTY_DESC" }
+SleepParalysis { tooltip_stackless "KEYWORD_SLEEPPAR_DESC" }

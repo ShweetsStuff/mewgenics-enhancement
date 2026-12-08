@@ -1,0 +1,8 @@
+ChargeUp { 1 { keyword_tooltips.overwrite { FreeSpell 1 SpellDamageUp 1 } } }
+IceArmor { 1 { keyword_tooltips.overwrite { Slow 2 Freeze 1 Brace 1 } } }
+Resonance { 1 { keyword_tooltips.overwrite { TempSpellDamageUp 1 TempDamageUp 1 } } }
+LightningArmor { 1 { keyword_tooltips.overwrite { Charge 1 } } 2 { keyword_tooltips.overwrite { Charge 1 } } }
+LightUpTheStage { 1 { keyword_tooltips.overwrite { RandomMagicMissile 2 KineticSpikes 1 } } }
+Five { 1 { keyword_tooltips.overwrite { Shield 5 KineticSpikes 1 DamageUp 1 } } }
+Two { 1 { keyword_tooltips.overwrite { Quivered 1 Quivered 1 MoveQuivered 1 } } }
+Four { 1 { keyword_tooltips.overwrite { IntelligenceUp 1 SpellDamageUp 1 KineticSpikes 1 } } }

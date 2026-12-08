@@ -1,0 +1,6 @@
+OneWithNothing { 1 { keyword_tooltips.overwrite { AbilityTooltip SlitWrists } } }
+OffloadPain { 1 { keyword_tooltips.overwrite { Thorns 1 } } }
+NumbingLeeches { 1 { keyword_tooltips.overwrite { ManaLeeches 1 } } }
+Torpor { 1 { keyword_tooltips.overwrite { AbilityTooltip Haunt Fear 1 AbilityTooltip Spook } } }
+Superstition { 1 { keyword_tooltips.overwrite { LuckUp -1 LuckUp -1 Fear 1 } } }
+ImmortalLeeches { 1 { keyword_tooltips.overwrite { Leeches 1 } } }

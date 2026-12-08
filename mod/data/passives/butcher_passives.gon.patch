@@ -1,0 +1,10 @@
+Glutton { 1 { keyword_tooltips.overwrite { Trample 1 } } }
+Hooked { 1 { keyword_tooltips.overwrite { Cleave 1 } } }
+Stompy { 1 { keyword_tooltips.overwrite { Trample 3 Cleave 1 MoveQuivered 1 } } }
+PainGain { 1 { keyword_tooltips.overwrite { TempDamageUp 2 DamageUp 1 } } }
+WideSwing { 1 { keyword_tooltips.overwrite { AbilityTooltip BasicButcherMeleeWideSpin Cleave 1 AbilityTooltip BasicButcherMeleeWideDoubleSpin } } }
+HeaveHook { 1 { keyword_tooltips.overwrite { Trample 1 } } 2 { keyword_tooltips.overwrite { Trample 1 } } }
+LordOfTheFlies { 1 { keyword_tooltips.overwrite { CharmAllFlies 1 FlyDamageIncrease 1 Charmed 1 DamageUp 1 } } 2 { keyword_tooltips.overwrite { CharmAllFlies 1 FlyDamageIncrease 4 Charmed 1 DamageUp 1 } } }
+BowlingBall { 1 { keyword_tooltips.overwrite { AbilityTooltip Bowl AbilityTooltip Bowl2 } } }
+Testy { 1 { keyword_tooltips.overwrite { TempMovement 1 MovementUp 1 } } }
+Indigestion { 1 { keyword_tooltips.overwrite { Poison 1 Burn 1 } } 2 { keyword_tooltips.overwrite { Poison 1 Burn 1 } } }

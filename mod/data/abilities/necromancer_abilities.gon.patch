@@ -1,0 +1,7 @@
+SoulTransfer2 { keyword_tooltips.overwrite { ConstitutionUp 1 PermanentCharm 1 ConstitutionUp -1 Charmed 1 } }
+CoffinFlop { keyword_tooltips.overwrite { Madness 1 } }
+CoffinFlop2 { keyword_tooltips.overwrite { Madness 1 } }
+DonateBlood { keyword_tooltips.overwrite { AllStatsUp 1 } }
+DonateBlood2 { keyword_tooltips.overwrite { AllStatsUp 1 } }
+Feed { keyword_tooltips.overwrite { Leeches 1 } }
+Feed2 { keyword_tooltips.overwrite { Leeches 1 } }

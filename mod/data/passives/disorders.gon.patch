@@ -1,0 +1,18 @@
+Rabies { keyword_tooltips.overwrite { PermanentMadness 1 AbilityTooltip BasicMelee Madness 1 } }
+Depression { keyword_tooltips.overwrite { DepressionAura 2 AllStatsUp -1 } }
+Dysentery { keyword_tooltips.overwrite { Burn 1 } }
+FrozenKnee { keyword_tooltips.overwrite { AbilityTooltip BasicDashAttackMove } }
+Psychosis { keyword_tooltips.overwrite { PermanentMadness 1 Madness 1 } }
+ExplosiveGas { keyword_tooltips.overwrite { TempInitiativeChange -999 Poison 1 } }
+Narcolepsy { keyword_tooltips.overwrite { Sleep 1 } }
+Paranoia { keyword_tooltips.overwrite { Fear 1 } }
+EatingDisorder { keyword_tooltips.overwrite { Confusion 1 } }
+Gastritis { keyword_tooltips.overwrite { Poison 1 } }
+Incontinence { keyword_tooltips.overwrite { AbilityTooltip PissYourself } }
+SleepParalysis { keyword_tooltips.overwrite { Sleep 1 AbilityTooltip Rest } }
+CrohnsDisease { keyword_tooltips.overwrite { Poison 1 } }
+BirdFlu { keyword_tooltips.overwrite { AbilityTooltip MockingbirdForm } }
+Lycanthropy { keyword_tooltips.overwrite { AbilityTooltip TigerForm } }
+SpontaneousCombustion { keyword_tooltips.overwrite { Burn 1 } }
+Gargantuan { keyword_tooltips.overwrite { PermanentImmobile 1 Immobile 1 } }
+DarkOne { keyword_tooltips.overwrite { AllStatsUp 1 Leech 1 } }

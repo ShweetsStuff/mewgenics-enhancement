@@ -1,0 +1,2 @@
+Extend { keyword_tooltips.overwrite { TempRangeUp 3 RangeUp 1 } }
+Extend2 { keyword_tooltips.overwrite { TempRangeUp 20 RangeUp 1 } }

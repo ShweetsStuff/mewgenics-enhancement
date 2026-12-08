@@ -1,0 +1,7 @@
+FullPower { 1 { keyword_tooltips.overwrite { AbilityTooltip GrowHead } } }
+RealityShatter { 1 { keyword_tooltips.overwrite { Bleed 1 } } }
+MindTempest { 1 { keyword_tooltips.overwrite { AllStatsUp 1 SpellDamageUp 1 ReduceManaCost 1 } } }
+Overflow { 1 { keyword_tooltips.overwrite { Brace 2 Flying 1 AbilityTooltip Teleport } } 2 { keyword_tooltips.overwrite { Brace 3 Flying 1 AbilityTooltip Teleport } } }
+PsionicRepel { 1 { keyword_tooltips.overwrite { Immobile 1 } } }
+Twiddle { 1 { keyword_tooltips.overwrite { Quivered 1 } } }
+EldritchVisage { 1 { keyword_tooltips.overwrite { MagicWeakness 1 Marked 1 } } 2 { keyword_tooltips.overwrite { MagicWeakness 1 Marked 1 } } }

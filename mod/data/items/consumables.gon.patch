@@ -1,0 +1,12 @@
+Kidney { keyword_tooltips.overwrite { HealthRegenUp 1 } }
+RottenMeat { keyword_tooltips.overwrite { Poison 1 AbilityTooltip BasicPuke } }
+Mushrooms { keyword_tooltips.overwrite { AllStatsUp 1 } }
+Star { keyword_tooltips.overwrite { Trample 1 Thorns 1 } }
+StemCells { keyword_tooltips.overwrite { HealthRegenUp 1 } }
+WitchsEye { keyword_tooltips.overwrite { BackflipWhenTargeted 1 } }
+ForbiddenFruit { keyword_tooltips.overwrite { AllStatsUp 1 } }
+PCP { keyword_tooltips.overwrite { Madness 1 DamageUp 1 } }
+BigToe { keyword_tooltips.overwrite { HealthRegenUp 1 } }
+DeadHummingbird { keyword_tooltips.overwrite { DodgeChance_Status 1 } }
+RedPill { keyword_tooltips.overwrite { PassiveTooltip Chungus } }
+MissingNipple { keyword_tooltips.overwrite { HealthRegenUp 1 } }

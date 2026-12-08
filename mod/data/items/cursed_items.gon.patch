@@ -1,0 +1,18 @@
+AlluringDoodie { keyword_tooltips.overwrite { Poison 1 Cursed 1 } }
+ChildSkull { keyword_tooltips.overwrite { shield 5 AbilityTooltip IsaacBasicAttack Cursed 1 } }
+PawShards { keyword_tooltips.overwrite { Bleed 1 Bleed 1 Cursed 1 } }
+Splinters { keyword_tooltips.overwrite { Cursed 1 } }
+FaceShards { keyword_tooltips.overwrite { Thorns 2 Bleed 1 Cursed 1 } }
+BadSplinters { keyword_tooltips.overwrite { Thorns 2 Cursed 1 } }
+CursedHairball { keyword_tooltips.overwrite { Poison 1 Poison 2 Cursed 1 } }
+MarkOfTheBeast { keyword_tooltips.overwrite { DamageUp 6 Cursed 1 } }
+PutridPile { keyword_tooltips.overwrite { Poison 1 Cursed 1 } }
+VibratingMeteorite { keyword_tooltips.overwrite { Cursed 1 } }
+CursedRock { keyword_tooltips.overwrite { shield 6 Cursed 1 } }
+Clam { keyword_tooltips.overwrite { Cursed 1 } }
+BirdPoopHat { keyword_tooltips.overwrite { Cursed 1 } }
+Callus { keyword_tooltips.overwrite { shield 1 Cursed 1 } }
+SlagTight { keyword_tooltips.overwrite { shield 5 Brace 1 Bruise 1 Cursed 1 } }
+MetalRod { keyword_tooltips.overwrite { Stun 1 Cursed 1 } }
+BigToeCursed { keyword_tooltips.overwrite { Madness 1 Cursed 1 } }
+GoldenIdol { keyword_tooltips.overwrite { Cursed 1 } }

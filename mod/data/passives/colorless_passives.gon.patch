@@ -1,0 +1,16 @@
+SelfAssured { 1 { keyword_tooltips.overwrite { AllStatsUp 1 } } }
+DeathProof { 1 { keyword_tooltips.overwrite { AllStatsUp 1 } } }
+Leader { 1 { keyword_tooltips.overwrite { BoostDamageAura 1 DamageUp 1 RangeUp 1 } } 2 { keyword_tooltips.overwrite { BoostDamageGlobalAura 1 DamageUp 1 RangeUp 1 } } }
+Mange { 1 { keyword_tooltips.overwrite { Poison 1 Bleed 1 Bruise 1 Weakness 1 Leeches 1 } } }
+DirtyClaws { 1 { keyword_tooltips.overwrite { Poison 1 Bleed 1 } } }
+LateBloomer { 1 { keyword_tooltips.overwrite { LateBloomer 1 AllStatsUp 1 } } 2 { keyword_tooltips.overwrite { LateBloomer 1 AllStatsUp 1 } } }
+Study { 1 { keyword_tooltips.overwrite { Marked 1 } } 2 { keyword_tooltips.overwrite { Marked 1 } } }
+Pulp { 1 { keyword_tooltips.overwrite { DamageUp 1 } } }
+DeathBoon { 1 { keyword_tooltips.overwrite { AllStatsUp 1 } } 2 { keyword_tooltips.overwrite { AllStatsUp 1 } } }
+Untouched { 1 { keyword_tooltips.overwrite { CritChanceUp 1 AllStatsUp 1 } } 2 { keyword_tooltips.overwrite { CritChanceUp 1 AllStatsUp 1 } } }
+Daunt { 1 { keyword_tooltips.overwrite { Fear 1 } } }
+Gassy { 1 { keyword_tooltips.overwrite { AbilityTooltip Gassy_AssBlast2 } } 2 { keyword_tooltips.overwrite { AbilityTooltip Gassy_AssBlast2 } } }
+Wiggly { 1 { keyword_tooltips.overwrite { CritChanceUp 1 } } }
+StrengthInNumbers { 1 { keyword_tooltips.overwrite { DamageUp 1 } } 2 { keyword_tooltips.overwrite { DamageUp 1 } } }
+FirstImpression { 1 { keyword_tooltips.overwrite { Quivered 1 MoveQuivered 1 } } }
+OneEighty { 1 { keyword_tooltips.overwrite { Confusion 1 } } }

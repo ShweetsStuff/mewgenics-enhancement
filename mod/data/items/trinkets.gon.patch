@@ -1,0 +1,17 @@
+WaterBottle_Empty { keyword_tooltips.overwrite { Confusion 1 } }
+ElectricCoin { keyword_tooltips.overwrite { Slow 1 } }
+RageJuice { keyword_tooltips.overwrite { Brace 1 Madness 1 } }
+Spring { keyword_tooltips.overwrite { AbilityTooltip BasicJump } }
+CarvingKnife { keyword_tooltips.overwrite { Cleave 1 } }
+CursedStickman { keyword_tooltips.overwrite { Madness 1 AllStatsUp 1 Cursed 1 } }
+Glue { keyword_tooltips.overwrite { Confusion 1 DodgeChance_Status 1 } }
+GorgonsEye { keyword_tooltips.overwrite { Petrify 1 } }
+EnchantingPoop_Cursed { keyword_tooltips.overwrite { Cursed 1 } }
+Steroids { keyword_tooltips.overwrite { Madness 1 } }
+FriendshipBracelet { keyword_tooltips.overwrite { Charmed 1 } }
+BallOfYarn { keyword_tooltips.overwrite { AllStatsUp 1 } }
+BloodyRazor { keyword_tooltips.overwrite { DamageUp 1 SpellDamageUp 1 } }
+DybbuksRib { keyword_tooltips.overwrite { Charmed 1 } }
+PentagramSigil { keyword_tooltips.overwrite { Cursed 1 } }
+LuciferSigil { keyword_tooltips.overwrite { Cursed 1 } }
+HexagramSigil { keyword_tooltips.overwrite { SpellDamageUp 3 Cursed 1 } }

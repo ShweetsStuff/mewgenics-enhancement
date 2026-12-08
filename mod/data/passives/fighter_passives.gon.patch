@@ -1,0 +1,6 @@
+FasterWhenHit { 1 { keyword_tooltips.overwrite { SpeedUp 2 DodgeChance_Status 1 } } 2 { keyword_tooltips.overwrite { SpeedUp 2 DodgeChance_Status 1 } } }
+Vengeful { 1 { keyword_tooltips.overwrite { Marked 1 } } }
+FightMe { 1 { keyword_tooltips.overwrite { StrengthForEachNeighboringEnemy 2 BraceForEachNeighboringEnemy 1 Brace 1 } } 2 { keyword_tooltips.overwrite { StrengthForEachNeighboringEnemy 3 BraceForEachNeighboringEnemy 2 Brace 1 } } }
+Boned { 1 { keyword_tooltips.overwrite { AbilityTooltip FighterBonusThrow } } }
+ReflexPunch { 1 { keyword_tooltips.overwrite { Bruise 1 } } 2 { keyword_tooltips.overwrite { Bruise 1 } } }
+Recoil { 1 { keyword_tooltips.overwrite { Shield 2 AllStatsUp 1 } } }

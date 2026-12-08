@@ -1,0 +1,3 @@
+AstroTaser { keyword_tooltips.overwrite { Stun 1 } }
+OddRemote_Enemy { keyword_tooltips.overwrite { AbilityTooltip Shockwave AbilityTooltip Ping AbilityTooltip Telefrag AbilityTooltip Stasis AbilityTooltip Reduce AbilityTooltip Zealot } }
+CaveCatClub { keyword_tooltips.overwrite { Stun 1 } }

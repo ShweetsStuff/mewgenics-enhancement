@@ -1,0 +1,8 @@
+HappyHelmet { keyword_tooltips.overwrite { shield 10 Fragile 1 PassiveTooltip Psychosis } }
+BlackCandle { keyword_tooltips.overwrite { shield 1 Cursed 1 } }
+BrainInAJar { keyword_tooltips.overwrite { FreeSpell 1 Cursed 1 } }
+KingsCrown { keyword_tooltips.overwrite { Metal 1 AlphaCat 1 AlphaAllStatsUp 1 AllStatsUp 1 } }
+EmoWig { keyword_tooltips.overwrite { DepressionAura 2 AllStatsUp -1 TempDamageUp 1 } }
+Asteroid { keyword_tooltips.overwrite { shield 4 Burn 1 } }
+SabertoothTigerPelt { keyword_tooltips.overwrite { DamageUp 1 } }
+HitlersToupe { keyword_tooltips.overwrite { PermanentMadness 1 Madness 1 } }

@@ -1,0 +1,4 @@
+BroodMother { 1 { keyword_tooltips.overwrite { DamageUp 2 DamageUp 2 Poison 1 } } }
+Traps { 1 { keyword_tooltips.overwrite { DexterityUp 2 Quivered 1 } } }
+CatchProjectiles { 1 { keyword_tooltips.overwrite { Quivered 1 AllStatsUp 1 } } }
+ThrillOfTheHunt { 1 { keyword_tooltips.overwrite { HealthRegenUp 1 } } 2 { keyword_tooltips.overwrite { HealthRegenUp 1 } } }

@@ -1,0 +1,8 @@
+BarkSkin { 1 { keyword_tooltips.overwrite { Brace 1 Brace 1 Thorns 1 } } }
+GoodVibrations { 1 { keyword_tooltips.overwrite { HealthRegenUp 1 } } 2 { keyword_tooltips.overwrite { HealthRegenUp 1 } } }
+LikeAFish { 1 { keyword_tooltips.overwrite { NonStackingDivineShield 1 NonStackingDivineShield 1 HealthRegenUp 1 } } }
+WildStyle { 1 { keyword_tooltips.overwrite { AllStatsUp 1 } } }
+FlowerPower { 1 { keyword_tooltips.overwrite { Brace 1 } } 2 { keyword_tooltips.overwrite { Brace 1 } } }
+SuicideSquad { 1 { keyword_tooltips.overwrite { AbilityTooltip FamiliarSelfDestruct AbilityTooltip FamiliarSelfDestruct2 } } }
+RapGod { 1 { keyword_tooltips.overwrite { TempSpeedUp 4 TempSpeedUp 4 Confusion 1 } } }
+Animalistic { 1 { keyword_tooltips.overwrite { DamageUp 2 DamageUp 1 Quivered 1 } } }

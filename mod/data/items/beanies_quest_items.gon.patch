@@ -1,0 +1,6 @@
+PersuasionDevice_Fixed { keyword_tooltips.overwrite { Charmed 1 } }
+FartFace_Fixed { keyword_tooltips.overwrite { Poison 1 } }
+SpiderInjector_Fixed { keyword_tooltips.overwrite { SpiderInfested 1 } }
+AirHorn_Fixed { keyword_tooltips.overwrite { Madness 1 } }
+BubbleBoy_Fixed { keyword_tooltips.overwrite { Confusion 1 } }
+UltraVision3000_Fixed { keyword_tooltips.overwrite { Marked 1 Cursed 1 } }

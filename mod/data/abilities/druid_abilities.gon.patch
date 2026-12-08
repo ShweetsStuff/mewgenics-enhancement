@@ -1,0 +1,5 @@
+SummonBear2 { keyword_tooltips.overwrite { AbilityTooltip BearFurySwipes } }
+SummonCatepillar { keyword_tooltips.overwrite { AllStatsUp 1 } }
+TreeForm { keyword_tooltips.overwrite { AbilityTooltip Timber Trample 3 AbilityTooltip Synthesize Charge 2 IntelligenceUp -2 PermanentImmobile 1 Brace 2 Shield 5 Immobile 1 } }
+TreeForm2 { keyword_tooltips.overwrite { AbilityTooltip Timber Trample 3 AbilityTooltip Synthesize2 Charge 2 IntelligenceUp -2 PermanentImmobile 1 Brace 4 Shield 5 Immobile 1 } }
+ControlPlants2 { keyword_tooltips.overwrite { Poison 1 } }

@@ -1,0 +1,74 @@
+GlassShard { keyword_tooltips.overwrite { Bleed 1 } }
+TinkererGlassShard { keyword_tooltips.overwrite { Bleed 1 } }
+Pipe { keyword_tooltips.overwrite { Stun 1 } }
+Whetstone { keyword_tooltips.overwrite { DamageUp 1 } }
+Hairspray { keyword_tooltips.overwrite { Burn 1 } }
+Lighter { keyword_tooltips.overwrite { Burn 1 } }
+Battery { keyword_tooltips.overwrite { Stun 1 } }
+TinkererBattery { keyword_tooltips.overwrite { Stun 1 } }
+IceCubes { keyword_tooltips.overwrite { Freeze 1 } }
+DryIce { keyword_tooltips.overwrite { Slow 1 } }
+RubberFist { keyword_tooltips.overwrite { Confusion 1 } }
+BarbedPaw { keyword_tooltips.overwrite { Thorns 1 Bleed 1 } }
+Garbage { keyword_tooltips.overwrite { Poison 1 } }
+Spitball { keyword_tooltips.overwrite { Slow 1 } }
+Log { keyword_tooltips.overwrite { Bruise 1 } }
+TinkererLog { keyword_tooltips.overwrite { Bruise 1 } }
+Taser { keyword_tooltips.overwrite { Stun 1 } }
+TinkererTaser { keyword_tooltips.overwrite { Stun 1 } }
+Crossbow { keyword_tooltips.overwrite { Bleed 1 } }
+TinkererCrossbow { keyword_tooltips.overwrite { Bleed 1 } }
+BucketOfAcid { keyword_tooltips.overwrite { Burn 1 Bruise 1 Slow 1 Stun 1 Poison 1 Bleed 1 Weakness 1 Blind 1 Charmed 1 Fear 1 Confusion 1 } }
+StunGun { keyword_tooltips.overwrite { Stun 1 } }
+SlingShot { keyword_tooltips.overwrite { Blind 1 } }
+TinkererSlingShot { keyword_tooltips.overwrite { Blind 1 } }
+BagOfRocks { keyword_tooltips.overwrite { Bruise 1 } }
+NailGun { keyword_tooltips.overwrite { Thorns 1 } }
+SawBlades { keyword_tooltips.overwrite { Bleed 1 } }
+ButterflyKnife { keyword_tooltips.overwrite { Bleed 1 } }
+RustyRazor { keyword_tooltips.overwrite { Bleed 1 Poison 1 } }
+Bricks { keyword_tooltips.overwrite { Stun 1 } }
+Blackjack { keyword_tooltips.overwrite { Stun 1 } }
+CrispPaper { keyword_tooltips.overwrite { Bleed 1 Burn 1 } }
+PurpleMushroom { keyword_tooltips.overwrite { Confusion 1 } }
+BlackMushroom { keyword_tooltips.overwrite { Weakness 1 } }
+RedMushroom { keyword_tooltips.overwrite { Charmed 1 } }
+PoisonVial { keyword_tooltips.overwrite { Poison 1 } }
+CreepyPhoto { keyword_tooltips.overwrite { Fear 1 } }
+FingerBone { keyword_tooltips.overwrite { Immobile 1 } }
+StaffOfFlame { keyword_tooltips.overwrite { Burn 1 } }
+LacedNeedle { keyword_tooltips.overwrite { Poison 1 } }
+InfinityArrow { keyword_tooltips.overwrite { NextAttackBonusRange 1 } }
+ButchersCleaver { keyword_tooltips.overwrite { Cleave 1 } }
+Chainsaw { keyword_tooltips.overwrite { Thorns 2 Cleave 1 } }
+MeatCleaver { keyword_tooltips.overwrite { Cleave 1 } }
+BagOfGlitter { keyword_tooltips.overwrite { Blind 1 } }
+MiniNuke { keyword_tooltips.overwrite { Poison 1 } }
+Kandarian { keyword_tooltips.overwrite { Bleed 1 } }
+PuzzleBox { keyword_tooltips.overwrite { Bleed 1 } }
+FireFlower { keyword_tooltips.overwrite { Burn 1 } }
+Bible { keyword_tooltips.overwrite { Fear 1 } }
+SlagMight { keyword_tooltips.overwrite { Bruise 1 } }
+MelonBaller { keyword_tooltips.overwrite { Blind 1 } }
+Jitte { keyword_tooltips.overwrite { Weakness 1 } }
+MysteriousBone { keyword_tooltips.overwrite { Charmed 1 } }
+UraniumRod { keyword_tooltips.overwrite { Poison 1 Weakness 1 } }
+USAShield { keyword_tooltips.overwrite { Brace 2 Stun 1 } }
+TeslaCannon { keyword_tooltips.overwrite { Stun 1 } }
+BloodyButterflyKnife { keyword_tooltips.overwrite { Leech 1 Bleed 1 } }
+MeatSlugger { keyword_tooltips.overwrite { Bruise 1 } }
+BloodyMeatHook { keyword_tooltips.overwrite { Cleave 1 Bleed 1 } }
+HarpysClaw { keyword_tooltips.overwrite { Bleed 1 Poison 1 Confusion 1 Slow 1 Weakness 1 } }
+Spinnerets { keyword_tooltips.overwrite { Webbed 1 } }
+Fate { keyword_tooltips.overwrite { Stun 1 } }
+MammothTusk { keyword_tooltips.overwrite { Bruise 1 Confusion 1 Drowsy 1 } }
+BookOfBelial { keyword_tooltips.overwrite { DamageUp 1 } }
+DemonCore { keyword_tooltips.overwrite { Poison 5 AllStatsUp -2 Doomed 1 Drowsy 1 } }
+TinasLarynx { keyword_tooltips.overwrite { Fear 1 } }
+StevensShotgun { keyword_tooltips.overwrite { Confusion 1 } }
+StevensBagofRocks { keyword_tooltips.overwrite { Bruise 1 } }
+StevensBottle { keyword_tooltips.overwrite { Tarred 1 } }
+StevenWeapon2 { keyword_tooltips.overwrite { Petrify 1 } }
+ToyGun { keyword_tooltips.overwrite { Bruise 1 } }
+Pliers { keyword_tooltips.overwrite { Weakness 1 } }
+Probe { keyword_tooltips.overwrite { Charmed 1 } }

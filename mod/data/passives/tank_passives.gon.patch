@@ -1,0 +1,12 @@
+HeavyHanded { 1 { keyword_tooltips.overwrite { Knockback 1 } } }
+ToadStyle { 1 { keyword_tooltips.overwrite { AbilityTooltip BellyFlop_BasicMove } } 2 { keyword_tooltips.overwrite { AbilityTooltip BellyFlop_BasicMove } } }
+ProtectiveAura { 1 { keyword_tooltips.overwrite { DamageReductionAura 1 Brace 1 } } 2 { keyword_tooltips.overwrite { DamageReductionAura 1 Brace 1 } } }
+Wrestlemaniac { 1 { keyword_tooltips.overwrite { AbilityTooltip BonusToss AbilityTooltip BasicSuplex AbilityTooltip BonusToss2 } } }
+MountainForm { 1 { keyword_tooltips.overwrite { Trample 1 } } }
+HomeRun { 1 { keyword_tooltips.overwrite { Bruise 1 } } }
+HardHead { 1 { keyword_tooltips.overwrite { Bruise 1 } } }
+MyLeg { 1 { keyword_tooltips.overwrite { Thorns 4 Trample 3 AbilityTooltip NubbyToss Brace 1 } } }
+Hardy { 1 { keyword_tooltips.overwrite { HealthRegenUp 1 } } }
+CatAPult { 1 { keyword_tooltips.overwrite { AbilityTooltip CatapultJump2 } } 2 { keyword_tooltips.overwrite { AbilityTooltip CatapultJump2 } } }
+Stoic { 1 { keyword_tooltips.overwrite { MoveQuivered 2 Brace 1 } } }
+PriorityTarget { 1 { keyword_tooltips.overwrite { Brace 1 Thorns 1 HealthRegenUp 1 } } }

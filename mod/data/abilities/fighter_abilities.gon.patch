@@ -1,0 +1,6 @@
+Challenge2 { keyword_tooltips.overwrite { AbilityTooltip Slap } }
+Zoomzerk { keyword_tooltips.overwrite { AbilityTooltip Reposition AbilityTooltip BasicDashAttackMove_NoKnockback } }
+Zoomzerk2 { keyword_tooltips.overwrite { AbilityTooltip Reposition2 AbilityTooltip BasicDashAttackMove_NoKnockback } }
+TeamFlex2 { keyword_tooltips.overwrite { Brace 1 } }
+Huddle { keyword_tooltips.overwrite { DamageUp 1 } }
+Huddle2 { keyword_tooltips.overwrite { DamageUp 1 } }

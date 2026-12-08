@@ -1,0 +1,57 @@
+// Cuts Steven's save scum lectures down to one line each.
+sequences {
+	steven_savescum_intro.overwrite {
+		set_state steven_center
+		dialog STEVEN_SHORT_WARNING
+		autosave adventure
+		set_state offscreen
+	}
+	steven_savescum_1.overwrite {
+		set_state steven_center
+		dialog STEVEN_SHORT_WARNING
+		autosave adventure
+		set_state offscreen
+	}
+	steven_savescum_2.overwrite {
+		set_state steven_cat
+		dialog STEVEN_SHORT_ONE_DEJAVU
+		autosave adventure
+		set_state offscreen
+	}
+	steven_savescum_3.overwrite {
+		set_state steven_center
+		dialog STEVEN_SHORT_ALL_DEJAVU
+		autosave adventure
+		set_state offscreen
+	}
+	steven_savescum_4.overwrite {
+		set_state steven_center
+		dialog STEVEN_SHORT_ALL_SEVERE
+		autosave adventure
+		set_state offscreen
+	}
+	steven_savescum_intro_houseboss.overwrite {
+		set_state steven_center
+		dialog STEVEN_SHORT_WARNING
+		autosave housebossprep
+		set_state offscreen
+	}
+	steven_savescum_houseboss_1.overwrite {
+		set_state steven_center
+		dialog STEVEN_SHORT_WARNING
+		autosave housebossprep
+		set_state offscreen
+	}
+	steven_savescum_houseboss_2.overwrite {
+		set_state steven_center
+		dialog STEVEN_SHORT_ALL_DEJAVU
+		autosave housebossprep
+		set_state offscreen
+	}
+	steven_savescum_houseboss_3.overwrite {
+		set_state steven_center
+		dialog STEVEN_SHORT_ALL_SEVERE
+		autosave housebossprep
+		set_state offscreen
+	}
+}

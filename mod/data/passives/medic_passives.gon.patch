@@ -1,0 +1,7 @@
+Eternal { 1 { keyword_tooltips.overwrite { AllStatsUp 1 } } }
+Blessed { 1 { keyword_tooltips.overwrite { HealthRegenUp 1 } } }
+ThouShaltNotKill { 1 { keyword_tooltips.overwrite { Stun 1 } } }
+Purifier { 1 { keyword_tooltips.overwrite { AllStatsUp 1 } } }
+VeneratedTouch { 1 { keyword_tooltips.overwrite { Confusion 2 Shield 2 Stun 1 AllStatsUp 1 } } }
+ProtectTheWeak { 1 { keyword_tooltips.overwrite { LowHealthAllyDodgeChanceAura 1 DodgeChance_Status 1 } } 2 { keyword_tooltips.overwrite { LowHealthAllyDodgeChanceAura 1 DodgeChance_Status 1 } } }
+ThouShaltObey { 1 { keyword_tooltips.overwrite { Charmed 1 } } 2 { keyword_tooltips.overwrite { Charmed 1 } } }

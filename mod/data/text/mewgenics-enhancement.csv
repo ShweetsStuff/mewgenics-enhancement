@@ -1,0 +1,410 @@
+﻿KEY,en,notes,sp,fr,de,it,pt-br,ru,ko,ja,zh-cn
+STEVEN_SHORT_WARNING,[m:bored]Carry on.,,[m:bored]Sigue adelante.,[m:bored]Continue.,[m:bored]Weitermachen.,[m:bored]Prosegui.,[m:bored]Pode continuar.,[m:bored]Продолжай.,[m:bored]계속하세요.,[m:bored]先​に​進​も​う。,[m:bored]继​续​吧。
+STEVEN_SHORT_ONE_DEJAVU,[m:angry]{Catname} now has [b]Deja Vu[/b]!,,[m:angry]¡{Catname} ahora tiene [b]Déjà vu[/b]!,[m:angry]{Catname} a maintenant [b]Déjà vu[/b]&nbsp;!,[m:angry]{Catname} hat jetzt [b]Déjà-vu[/b]!,[m:angry]Ora {Catname} ha [b]Déjà Vu[/b]!,[m:angry]{Catname} agora tem [b]Déjà Vu[/b]!,[m:angry]{Catname} теперь страдает от недуга [b]Дежавю[/b]!,[m:angry]{Catname}은(는) 이제 [b]데자뷔[/b]에 걸렸습니다!,[m:angry]{Catname}は[b]デジャヴ[/b]に​なっ​た！,[m:angry]{Catname}现​在​有[b]似​曾​相​识[/b]了！
+STEVEN_SHORT_ALL_DEJAVU,[m:angry]All your cats now have [b]Deja Vu[/b]!,,[m:angry]¡Todos tus gatos tienen ahora [b]Déjà vu[/b]!,[m:angry]Tous tes chats ont maintenant [b]Déjà vu[/b]&nbsp;!,[m:angry]Alle deine Katzen haben jetzt [b]Déjà-vu[/b]!,[m:angry]Ora tutti i tuoi gatti hanno [b]Déjà Vu[/b]!,[m:angry]Todos os seus gatos agora têm [b]Déjà Vu[/b]!,[m:angry]Все твои котейки теперь страдают от недуга [b]Дежавю[/b]!,[m:angry]모든 고양이가 이제 [b]데자뷔[/b]에 걸렸습니다!,[m:angry]す​べ​て​の​ネコ​が[b]デジャヴ[/b]に​なっ​た！,[m:angry]你​所​有​的​猫​现​在​都​有[b]似​曾​相​识[/b]了！
+STEVEN_SHORT_ALL_SEVERE,[m:veryhappy]All your cats now have [b]Severe Deja Vu[/b]!,,[m:veryhappy]¡Todos tus gatos tienen ahora [b]Déjà vu severo[/b]!,[m:veryhappy]Tous tes chats ont maintenant [b]Grave déjà vu[/b]&nbsp;!,[m:veryhappy]Alle deine Katzen haben jetzt [b]Schweres Déjà-vu[/b]!,[m:veryhappy]Ora tutti i tuoi gatti hanno [b]Déjà Vu Severo[/b]!,[m:veryhappy]Todos os seus gatos agora têm [b]Déjà Vu Severo[/b]!,[m:veryhappy]Все твои котейки теперь страдают от недуга [b]Сильное дежавю[/b]!,[m:veryhappy]모든 고양이가 이제 [b]중증 데자뷔[/b]에 걸렸습니다!,[m:veryhappy]す​べ​て​の​ネコ​が[b]深​刻​な​デジャヴ[/b]に​なっ​た！,[m:veryhappy]你​所​有​的​猫​现​在​都​有[b]严​重​的​既​视​感[/b]了！
+DIALOGUE_HOLD_TO_SKIP,Skip Dialogue,,Omitir diálogo,Passer le dialogue,Dialog überspringen,Salta dialogo,Pular diálogo,Пропустить диалог,대화 건너뛰기,会​話​を​スキップ,跳​过​对​话
+ITEM_SET_SCRAP,Scrap Set,,Conjunto de chatarra,Ensemble ferraille,Set: Altmetall,Set Rottami,Conjunto de Sucata,Металлоломный набор,고철 세트,スクラップセット,边​角​料​套​装
+ITEM_SET_LEATHER,Leather Set,,Conjunto de cuero,Ensemble cuir,Set: Lederrüstung,Set Cuoio,Conjunto de Couro,Кожаный набор,가죽 세트,レザーセット,皮​革​套​装
+ITEM_SET_RAG,Rags Set,,Conjunto harapiento,Ensemble chiffon,Set: Lumpen,Set Stracci,Conjunto de Trapos,Тряпичный набор,누더기 세트,ボロ​布​セット,破​布​套​装
+ITEM_SET_RUBBER,Rubber Set,,Conjunto de caucho,Ensemble caoutchouc,Set: Gummirüstung,Set Gomma,Conjunto de Borracha,Шинный набор,고무 세트,ゴムセット,橡​胶​套​装
+ITEM_SET_CATHIDE,Cathide Set,,Conjunto de pellejo de gato,Ensemble peau de chat,Set: Katzenleder,Set Pelle di Gatto,Conjunto de Couro de Gato,Набор Кошачьей шкуры,고양이 가죽 세트,ネコ​皮​セット,猫​皮​套​装
+ITEM_SET_GUTS,Guts Set,,Conjunto de entrañas,Ensemble entrailles,Set: Innereien,Set Viscere,Conjunto de Tripas,Кишечный набор,내장 세트,内​臓​セット,内​脏​套​装
+ITEM_SET_BONE,Bone Set,,Conjunto óseo,Ensemble os,Set: Knochenrüstung,Set Ossa,Conjunto de Ossos,Костяной набор,뼈 세트,ボーンセット,骨​头​套​装
+ITEM_SET_DIRTCLOD,Dirt Clod Set,,Conjunto terroso,Ensemble boueux,Set: Dreckige Rüstung,Set Zolla di Terra,Conjunto de Torrão de Terra,Почвенный набор,흙 덩어리 세트,土​く​れ​セット,土​块​套​装
+ITEM_SET_BARBED,Barbed Set,,Conjunto de espino,Ensemble barbelés,Set: Dornen,Set Spinato,Conjunto Farpado,Шипастый набор,가시 세트,有​刺​鉄​線​セット,倒​刺​套​装
+ITEM_SET_SLUDGE,Sludge Set,,Conjunto residual,Ensemble bourbeux,Set: Schlammrüstung,Set Fanghiglia,Conjunto de Lodo,Помойный набор,슬러지 세트,汚​物​セット,淤​泥​套​装
+ITEM_SET_COOL,Cool Set,,Conjunto molón,Ensemble stylé,Set: Cool Cat,Set Alla Moda,Conjunto Maneiro,Модный набор,멋쟁이 세트,クールセット,酷​炫​套​装
+ITEM_SET_PAPER,Paper Set,,Conjunto de papel,Ensemble papier,Set: Papierrüstung,Set Carta,Conjunto de Papel,Бумажный набор,종이 세트,紙​セット,纸​套​装
+ITEM_SET_CARDBOARD,Cardboard Set,,Conjunto de cartón,Ensemble carton,Set: Papprüstung,Set Cartone,Conjunto de Papelão,Картонный набор,골판지 세트,ダンボールセット,纸​板​套​装
+ITEM_SET_USED,Used Set,,Conjunto usado,Ensemble usé,Set: Gebrauchte Rüstung,Set Seconda Mano,Conjunto Usado,Поношенный набор,중고 세트,お​古​セット,二​手​套​装
+ITEM_SET_WOOD,Wood Set,,Conjunto de madera,Ensemble bois,Set: Holzrüstung,Set Legno,Conjunto de Madeira,Деревянный набор,나무 세트,木​材​セット,木​头​套​装
+ITEM_SET_RECYCLED,Recycled Set,,Conjunto reciclado,Ensemble recyclé,Set: Recycelte Rüstung,Set Riciclato,Conjunto Reciclado,Переработанный набор,재활용 세트,リサイクルセット,回​收​套​装
+ITEM_SET_ROTTEN,Rotten Set,,Conjunto putrefacto,Ensemble viande avariée,Set: Verdorbene Fleischrüstung,Set Avariato,Conjunto Podre,Тухлый набор,부패 세트,腐​れ​肉​セット,烂​肉​套​装
+ITEM_SET_JANKALLOY,Jank Alloy Set,,Conjunto de aleación cutre,Ensemble alliage bancal,Set: Minderwertige Legierung,Set Lega Scadente,Conjunto de Liga Improvisada,Самопальный Сплавной набор,잡철 합금 세트,ジャンク​合​金​セット,劣​质​合​金​套​装
+ITEM_SET_ALLOY,Alloy Set,,Conjunto de aleación,Ensemble alliage,Set: Legierte Rüstung,Set Lega,Conjunto de Liga,Сплавной набор,합금 세트,合​金​セット,合​金​套​装
+ITEM_SET_ADVANCEDALLOY,Advanced Alloy Set,,Conjunto de aleación avanzada,Ensemble alliage avancé,Set: Fortschrittlich legierte Rüstung,Set Lega Avanzata,Conjunto de Liga Avançada,Прокачанный Сплавной набор,강화 합금 세트,強​化​合​金​セット,高​级​合​金​套​装
+ITEM_SET_ELITEALLOY,Elite Alloy Set,,Conjunto de aleación selecta,Ensemble alliage d'élite,Set: Premiumlegierung,Set Lega d’Élite,Conjunto de Liga de Elite,Элитный Сплавной набор,엘리트 합금 세트,超​合​金​セット,精​英​合​金​套​装
+ITEM_SET_TWINE,Twine Set,,Conjunto de cuerda,Ensemble tressé,Set: Garn,Set Spago,Conjunto de Barbante,Бечёвочный набор,새끼줄 세트,麻​ひ​も​セット,细​绳​套​装
+ITEM_SET_ROCK,Rock Set,,Conjunto pétreo,Ensemble pierres,Set: Steinrüstung,Set Roccia,Conjunto de Pedra,Каменный набор,바위 세트,岩​セット,石​头​套​装
+ITEM_SET_MINER,Miner Set,,Conjunto de minero,Ensemble mineur,Set: Bergarbeiterrüstung,Set Minatore,Conjunto de Mineiro,Шахтёрский набор,광부 세트,鉱​員​セット,矿​工​套​装
+ITEM_SET_GEMSTONE,Gemstone Set,,Conjunto de gemas,Ensemble précieux,Set: Edelsteinrüstung,Set Gemme,Conjunto de Pedras Preciosas,Самоцветный набор,보석 세트,宝​石​セット,宝​石​套​装
+ITEM_SET_VEINY,Veiny Set,,Conjunto venoso,Ensemble veineux,Set: Adrige Rüstung,Set Venoso,Conjunto Veiudo,Жилистый набор,정맥 세트,静​脈​セット,青​筋​套​装
+ITEM_SET_GIMP,Gimp Set,,Conjunto de sumisión,Ensemble BDSM,Set: Fetischrüstung,Set Storpio,Conjunto Fetichista,Боттом-набор,장애 세트,ボンテージセット,束​缚​套​装
+ITEM_SET_BIONIC,Bionic Set,,Conjunto biónico,Ensemble bionique,Set: Bionische Panzer,Set Bionico,Conjunto Biônico,Бионический набор,바이오닉 세트,バイオセット,仿​生​套​装
+ITEM_SET_CYBORG,Cyborg Set,,Conjunto de cíborg,Ensemble cyborg,Set: Cyborg,Set Cyborg,Conjunto de Ciborgue,Набор Киборга,사이보그 세트,サイボーグセット,赛​博​格​套​装
+ITEM_SET_LUCKY,Lucky Set,,Conjunto de la suerte,Ensemble veinard,Set: Glücksrüstung,Set Fortuna,Conjunto da Sorte,Счастливый набор,행운 세트,ラッキーセット,幸​运​套​装
+ITEM_SET_FLY,Fly Set,,Conjunto de mosca,Ensemble mouche,Set: Die Fliege,Set Mosca,Conjunto de Mosca,Мушиный набор,파리 세트,ハエセット,苍​蝇​套​装
+ITEM_SET_AMOEBA,Amoeba Set,,Conjunto de ameba,Ensemble amibe,Set: Amöben,Set Ameba,Conjunto de Ameba,Амёбный набор,아메바 세트,アメーバセット,变​形​虫​套​装
+ITEM_SET_MAGE,Mage Set,,Conjunto de mago,Ensemble mage,Set: Magierrüstung,Set Mago,Conjunto de Mago,Магический набор,마법사 세트,メイジセット,法​师​套​装
+ITEM_SET_THIEF,Thief Set,,Conjunto de ladrón,Ensemble fourbe,Set: Dieb,Set Ladro,Conjunto de Ladrão,Воровской набор,도둑 세트,シーフセット,盗​贼​套​装
+ITEM_SET_FIGHTER,Fighter Set,,Conjunto de luchador,Ensemble pugiliste,Set: Kriegerrüstung,Set Guerriero,Conjunto de Lutador,Бойцовский набор,전사 세트,ファイターセット,战​士​套​装
+ITEM_SET_CLERIC,Cleric Set,,Conjunto de clérigo,Ensemble sage,Set: Klerikerroben,Set Chierico,Conjunto de Clérigo,Набор Клирика,성직자 세트,クレリックセット,牧​师​套​装
+ITEM_SET_TANK,Tank Set,,Conjunto de tanque,Ensemble tank,Set: Tank,Set Corazzato,Conjunto de Tanque,Танковый набор,탱커 세트,タンクセット,坦​克​套​装
+ITEM_SET_HUNTER,Hunter Set,,Conjunto de cazador,Ensemble sentinelle,Set: Jägerrüstung,Set Cacciatore,Conjunto de Caçador,Охотничий набор,사냥꾼 세트,ハンターセット,猎​手​套​装
+ITEM_SET_PSYCHIC,Psychic Set,,Conjunto de ocultista,Ensemble médium,Set: Medium,Set Psionico,Conjunto de Psíquico,Набор Телекинетика,사이킥 세트,サイキックセット,灵​能​士​套​装
+ITEM_SET_NECROMANCER,Necromancer Set,,Conjunto de nigromante,Ensemble occultiste,Set: Totenbeschwörer,Set Necromante,Conjunto de Necromante,Некромантический набор,네크로맨서 세트,ネクロマンサーセット,死​灵​法​师​套​装
+ITEM_SET_MONK,Monk Set,,Conjunto de monje,Ensemble moine,Set: Mönchsroben,Set Monaco,Conjunto de Monge,Монашеский набор,수도사 세트,モンクセット,武​僧​套​装
+ITEM_SET_TINKERER,Tinkerer Set,,Conjunto de manitas,Ensemble bricolo,Set: Bastler,Set Inventore,Conjunto de Artífice,Набор Техника,땜장이 세트,メカニックセット,工​匠​套​装
+ITEM_SET_BUTCHER,Butcher Set,,Conjunto de carnicero,Ensemble barbare,Set: Schlachter,Set Macellaio,Conjunto de Açougueiro,Набор Мясника,도살자 세트,ブッチャーセット,屠​户​套​装
+ITEM_SET_DRUID,Druid Set,,Conjunto druídico,Ensemble druide,Set: Druide,Set Druido,Conjunto de Druida,Друидический набор,드루이드 세트,ドルイドセット,德​鲁​伊​套​装
+ITEM_SET_COLLARLESS,Collarless Set,,Conjunto sin collar,Ensemble sans collier,Set: Klassenlos,Set Senza Collare,Conjunto Sem Coleira,Набор Безошейника,목걸이 없음 세트,タグ​な​し​セット,无​色​套​装
+ITEM_SET_GRUB,Grub Set,,Conjunto de larva,Ensemble larve,Set: Madenrüstung,Set Baco,Conjunto de Larva,Личиночный набор,유충 세트,ウジムシセット,幼​虫​套​装
+ITEM_SET_FECAL,Fecal Set,,Conjunto fecal,Ensemble fécal,Set: Fäkalrüstung,Set Fecale,Conjunto Fecal,Фекальный набор,대변 세트,フンベンセット,粪​便​套​装
+ITEM_SET_MEAT,Meat Set,,Conjunto de carne,Ensemble viande,Set: Fleischrüstung,Set Carne,Conjunto de Carne,Мясной набор,고기 세트,肉​セット,肉​套​装
+ITEM_SET_LEAFY,Leafy Set,,Conjunto de hoja,Ensemble feuillu,Set: Blattrüstung,Set Foglie,Conjunto de Folha,Лиственный набор,이파리 세트,葉っ​ぱ​セット,叶​子​套​装
+ITEM_SET_CACTUS,Cactus Set,,Conjunto de cactus,Ensemble cactus,Set: Kaktus,Set Cactus,Conjunto de Cacto,Кактусовый набор,선인장 세트,サボテンセット,仙​人​掌​套​装
+ITEM_SET_MUMMY,Mummy Set,,Conjunto de momia,Ensemble momie,Set: Mumie,Set Mummia,Conjunto de Múmia,Набор Мумии,미라 세트,ミイラセット,木​乃​伊​套​装
+ITEM_SET_MAN,Man Set,,Conjunto para hombre,Ensemble homme,Set: Männerrüstung,Set Uomo,Conjunto de Homem,Человечий набор,남성용품 세트,男​セット,男​式​套​装
+ITEM_SET_FLOWER,Flower Set,,Conjunto floral,Ensemble floral,Set: Blumenrüstung,Set Fiori,Conjunto de Flores,Цветочный набор,플라워 세트,お​花​セット,花​套​装
+ITEM_SET_HUMANFLESH,Human Flesh Set,,Conjunto de carne humana,Ensemble chair humaine,Set: Rüstung aus Menschenfleisch,Set Carne Umana,Conjunto de Carne Humana,Набор Человеческой плоти,인간 세트,人​肉​セット,人​身​套​装
+ITEM_SET_TENTACLE,Tentacle Set,,Conjunto de tentáculos,Ensemble tentacule,Set: Tentakel,Set Tentacolo,Conjunto de Tentáculos,Щупальцевый набор,촉수 세트,触​手​セット,触​手​套​装
+ITEM_SET_OBELISK,Obelisk Set,,Conjunto del obelisco,Ensemble obélisque,Set: Obelisk,Set Obelisco,Conjunto de Obelisco,Обелисковый набор,오벨리스크 세트,オベリスクセット,方​碑​套​装
+ITEM_SET_EXPERIMENTAL,Experimental Set,,Conjunto experimental,Ensemble expérimental,Set: Experimentelle Behandlung,Set Sperimentale,Conjunto Experimental,Экспериментальный набор,실험 세트,実​験​セット,实​验​套​装
+ITEM_SET_ROCKY,Rocky Set,,Conjunto rocoso,Ensemble rocailleux,Set: Steinerne Rüstung,Set Roccioso,Conjunto Rochoso,Скальный набор,돌덩이 세트,ゴツゴツセット,岩​石​套​装
+ITEM_SET_SPACE,Space Set,,Conjunto espacial,Ensemble spatial,Set: Astronautenrüstung,Set Spaziale,Conjunto Espacial,Космический набор,우주인 세트,宇​宙​セット,太​空​套​装
+ITEM_SET_PLANET,Planet Set,,Conjunto planetario,Ensemble planètes,Set: Planeten,Set Pianeta,Conjunto de Planeta,Планетарный набор,행성 세트,惑​星​セット,行​星​套​装
+ITEM_SET_DEBRIS,Debris Set,,Conjunto de escombros,Ensemble récup',Set: Schutt,Set Detriti,Conjunto de Escombros,Обломочный набор,쓰레기 세트,ガラクタセット,残​骸​套​装
+ITEM_SET_DRYBONE,Dry Bone Set,,Conjunto de hueso seco,Ensemble os desséchés,Set: Trockene Knochen,Set Ossa Secche,Conjunto de Osso Seco,Сухой костяной набор,메마른 뼈 세트,カラカラ​骨​セット,干​骨​头​套​装
+ITEM_SET_MOLTEN,Molten Set,,Conjunto fundido,Ensemble fondu,Set: Geschmolzene Rüstung,Set Fuso,Conjunto Derretido,Расплавленный набор,용융 세트,溶​岩​セット,熔​融​套​装
+ITEM_SET_MOTHER,Mother Set,,Conjunto materno,Ensemble maman,Set: Mutters Rüstung,Set Madre,Conjunto da Mãe,Набор Матери,어머니 세트,マザーセット,母​亲​套​装
+ITEM_SET_FEATHERED,Feathered Set,,Conjunto emplumado,Ensemble plumes,Set: Federrüstung,Set Piumato,Conjunto de Penas,Пернатый набор,깃털 세트,フェザーセット,羽​毛​套​装
+ITEM_SET_COPYCAT,Copycat Set,,Conjunto de imitador,Ensemble imitateur,Set: Nachäffer,Set Emulatore,Conjunto de Imitação,Набор «Повторюшка»,흉내쟁이 세트,モノマネコセット,学​人​猫​套​装
+ITEM_SET_TRANSMITTER,Transmitter Set,,Conjunto de transmisor,Ensemble émetteur,Set: Transmitter,Set Trasmettitore,Conjunto Transmissor,Передатчиковый набор,전송기 세트,送​信​機​セット,发​射​器​套​装
+ITEM_SET_THRUMMING,Thrumming Set,,Conjunto rítmico,Ensemble résonnant,Set: Klimpernde Rüstung,Set Risonanza,Conjunto Vibrante,Бренчащий набор,공명 세트,ハウリングセット,嗡​嗡​响​套​装
+ITEM_SET_WITCH,Witch Set,,Conjunto de bruja,Ensemble sorcière,Set: Hexenrüstung,Set Strega,Conjunto de Bruxa,Ведьминский набор,마녀 세트,魔​女​セット,女​巫​套​装
+ITEM_SET_STUNNING,Stunning Set,,Conjunto deslumbrante,Ensemble époustouflant,Set: Atemberaubend,Set Sbalorditivo,Conjunto Impressionante,Потрясный набор,멋짐 세트,超​イカ​す​セット,惊​艳​套​装
+ITEM_SET_SUPERHERO,Superhero Set,,Conjunto de superhéroe,Ensemble héroïque,Set: Superheld,Set Supereroe,Conjunto de Super Herói,Супергеройский набор,슈퍼 히어로 세트,スーパーヒーローセット,超​级​英​雄​套​装
+ITEM_SET_LEAD,Lead Set,,Conjunto de plomo,Ensemble plomb,Set: Bleirüstung,Set Piombo,Conjunto de Chumbo,Свинцовый набор,납 세트,鉛​セット,铅​套​装
+ITEM_SET_BABY,Baby Set,,Conjunto de bebé,Ensemble bébé,Set: Babys,Set Bebè,Conjunto de Bebê,Детский набор,아기 세트,ベイビーセット,宝​宝​套​装
+ITEM_SET_NINJA,Ninja Set,,Conjunto ninja,Ensemble ninja,Set: Ninjarüstung,Set Ninja,Conjunto de Ninja,Ниндзя-набор,닌자 세트,忍​者​セット,忍​者​套​装
+ITEM_SET_PROWLER,Prowler Set,,Conjunto de maleante,Ensemble rôdeur,Set: Pirscherrüstung,Set Predatore,Conjunto de Gatuno,Разбойничий набор,강도 세트,コソ​泥​セット,潜​行​套​装
+ITEM_SET_GODHEAD,Godhead Set,,Conjunto divino,Ensemble trinité,Set: Gottesform,Set Divinità,Conjunto de Cabeça Divina,Господний набор,삼위일체 세트,ゴッドセット,神​性​套​装
+ITEM_SET_HIPPIE,Hippie Set,,Conjunto hippie,Ensemble hippie,Set: Hippierüstung,Set Hippie,Conjunto Hippie,Хиппарский набор,히피 세트,ヒッピーセット,嬉​皮​士​套​装
+ITEM_SET_PARASITE,Parasite Set,,Conjunto parásito,Ensemble parasite,Set: Parasiten,Set Parassita,Conjunto de Parasita,Паразитический набор,기생충 세트,寄​生​体​セット,寄​生​套​装
+ITEM_SET_BRICK,Brick Set,,Conjunto de ladrillo,Ensemble brique,Set: Ziegelrüstung,Set Mattoni,Conjunto de Tijolo,Кирпичный набор,벽돌 세트,レンガセット,砖​头​套​装
+ITEM_SET_SLIMY,Slimy Set,,Conjunto viscoso,Ensemble gluant,Set: Schleimige Rüstung,Set Bava,Conjunto Gosmento,Слизевой набор,슬라임 세트,粘​液​セット,黏​糊​糊​套​装
+ITEM_SET_RAT,Rat Set,,Conjunto ratonil,Ensemble rat,Set: Rattenrüstung,Set Ratto,Conjunto de Rato,Крысиный набор,생쥐 세트,ネズミセット,老​鼠​套​装
+ITEM_SET_CARAPACE,Carapace Set,,Conjunto de caparazón,Ensemble carapace,Set: Panzer,Set Carapace,Conjunto de Carapaça,Панцирный набор,갑각 세트,甲​殻​セット,甲​壳​套​装
+ITEM_SET_RADIOACTIVE,Radioactive Set,,Conjunto radiactivo,Ensemble radioactif,Set: Radioaktive Rüstung,Set Radioattività,Conjunto Radioativo,Радиоактивный набор,방사능 세트,放​射​能​セット,放​射​性​套​装
+ITEM_SET_NURSE,Nurse Set,,Conjunto de enfermería,Ensemble infirmière,Set: Krankenpfleger,Set Infermiere,Conjunto de Enfermeira,Сестринский набор,간호사 세트,看​護​師​セット,护​士​套​装
+ITEM_SET_HYBRID,Hybrid Set,,Conjunto híbrido,Ensemble hybride,Set: Hybridrüstung,Set Ibrido,Conjunto Híbrido,Гибридный набор,하이브리드 세트,雑​種​セット,混​种​套​装
+ITEM_SET_FATTY,Fatty Set,,Conjunto grasiento,Ensemble grassouillet,Set: Fettige Rüstung,Set Grasso,Conjunto Gorducho,Жировой набор,지방층 세트,ぜ​い​肉​セット,肥​肥​套​装
+ITEM_SET_MEDICAL,Medical Set,,Conjunto médico,Ensemble médical,Set: Arztrüstung,Set Medico,Conjunto de Médico,Врачебный набор,의료 세트,医​療​セット,医​疗​套​装
+ITEM_SET_CHIP,Chip Set,,Conjunto de chip,Ensemble puce,Set: Chips,Set Chip,Conjunto de Chip,Чипированный набор,칩 세트,チップセット,芯​片​套​装
+ITEM_SET_DEMONIC,Demonic Set,,Conjunto demoníaco,Ensemble démoniaque,Set: Dämon,Set Demoniaco,Conjunto Demoníaco,Демонический набор,악마 세트,悪​魔​セット,恶​魔​套​装
+ITEM_SET_FROZEN,Frozen Set,,Conjunto congelado,Ensemble glacial,Set: Frostrüstung,Set Ghiaccio,Conjunto Congelado,Ледяной набор,얼음 세트,フリーズセット,冰​冻​套​装
+ITEM_SET_WOOLY,Wooly Set,,Conjunto lanudo,Ensemble laineux,Set: Wollhaarrüstung,Set Lanoso,Conjunto Lanoso,Пушной набор,야만 세트,も​じゃ​も​じゃ​セット,长​毛​套​装
+ITEM_SET_RUNE,Rune Set,,Conjunto rúnico,Ensemble runes,Set: Runen,Set Rune,Conjunto Rúnico,Рунный набор,룬 세트,ルーンセット,符​文​套​装
+ITEM_SET_CAVEMAN,Caveman Set,,Conjunto cavernícola,Ensemble primitif,Set: Rüstung eines Höhlenmenschen,Set Cavernicolo,Conjunto de Homem das Cavernas,Пещерный набор,원시인 세트,原​始​人​セット,穴​居​人​套​装
+ITEM_SET_DINO,Dino Set,,Conjunto de dinosaurio,Ensemble dino,Set: Dinosaurier,Set Dinosauro,Conjunto de Dinossauro,Динонабор,공룡 세트,恐​竜​の​ホネセット,恐​龙​套​装
+ITEM_SET_BIGROCK,Big Rock Set,,Conjunto de roca grande,Ensemble rocher,Set: Große Steine,Set Roccia Grande,Conjunto de Pedra Grande,Большой Каменный набор,거대한 바위 세트,大​岩​セット,大​石​头​套​装
+ITEM_SET_PHOENIX,Phoenix Set,,Conjunto del fénix,Ensemble phénix,Set: Phoenixrüstung,Set Fenice,Conjunto de Fênix,Набор Феникса,피닉스 세트,不​死​鳥​セット,不​死​鸟​套​装
+ITEM_SET_JESTER,Jester Set,,Conjunto de bufón,Ensemble joker,Set: Narrenrüstung,Set Giullare,Conjunto de Curinga,Шутовской набор,광대 세트,ジョーカーセット,小​丑​套​装
+ITEM_SET_ANCESTOR,Ancestor Set,,Conjunto ancestral,Ensemble ancestral,Set: Rüstung der Urahnen,Set Antenato,Conjunto Ancestral,Набор Предка,조상 세트,ご​先​祖​様​セット,祖​先​套​装
+ITEM_SET_SURVIVALIST,Survivalist Set,,Conjunto de preparacionista,Ensemble survivalisme,Set: Überlebenskünstler,Set Survivalista,Conjunto de Sobrevivente,Камуфляжный набор,생존전문가 세트,サバイバルマスターセット,求​生​套​装
+ITEM_SET_LEECH,Leech Set,,Conjunto de sanguijuela,Ensemble sangsue,Set: Blutegel,Set Sanguisuga,Conjunto de Sanguessuga,Пиявочный набор,거머리 세트,ヒルセット,水​蛭​套​装
+ITEM_SET_STEVEN,Steven Set,,Conjunto de Steven,Ensemble Steven,Set: Steven,Set Steven,Conjunto de Steven,Набор Стивена,스티븐 세트,スティーブンセット,史​蒂​文​套​装
+MAPNODE_BATTLE_NAME,Battle,,Combate,Combat,Kampf,Battaglia,Batalha,Бой,전투,バトル,战​斗
+MAPNODE_HARD_NAME,Battle (Hard),,Combate (difícil),Combat (difficile),Kampf (Schwer),Battaglia (Difficile),Batalha (Difícil),Бой (сложный),전투 (어려움),バトル​（ハード）,战​斗​（困​难）
+MAPNODE_MINIBOSS_NAME,Battle (Mini-Boss),,Combate (minijefe),Combat (mini-boss),Kampf (Miniboss),Battaglia (Mini-Boss),Batalha (Minichefe),Бой (мини-босс),전투 (미니 보스),バトル​（ミニボス）,战​斗​（小​首​领）
+MAPNODE_BOSS_NAME,Battle (Boss),,Combate (jefe),Combat (boss),Kampf (Boss),Battaglia (Boss),Batalha (Chefe),Бой (босс),전투 (보스),バトル​（ボス）,战​斗​（首​领）
+MAPNODE_EVENT_NAME,Event,,Evento,Événement,Ereignis,Evento,Evento,Событие,이벤트,イベント,事​件
+MAPNODE_EVENT_DESC,What might happen here?,,¿Qué pasará aquí?,Que pourrait-il se passer ici&nbsp;?,Was hier wohl passiert?,Cosa potrebbe succedere qui?,O que pode acontecer aqui?,Что же здесь произойдёт?,여기서 무슨 일이 일어날까요?,こ​こ​で​何​が​起​こ​る​だ​ろ​う？,这​里​会​发​生​什​么​呢？
+MAPNODE_SPECIALEVENT_NAME,Special Event,,Evento especial,Événement spécial,Besonderes Ereignis,Evento Speciale,Evento Especial,Особое событие,특별 이벤트,特​別​イベント,特​殊​事​件
+MAPNODE_SPECIALEVENT_DESC,Something unusual is going on here!,,¡Aquí está pasando algo raro!,Il se passe quelque chose d'inhabituel ici&nbsp;!,Hier geht etwas Ungewöhnliches vor sich!,Qui sta succedendo qualcosa di insolito!,Algo incomum está acontecendo aqui!,Здесь творится что-то необычное!,여기서 뭔가 특이한 일이 벌어지고 있습니다!,こ​こ​で​何​か​変​わっ​た​こ​と​が​起​き​て​い​る！,这​里​有​些​不​寻​常​的​事​情！
+MAPNODE_SHOP_NAME,Shop,,Tienda,Boutique,Shop,Negozio,Loja,Магазин,상점,ショップ,商​店
+MAPNODE_SHOP_DESC,Tracy has stuff to sell you!,,¡Tracy tiene cosas que venderte!,Tracy a des choses à vous vendre&nbsp;!,Tracy hat Sachen für dich im Angebot!,Tracy ha della roba da venderti!,Tracy tem coisas para vender a você!,Трейси хочет тебе кое-что продать!,트레이시가 팔 물건이 있습니다!,トレイシー​が​品​物​を​売っ​て​く​れ​る！,特​蕾​茜​有​东​西​要​卖​给​你！
+MAPNODE_SHOP_ASH_DESC,Ash has stuff to sell you!,,¡Ash tiene cosas que venderte!,Ash a des choses à vous vendre&nbsp;!,Ash hat Sachen für dich im Angebot!,Ash ha della roba da venderti!,Ash tem coisas para vender a você!,Эш хочет тебе кое-что продать!,애쉬가 팔 물건이 있습니다!,アッシュ​が​品​物​を​売っ​て​く​れ​る！,阿​什​有​东​西​要​卖​给​你！
+MAPNODE_LOOT_NAME,Treasure,,Tesoro,Trésor,Schatz,Tesoro,Tesouro,Сокровище,보물,お​宝,宝​藏
+MAPNODE_LOOT_DESC,Find an item!,,¡Encuentra un objeto!,Trouvez un objet&nbsp;!,Finde einen Gegenstand!,Trova un oggetto!,Encontre um item!,Найди предмет!,아이템을 획득하세요!,アイテム​を​入​手​し​よ​う！,找​到​一​件​物​品！
+MAPNODE_HOME_NAME,Home,,Casa,Maison,Dein Haus,Casa,Casa,Дом,집,自​宅,家
+MAPNODE_HOME_DESC,End the adventure.,,Termina la aventura.,Terminer l'aventure.,Beende das Abenteuer.,Termina l'avventura.,Encerre a aventura.,Закончить приключение.,모험을 끝냅니다.,冒​険​を​終​え​る。,结​束​冒​险。
+MAPNODE_START_NAME,Start,,Inicio,Départ,Start,Inizio,Início,Старт,시작,スタート,起​点
+MAPNODE_START_DESC,Where it all began.,,Donde empezó todo.,Là où tout a commencé.,Wo alles begann.,Dove tutto ebbe inizio.,Onde tudo começou.,Отсюда всё началось.,모든 것이 시작된 곳.,す​べ​て​が​始​まっ​た​場​所。,一​切​开​始​的​地​方。
+MAPNODE_EXIT_NAME,Exit,,Salida,Sortie,Ausgang,Uscita,Saída,Выход,나가기,出​口,出​口
+MAPNODE_EXIT_DESC,Onward to the next area!,,"¡Adelante, a la siguiente zona!",En route vers la prochaine zone&nbsp;!,Weiter zum nächsten Gebiet!,Avanti verso la prossima area!,Rumo à próxima área!,"Вперёд, в следующую область!",다음 지역으로 나아가세요!,次​の​エリア​へ​進​も​う！,前​往​下​一​个​区​域！
+MAPNODE_NPC_NAME,Visitor,,Visitante,Visiteur,Besucher,Visitatore,Visitante,Гость,방문자,訪​問​者,访​客
+MAPNODE_NPC_DESC,Someone wants a word!,,¡Alguien quiere hablar contigo!,Quelqu'un veut vous parler&nbsp;!,Jemand möchte mit dir reden!,Qualcuno vuole scambiare due parole!,Alguém quer trocar uma palavrinha!,Кто-то хочет поговорить!,누군가 할 말이 있습니다!,誰​か​が​話​し​た​がっ​て​い​る！,有​人​想​跟​你​聊​聊！
+MAPNODE_FURNITURE_NAME,Furniture,,Mueble,Meubles,Möbel,Mobili,Móveis,Мебель,가구,家​具,家​具
+MAPNODE_FURNITURE_DESC,Something cozy for the house!,,¡Algo acogedor para la casa!,Quelque chose de douillet pour la maison&nbsp;!,Etwas Gemütliches für dein Haus!,Qualcosa di accogliente per la casa!,Algo aconchegante para a casa!,Что-нибудь уютное для дома!,집을 아늑하게 해 줄 물건!,家​に​置​く​居​心​地​の​い​い​も​の！,给​家​里​添​点​舒​服​的​东​西！
+MAPNODE_FOOD_NAME,Food,,Comida,Nourriture,Futter,Cibo,Comida,Пища,먹이,食​べ​も​の,食​物
+MAPNODE_FOOD_DESC,Get a bunch of food!,,¡Consigue un montón de comida!,Obtenez plein de nourriture&nbsp;!,Hol dir einen Haufen Futter!,Ottieni un bel po' di cibo!,Pegue um monte de comida!,Добудь кучу еды!,먹이를 잔뜩 얻으세요!,食​べ​も​の​を​た​く​さ​ん​ゲット​し​よ​う！,获​得​一​大​堆​食​物！
+MAPNODE_HARDPATH_NAME,Hard Path,,Camino difícil,Chemin difficile,Schwerer Pfad,Percorso Difficile,Caminho Difícil,Трудный путь,험난한 길,険​し​い​道,困​难​路​线
+MAPNODE_HARDPATH_DESC,"Tougher battles, more rewards!",,"¡Combates más duros, más recompensas!","Combats plus durs, plus de récompenses&nbsp;!","Härtere Kämpfe, mehr Belohnungen!","Battaglie più dure, più ricompense!","Batalhas mais difíceis, mais recompensas!","Бои сложнее, награды больше!","더 힘든 전투, 더 많은 보상!",バトル​は​手​ご​わ​い​が、​報​酬​も​多​い！,更​难​的​战​斗，​更​多​的​奖​励！
+MAPNODE_HOME_QUEST_DEADKING_NAME,Throbbing King,,Rey Palpitante,Roi lancinant,Der Pulsierende König,Re Pulsante,Rei Pulsante,Пульсирующий король,움찔거리는 왕,ミャクミャク・キング,搏​动​的​王
+MAPNODE_HOME_QUEST_DEADKING_DESC,The Throbbing King watches over this realm...,,El Rey Palpitante vigila este reino...,Le Roi lancinant veille sur ce royaume...,Der Pulsierende König wacht über dieses Reich&nbsp;…,Il Re Pulsante veglia su questo regno...,O Rei Pulsante vigia este reino...,Пульсирующий король наблюдает за этим королевством...,움찔거리는 왕이 이 영역을 지켜보고 있습니다...,ミャクミャク・キング​が​こ​の​地​を​見​守っ​て​い​る...,搏​动​的​王​守​望​着​这​片​领​域……
+MAPNODE_HOME_QUEST_DIMENSIONXRIFT_NAME,Chaos,,Caos,Chaos,Chaos,Caos,Caos,Хаос,카오스,カオス,混​沌
+MAPNODE_HOME_QUEST_DIMENSIONXRIFT_DESC,...lavirra ruoy stiawa soahC,,...adagell ut arepse soaC lE,...eévirra ertov dnetta soahC eL,…tfnuknA enied tetrawre soahC,...ovirra out li ednetta soaC lI,...adagehc aus adrauga soaC O,...яитыбирп огеовт тёдж соаХ,...다린다기 을착도 의신당 가스오카,...る​い​てっ​待​を​着​到​の​た​な​あ​が​スオカ,……来​到​的​你​待​等​正​沌​混
+MAPNODE_HOME_QUEST_DEADGOD_NAME,???,,¿?,???,???,???,???,???,???,？？？,？？？
+MAPNODE_HOME_QUEST_DEADGOD_DESC,"Come, my children...",,"Venid, hijos míos...","Venez, mes enfants...","Kommt, meine Kinder&nbsp;…","Venite, figli miei...","Venham, meus filhos...","Идите ко мне, дети мои...","오너라, 나의 아이들아...",さ​あ、​わ​が​子​ら​よ...,来​吧，​我​的​孩​子​们……
+MAPNODE_LOOT_TREASUREHARD_NAME,Rare Treasure,,Tesoro raro,Trésor rare,Seltener Schatz,Tesoro Raro,Tesouro Raro,Редкое сокровище,희귀한 보물,レア​な​お​宝,稀​有​宝​藏
+MAPNODE_LOOT_TREASUREHARD_DESC,Find a rare item!,,¡Encuentra un objeto raro!,Trouvez un objet rare&nbsp;!,Finde einen seltenen Gegenstand!,Trova un oggetto raro!,Encontre um item raro!,Найди редкий предмет!,레어 등급 아이템을 획득하세요!,レア​な​アイテム​を​入​手​し​よ​う！,找​到​一​件​稀​有​物​品！
+MAPNODE_LOOT_TREASURE_FURNITUREBOX_NAME,Furniture Box,,Caja de menaje,Boîte à meubles,Umzugskarton,Scatola di Mobili,Caixa de Móvel,Коробка с мебелью,가구 상자,家​具​ボックス,家​具​箱​子
+MAPNODE_LOOT_TREASURE_FURNITUREBOX_DESC,Collect a furniture item for your house!,,¡Consigue un mueble para tu casa!,Obtenez un meuble pour votre maison&nbsp;!,Sammle ein Möbelstück für dein Haus!,Ottieni un mobile per la tua casa!,Pegue um móvel para a sua casa!,Добудь предмет мебели для своего дома!,집에 둘 가구 아이템을 획득하세요!,家​に​置​く​家​具​アイテム​を​入​手​し​よ​う！,为​你​的​家​收​集​一​件​家​具！
+MAPNODE_LOOT_TREASURE_MEDFURNITUREBOX_NAME,Random Furniture Box,,Caja de menaje al azar,Boîte à meubles aléatoire,Zufälliger Umzugskarton,Scatola di Mobili Casuale,Caixa de Móvel Aleatório,Случайная коробка с мебелью,무작위 가구 상자,ランダム​家​具​ボックス,随​机​家​具​箱​子
+MAPNODE_LOOT_TREASURE_MEDFURNITUREBOX_DESC,Collect a random furniture item for your house!,,¡Consigue un mueble al azar para tu casa!,Obtenez un meuble aléatoire pour votre maison&nbsp;!,Sammle ein zufälliges Möbelstück für dein Haus!,Ottieni un mobile casuale per la tua casa!,Pegue um móvel aleatório para a sua casa!,Добудь случайный предмет мебели для своего дома!,집에 둘 무작위 가구 아이템을 획득하세요!,家​に​置​く​ランダム​な​家​具​アイテム​を​入​手​し​よ​う！,为​你​的​家​收​集​一​件​随​机​家​具！
+MAPNODE_LOOT_TREASURE_RAREFURNITUREBOX_NAME,Rare Furniture Box,,Caja de menaje inusual,Boîte à meubles rares,Seltener Umzugskarton,Scatola di Mobili Rari,Caixa de Móvel Raro,Коробка с редкой мебелью,희귀 가구 상자,レア​な​家​具​ボックス,稀​有​的​家​具​箱​子
+MAPNODE_LOOT_TREASURE_RAREFURNITUREBOX_DESC,Collect a rare furniture item for your house!,,¡Consigue un mueble raro para tu casa!,Obtenez un meuble rare pour votre maison&nbsp;!,Sammle ein seltenes Möbelstück für dein Haus!,Ottieni un mobile raro per la tua casa!,Pegue um móvel raro para a sua casa!,Добудь редкий предмет мебели для своего дома!,집에 둘 희귀 가구 아이템을 획득하세요!,家​に​置​く​レア​な​家​具​アイテム​を​入​手​し​よ​う！,为​你​的​家​收​集​一​件​稀​有​家​具！
+MAPNODE_LOOT_TREASURE_SMALLMONEYBAG_NAME,Small Money Bag,,Bolsa de dinero pequeña,Petit sac d'argent,Kleiner Geldbeutel,Sacco con Soldi Piccolo,Saco de Dinheiro Pequeno,Маленький мешок деняк,작은 돈 주머니,小​さ​な​お​カネ​ぶ​く​ろ,小​钱​袋
+MAPNODE_LOOT_TREASURE_SMALLMONEYBAG_DESC,Acquire a small amount of money!,,¡Consigue una pequeña cantidad de dinero!,Obtenez un peu d'argent&nbsp;!,Erhalte ein wenig Geld!,Ottieni una piccola somma di denaro!,Adquira uma pequena quantia de dinheiro!,Получи немного денег!,적은 돈을 얻으세요!,少​し​の​お​金​を​手​に​入​れ​よ​う！,获​得​一​小​笔​钱！
+MAPNODE_LOOT_TREASURE_LARGEMONEYBAG_NAME,Big Money Bag,,Bolsa de dinero grande,Gros sac d'argent,Großer Geldbeutel,Sacco con Soldi Grande,Saco de Dinheiro Grande,Большой мешок деняк,큰 돈 주머니,大​き​な​お​カネ​ぶ​く​ろ,大​钱​袋
+MAPNODE_LOOT_TREASURE_LARGEMONEYBAG_DESC,Acquire a big amount of money!,,¡Consigue una gran cantidad de dinero!,Obtenez beaucoup d'argent&nbsp;!,Erhalte eine Menge Geld!,Ottieni una grossa somma di denaro!,Adquira uma grande quantia de dinheiro!,Получи много денег!,많은 돈을 얻으세요!,た​く​さ​ん​の​お​金​を​手​に​入​れ​よ​う！,获​得​一​大​笔​钱！
+MAPNODE_LOOT_TREASURE_SMALLMETEOR_NAME,Small Meteor,,Meteorito pequeño,Petit météore,Kleiner Meteor,Meteorite Piccolo,Meteoro Pequeno,Метеорчик,소형 유성,ミニメテオ,小​陨​石
+MAPNODE_LOOT_TREASURE_SMALLMETEOR_DESC,"A small, strange meteor lies here...",,Aquí hay un extraño meteorito pequeño...,Un petit météore étrange se trouve ici...,"Hier liegt ein kleiner, seltsamer Meteor&nbsp;…","Qui giace un piccolo, strano meteorite...",Um meteoro pequeno e estranho jaz aqui...,Здесь лежит маленький странный метеор...,작고 이상한 유성이 놓여 있습니다...,小​さ​な​奇​妙​な​隕​石​が​落​ち​て​い​る...,这​里​有​一​块​奇​怪​的​小​陨​石……
+MAPNODE_LOOT_TREASURE_LARGEMETEOR_NAME,Large Meteor,,Meteorito grande,Grand météore,Großer Meteor,Meteorite Grande,Meteoro Grande,Большой метеор,대형 유성,ビッグメテオ,大​陨​石
+MAPNODE_LOOT_TREASURE_LARGEMETEOR_DESC,"A large, strange meteor lies here...",,Aquí hay un extraño meteorito grande...,Un grand météore étrange se trouve ici...,"Hier liegt ein großer, seltsamer Meteor&nbsp;…","Qui giace un grande, strano meteorite...",Um meteoro grande e estranho jaz aqui...,Здесь лежит большой странный метеор...,크고 이상한 유성이 놓여 있습니다...,大​き​な​奇​妙​な​隕​石​が​落​ち​て​い​る...,这​里​有​一​块​奇​怪​的​大​陨​石……
+MAPNODE_LOOT_TREASURE_ABILITYNEEDLE_NAME,Syringe,,Jeringuilla,Seringue,Spritze,Siringa,Seringa,Шприц,주사기,注​射​器,注​射​器
+MAPNODE_LOOT_TREASURE_ABILITYNEEDLE_DESC,Collect a syringe that can grant an Ability!,,¡Consigue una jeringuilla que puede otorgar una habilidad!,Obtenez une seringue qui peut conférer une compétence&nbsp;!,"Sammle eine Spritze, die eine Fähigkeit gewähren kann!",Ottieni una siringa che può conferire un'abilità!,Pegue uma seringa que pode conceder uma Habilidade!,"Добудь шприц, который может дать абилку!",능력을 부여하는 주사기를 획득하세요!,アビリティ​を​授​け​て​く​れ​る​注​射​器​を​入​手​し​よ​う！,收​集​一​支​能​给​予​能​力​的​注​射​器！
+MAPNODE_LOOT_TREASURE_GLOWINGBONE_NAME,Glowing Bone,,Hueso resplandeciente,Os scintillant,Glühender Knochen,Osso Luminescente,Osso Brilhante,Сияющая кость,빛나는 뼈,光​る​骨,发​光​的​骨​头
+MAPNODE_LOOT_TREASURE_GLOWINGBONE_DESC,An illuminant pile of bones rests here...,,Aquí reposa un montón de huesos luminosos...,Un tas d'os lumineux repose ici...,Hier ruht ein leuchtender Knochenhaufen&nbsp;…,Qui giace un mucchio di ossa luminose...,Uma pilha luminosa de ossos repousa aqui...,Здесь покоится светящаяся груда костей...,빛을 내는 뼈 무더기가 놓여 있습니다...,光​を​放​つ​骨​の​山​が​あ​る...,这​里​有​一​堆​发​光​的​骨​头……
+MAPNODE_LOOT_TREASURE_ANCESTORSSKULL_NAME,Ancestral Bones,,Huesos ancestrales,Os ancestraux,Knochen der Urahnen,Ossa Ancestrali,Ossos Ancestrais,Кости предков,선조의 뼈,先​祖​の​骨,祖​先​骨​头
+MAPNODE_LOOT_TREASURE_ANCESTORSSKULL_DESC,A prehistoric pile of bones rests here...,,Aquí reposa un montón de huesos prehistóricos...,Un tas d'os préhistoriques repose ici...,Hier ruht ein prähistorischer Knochenhaufen&nbsp;…,Qui giace un mucchio di ossa preistoriche...,Uma pilha pré-histórica de ossos repousa aqui...,Здесь покоится доисторическая груда костей...,선사 시대의 뼈 무더기가 놓여 있습니다...,先​史​時​代​の​骨​の​山​が​あ​る...,这​里​有​一​堆​史​前​骨​头……
+MAPNODE_LOOT_TREASURE_IRRADIATEDOBJECT_NAME,Irradiated Treasure,,Tesoro irradiado,Trésor irradié,Verstrahlter Schatz,Tesoro Irradiato,Tesouro Irradiado,Облучённое сокровище,방사능 오염 보물,放​射​線​を​浴​び​た​お​宝,辐​射​宝​藏
+MAPNODE_LOOT_TREASURE_IRRADIATEDOBJECT_DESC,An irradiated treasure lies ahead...,,Más adelante hay un tesoro irradiado...,Un trésor irradié vous attend...,Vor dir liegt ein verstrahlter Schatz&nbsp;…,Più avanti c'è un tesoro irradiato...,Um tesouro irradiado está logo adiante...,Впереди лежит облучённое сокровище...,앞에 방사능에 오염된 보물이 놓여 있습니다...,こ​の​先​に​放​射​線​を​浴​び​た​お​宝​が​あ​る...,前​方​有​一​份​受​了​辐​射​的​宝​藏……
+MAPNODE_SHOP_WATERSHOP_NAME,Water Shop,,Tienda de agua,Boutique d'eau,Wasserladen,Negozio d'Acqua,Loja de Água,Водный магазин,물 상점,水​の​ショップ,水​店
+MAPNODE_SHOP_WATERSHOP_DESC,Feeling dry? Tracy can quench your thirst!,,¿Tienes sed? ¡Tracy puede saciarla!,Assoiffé&nbsp;? Tracy peut étancher votre soif&nbsp;!,Durstig? Tracy kann deinen Durst stillen!,Hai sete? Tracy può dissetarti!,Com sede? Tracy pode matar a sua sede!,Пересохло во рту? Трейси утолит твою жажду!,목이 마른가요? 트레이시가 갈증을 해소해 드립니다!,の​ど​が​渇​い​た？ トレイシー​が​潤​し​て​く​れ​る！,口​渴​了​吗？​特​蕾​茜​能​帮​你​解​渴！
+MAPNODE_SHOP_WATERSHOPCHEAP_NAME,Water Shop,,Tienda de agua,Boutique d'eau,Wasserladen,Negozio d'Acqua,Loja de Água,Водный магазин,물 상점,水​の​ショップ,水​店
+MAPNODE_SHOP_WATERSHOPCHEAP_DESC,Feeling dry? Tracy can quench your thirst!,,¿Tienes sed? ¡Tracy puede saciarla!,Assoiffé&nbsp;? Tracy peut étancher votre soif&nbsp;!,Durstig? Tracy kann deinen Durst stillen!,Hai sete? Tracy può dissetarti!,Com sede? Tracy pode matar a sua sede!,Пересохло во рту? Трейси утолит твою жажду!,목이 마른가요? 트레이시가 갈증을 해소해 드립니다!,の​ど​が​渇​い​た？ トレイシー​が​潤​し​て​く​れ​る！,口​渴​了​吗？​特​蕾​茜​能​帮​你​解​渴！
+MAPNODE_SHOP_BUTCHQUESTMEDICINESHOP_NAME,Medicine Shop,,Tienda de medicinas,Pharmacie,Apotheke,Negozio di Medicine,Loja de Remédios,Аптека,약 상점,薬​の​ショップ,药​店
+MAPNODE_SHOP_BUTCHQUESTMEDICINESHOP_DESC,Feeling sick? Tracy is selling cures for what ails you!,,¿Te encuentras mal? ¡Tracy vende remedios para lo que te aqueje!,Malade&nbsp;? Tracy vend des remèdes pour ce qui vous afflige&nbsp;!,Fühlst du dich krank? Tracy verkauft Heilmittel gegen deine Leiden!,Ti senti male? Tracy vende cure per ciò che ti affligge!,Está doente? Tracy está vendendo curas para o que te aflige!,Плохо себя чувствуешь? Трейси продаёт лекарства от всех хворей!,몸이 아픈가요? 트레이시가 병을 고칠 약을 팔고 있습니다!,具​合​が​悪​い？ トレイシー​が​病​に​効​く​薬​を​売っ​て​い​る！,不​舒​服​吗？​特​蕾​茜​在​卖​能​治​好​你​的​药！
+MAPNODE_SPECIALEVENT_CRATERWEATHEREVENT_NAME,Special Event,,Evento especial,Événement spécial,Besonderes Ereignis,Evento Speciale,Evento Especial,Особое событие,특별 이벤트,特​別​イベント,特​殊​事​件
+MAPNODE_SPECIALEVENT_CRATERWEATHEREVENT_DESC,Choose what weather phenomena the Crater shall experience...,,Elige qué fenómenos meteorológicos experimentará el cráter...,Choisissez quel phénomène météo le Cratère va connaître...,"Wähle, welches Wetterphänomen den Krater heimsuchen soll&nbsp;…",Scegli quali fenomeni meteorologici vivrà il Cratere...,Escolha quais fenômenos climáticos a Cratera vai enfrentar...,"Выбери, какие погодные явления обрушатся на Кратер...",크레이터에 어떤 기상 현상이 일어날지 선택하세요...,クレーター​に​起​こ​す​気​象​現​象​を​選​ぼ​う...,选​择​陨​石​坑​将​经​历​什​么​天​气​现​象……
+MAPNODE_SPECIALEVENT_STACYMUTANT1_NAME,Special Event,,Evento especial,Événement spécial,Besonderes Ereignis,Evento Speciale,Evento Especial,Особое событие,특별 이벤트,特​別​イベント,特​殊​事​件
+MAPNODE_SPECIALEVENT_STACYMUTANT1_DESC,A test chamber with many buttons lies ahead...,,Más adelante hay una cámara de pruebas con muchos botones...,Une salle de test pleine de boutons vous attend...,Vor dir liegt eine Testkammer mit vielen Knöpfen&nbsp;…,Più avanti c'è una camera di prova con tanti pulsanti...,Uma câmara de testes com muitos botões está logo adiante...,Впереди испытательная камера с кучей кнопок...,앞에 버튼이 잔뜩 달린 실험실이 있습니다...,こ​の​先​に​ボタン​だ​ら​け​の​実​験​室​が​あ​る...,前​方​有​一​间​布​满​按​钮​的​实​验​室……
+MAPNODE_SPECIALEVENT_QUEST_THROBBINGARTERY_NAME,Throbbing Artery,,Arteria palpitante,Artère lancinante,Pulsierende Arterie,Arteria Pulsante,Artéria Pulsante,Пульсирующая артерия,꿈틀거리는 동맥,ミャク​う​つ​動​脈,搏​动​的​动​脉
+MAPNODE_SPECIALEVENT_QUEST_THROBBINGARTERY_DESC,A throbbing heap of flesh rests at the end of the Boneyard...,,Al final del cementerio reposa un montón de carne palpitante...,Un amas de chair lancinant repose au bout du Cimetière...,Am Ende des Friedhofs ruht ein pulsierender Fleischhaufen&nbsp;…,Un mucchio pulsante di carne giace alla fine del Cimitero...,Um monte pulsante de carne repousa no fim do Cemitério...,В конце Кладбища покоится пульсирующая груда плоти...,묘지 끝에 꿈틀거리는 살덩이가 놓여 있습니다...,ボーンヤード​の​果​て​に、​脈​打​つ​肉​の​か​た​ま​り​が​あ​る...,墓​园​的​尽​头​有​一​堆​搏​动​的​血​肉……
+MAPNODE_SPECIALEVENT_QUEST_THROBBINGARTERY2_NAME,Throbbing Artery,,Arteria palpitante,Artère lancinante,Pulsierende Arterie,Arteria Pulsante,Artéria Pulsante,Пульсирующая артерия,꿈틀거리는 동맥,ミャク​う​つ​動​脈,搏​动​的​动​脉
+MAPNODE_SPECIALEVENT_QUEST_THROBBINGARTERY2_DESC,"A throbbing heap of flesh rests at the end of the Boneyard, drained of blood...",,"Al final del cementerio reposa un montón de carne palpitante, desangrado...","Un amas de chair lancinant repose au bout du Cimetière, vidé de son sang...","Am Ende des Friedhofs ruht ein pulsierender, blutleerer Fleischhaufen&nbsp;…","Un mucchio pulsante di carne giace alla fine del Cimitero, prosciugato del sangue...","Um monte pulsante de carne repousa no fim do Cemitério, drenado de sangue...","В конце Кладбища покоится пульсирующая груда плоти, лишённая крови...",묘지 끝에 피가 빠진 꿈틀거리는 살덩이가 놓여 있습니다...,ボーンヤード​の​果​て​に、​血​を​抜​か​れ​た​脈​打​つ​肉​の​か​た​ま​り​が​あ​る...,墓​园​的​尽​头​有​一​堆​搏​动​的​血​肉，​血​已​经​被​抽​干​了……
+MAPNODE_SPECIALEVENT_QUEST_WALLOFFLESH_NAME,Wall of Flesh,,Muro de carne,Mur de chair,Fleischmauer,Muro di Carne,Parede de Carne,Стена из плоти,살점의 장벽,肉​の​壁,血​肉​之​墙
+MAPNODE_SPECIALEVENT_QUEST_WALLOFFLESH_DESC,An obstructive wall of flesh with a cube-shaped hole rests at the end of the Caves...,,"Al final de las cuevas hay un muro de carne que bloquea el paso, con un agujero con forma de cubo...","Un mur de chair qui bloque le passage, percé d'un trou en forme de cube, se dresse au bout des Grottes...",Am Ende der Höhlen versperrt eine Fleischmauer mit einem würfelförmigen Loch den Weg&nbsp;…,"Un muro di carne che sbarra la strada, con un buco a forma di cubo, si trova alla fine delle Caverne...",Uma parede de carne obstrutiva com um buraco em forma de cubo repousa no fim das Cavernas...,В конце Пещер возвышается непроходимая стена из плоти с дырой в форме куба...,"동굴 끝에 정육면체 모양의 구멍이 뚫린, 길을 막는 살점의 벽이 있습니다...",洞​窟​の​果​て​に、​立​方​体​の​穴​が​空​い​た​肉​の​壁​が​立​ち​ふ​さ​がっ​て​い​る...,山​洞​的​尽​头​有​一​堵​挡​路​的​血​肉​之​墙，​上​面​有​个​方​形​的​洞……
+MAPNODE_SPECIALEVENT_QUEST_WALLOFFLESH2_NAME,Wall of Flesh,,Muro de carne,Mur de chair,Fleischmauer,Muro di Carne,Parede de Carne,Стена из плоти,살점의 장벽,肉​の​壁,血​肉​之​墙
+MAPNODE_SPECIALEVENT_QUEST_WALLOFFLESH2_DESC,An obstructive wall of flesh rests at the end of the Caves...,,Al final de las cuevas hay un muro de carne que bloquea el paso...,Un mur de chair qui bloque le passage se dresse au bout des Grottes...,Am Ende der Höhlen versperrt eine Fleischmauer den Weg&nbsp;…,Un muro di carne che sbarra la strada si trova alla fine delle Caverne...,Uma parede de carne obstrutiva repousa no fim das Cavernas...,В конце Пещер возвышается непроходимая стена из плоти...,동굴 끝에 길을 막는 살점의 벽이 있습니다...,洞​窟​の​果​て​に、​肉​の​壁​が​立​ち​ふ​さ​がっ​て​い​る...,山​洞​的​尽​头​有​一​堵​挡​路​的​血​肉​之​墙……
+MAPNODE_SPECIALEVENT_QUEST_MEATWORLDALTAR_NAME,Meat Altar,,Altar de carne,Autel de chair,Fleischaltar,Altare di Carne,Altar de Carne,Мясной алтарь,육신의 제단,肉​の​祭​壇,肉​祭​坛
+MAPNODE_SPECIALEVENT_QUEST_MEATWORLDALTAR_DESC,A throbbing altar of meat lies at the entrance of the Throbbing Domain...,,A la entrada del Dominio Palpitante hay un altar de carne palpitante...,Un autel de viande lancinant se trouve à l'entrée du Domaine lancinant...,Am Eingang des Pulsierenden Reichs liegt ein pulsierender Fleischaltar&nbsp;…,Un altare di carne pulsante si trova all'ingresso del Regno Pulsante...,Um altar de carne pulsante fica na entrada do Domínio Pulsante...,У входа в Пульсирующее королевство стоит пульсирующий мясной алтарь...,움찔거리는 영지 입구에 꿈틀거리는 고기 제단이 놓여 있습니다...,ミャク​う​つ​王​国​の​入​り​口​に、​脈​打​つ​肉​の​祭​壇​が​あ​る...,搏​动​之​地​的​入​口​处​有​一​座​搏​动​的​肉​祭​坛……
+MAPNODE_SPECIALEVENT_QUEST_MOONOBELISK_NAME,Obelisk,,Obelisco,Obélisque,Obelisk,Obelisco,Obelisco,Обелиск,오벨리스크,オベリスク,方​碑
+MAPNODE_SPECIALEVENT_QUEST_MOONOBELISK_DESC,"A strange black obelisk rests at the end of the Moon, emerging halfway...",,Al final de la luna hay un extraño obelisco negro que emerge a medias...,Un étrange obélisque noir à moitié sorti de terre repose au bout de la Lune...,Am Ende des Mondes ragt ein seltsamer schwarzer Obelisk halb aus dem Boden&nbsp;…,"Uno strano obelisco nero si trova alla fine della Luna, emerso per metà...","Um estranho obelisco negro repousa no fim da Lua, emergindo pela metade...",В конце Луны наполовину выступает из земли странный чёрный обелиск...,달 끝에 기묘한 검은 오벨리스크가 반쯤 솟아 있습니다...,月​面​の​果​て​に、​半​分​だ​け​姿​を​現​し​た​奇​妙​な​黒​い​オベリスク​が​あ​る...,月​球​的​尽​头​有​一​座​奇​怪​的​黑​色​方​碑，​露​出​了​一​半……
+MAPNODE_SPECIALEVENT_QUEST_MOONOBELISKRAISED_NAME,Obelisk,,Obelisco,Obélisque,Obelisk,Obelisco,Obelisco,Обелиск,오벨리스크,オベリスク,方​碑
+MAPNODE_SPECIALEVENT_QUEST_MOONOBELISKRAISED_DESC,A strange black obelisk rests at the end of the Moon...,,Al final de la luna hay un extraño obelisco negro...,Un étrange obélisque noir repose au bout de la Lune...,Am Ende des Mondes steht ein seltsamer schwarzer Obelisk&nbsp;…,Uno strano obelisco nero si trova alla fine della Luna...,Um estranho obelisco negro repousa no fim da Lua...,В конце Луны стоит странный чёрный обелиск...,달 끝에 기묘한 검은 오벨리스크가 서 있습니다...,月​面​の​果​て​に、​奇​妙​な​黒​い​オベリスク​が​あ​る...,月​球​的​尽​头​有​一​座​奇​怪​的​黑​色​方​碑……
+MAPNODE_SPECIALEVENT_QUEST_MOONOBELISKGLOWING_NAME,Obelisk,,Obelisco,Obélisque,Obelisk,Obelisco,Obelisco,Обелиск,오벨리스크,オベリスク,方​碑
+MAPNODE_SPECIALEVENT_QUEST_MOONOBELISKGLOWING_DESC,A strange black obelisk rests at the end of the Moon...,,Al final de la luna hay un extraño obelisco negro...,Un étrange obélisque noir repose au bout de la Lune...,Am Ende des Mondes steht ein seltsamer schwarzer Obelisk&nbsp;…,Uno strano obelisco nero si trova alla fine della Luna...,Um estranho obelisco negro repousa no fim da Lua...,В конце Луны стоит странный чёрный обелиск...,달 끝에 기묘한 검은 오벨리스크가 서 있습니다...,月​面​の​果​て​に、​奇​妙​な​黒​い​オベリスク​が​あ​る...,月​球​的​尽​头​有​一​座​奇​怪​的​黑​色​方​碑……
+MAPNODE_SPECIALEVENT_QUEST_COREOBELISK_NAME,Obelisk,,Obelisco,Obélisque,Obelisk,Obelisco,Obelisco,Обелиск,오벨리스크,オベリスク,方​碑
+MAPNODE_SPECIALEVENT_QUEST_COREOBELISK_DESC,"A strange black obelisk rests at the end of the Core, emerging halfway...",,Al final del núcleo hay un extraño obelisco negro que emerge a medias...,Un étrange obélisque noir à moitié sorti de terre repose au bout du Noyau...,Am Ende des Kerns ragt ein seltsamer schwarzer Obelisk halb aus dem Boden&nbsp;…,"Uno strano obelisco nero si trova alla fine del Nucleo, emerso per metà...","Um estranho obelisco negro repousa no fim do Núcleo, emergindo pela metade...",В конце Ядра наполовину выступает из земли странный чёрный обелиск...,코어 끝에 기묘한 검은 오벨리스크가 반쯤 솟아 있습니다...,地​核​の​果​て​に、​半​分​だ​け​姿​を​現​し​た​奇​妙​な​黒​い​オベリスク​が​あ​る...,地​核​的​尽​头​有​一​座​奇​怪​的​黑​色​方​碑，​露​出​了​一​半……
+MAPNODE_SPECIALEVENT_QUEST_COREOBELISKRAISED_NAME,Obelisk,,Obelisco,Obélisque,Obelisk,Obelisco,Obelisco,Обелиск,오벨리스크,オベリスク,方​碑
+MAPNODE_SPECIALEVENT_QUEST_COREOBELISKRAISED_DESC,A strange black obelisk rests at the end of the Core...,,Al final del núcleo hay un extraño obelisco negro...,Un étrange obélisque noir repose au bout du Noyau...,Am Ende des Kerns steht ein seltsamer schwarzer Obelisk&nbsp;…,Uno strano obelisco nero si trova alla fine del Nucleo...,Um estranho obelisco negro repousa no fim do Núcleo...,В конце Ядра стоит странный чёрный обелиск...,코어 끝에 기묘한 검은 오벨리스크가 서 있습니다...,地​核​の​果​て​に、​奇​妙​な​黒​い​オベリスク​が​あ​る...,地​核​的​尽​头​有​一​座​奇​怪​的​黑​色​方​碑……
+MAPNODE_SPECIALEVENT_QUEST_COREOBELISKGLOWING_NAME,Obelisk,,Obelisco,Obélisque,Obelisk,Obelisco,Obelisco,Обелиск,오벨리스크,オベリスク,方​碑
+MAPNODE_SPECIALEVENT_QUEST_COREOBELISKGLOWING_DESC,A strange black obelisk rests at the end of the Core...,,Al final del núcleo hay un extraño obelisco negro...,Un étrange obélisque noir repose au bout du Noyau...,Am Ende des Kerns steht ein seltsamer schwarzer Obelisk&nbsp;…,Uno strano obelisco nero si trova alla fine del Nucleo...,Um estranho obelisco negro repousa no fim do Núcleo...,В конце Ядра стоит странный чёрный обелиск...,코어 끝에 기묘한 검은 오벨리스크가 서 있습니다...,地​核​の​果​て​に、​奇​妙​な​黒​い​オベリスク​が​あ​る...,地​核​的​尽​头​有​一​座​奇​怪​的​黑​色​方​碑……
+MAPNODE_EXIT_SEWERS_DESC,Venture into the Sewers!,,¡Aventúrate en las alcantarillas!,Aventurez-vous dans les Égouts&nbsp;!,Wage dich in die Kanalisation!,Avventurati nelle Fogne!,Aventure-se pelo Esgoto!,Отправляйся в Стоки!,하수도로 모험을 떠나세요!,下​水​道​へ​進​も​う！,前​往​下​水​道！
+MAPNODE_EXIT_JUNKYARD_DESC,Venture into the Junkyard!,,¡Aventúrate en el desguace!,Aventurez-vous dans la Décharge&nbsp;!,Wage dich auf den Schrottplatz!,Avventurati nella Discarica!,Aventure-se pelo Ferro-Velho!,Отправляйся на Свалку!,고철 처리장으로 모험을 떠나세요!,ジャンクヤード​へ​進​も​う！,前​往​汽​车​坟​场！
+MAPNODE_EXIT_CAVES_DESC,Venture into the Caves!,,¡Aventúrate en las cuevas!,Aventurez-vous dans les Grottes&nbsp;!,Wage dich in die Höhlen!,Avventurati nelle Caverne!,Aventure-se pelas Cavernas!,Отправляйся в Пещеры!,동굴로 모험을 떠나세요!,洞​窟​へ​進​も​う！,前​往​山​洞！
+MAPNODE_EXIT_BONEYARD_DESC,Venture into the Boneyard!,,¡Aventúrate en el cementerio!,Aventurez-vous dans le Cimetière&nbsp;!,Wage dich auf den Friedhof!,Avventurati nel Cimitero!,Aventure-se pelo Cemitério!,Отправляйся на Кладбище!,묘지로 모험을 떠나세요!,ボーンヤード​へ​進​も​う！,前​往​墓​园！
+MAPNODE_EXIT_MEATWORLD_DESC,Venture into the Throbbing Domain!,,¡Aventúrate en el Dominio Palpitante!,Aventurez-vous dans le Domaine lancinant&nbsp;!,Wage dich in das Pulsierende Reich!,Avventurati nel Regno Pulsante!,Aventure-se pelo Domínio Pulsante!,Отправляйся в Пульсирующее королевство!,움찔거리는 영지로 모험을 떠나세요!,ミャク​う​つ​王​国​へ​進​も​う！,前​往​搏​动​之​地！
+MAPNODE_EXIT_DESERT_DESC,Venture into the Desert!,,¡Aventúrate en el desierto!,Aventurez-vous dans le Désert&nbsp;!,Wage dich in die Wüste!,Avventurati nel Deserto!,Aventure-se pelo Deserto!,Отправляйся в Пустыню!,사막으로 모험을 떠나세요!,砂​漠​へ​進​も​う！,前​往​沙​漠！
+MAPNODE_EXIT_CRATER_DESC,Venture into the Crater!,,¡Aventúrate en el cráter!,Aventurez-vous dans le Cratère&nbsp;!,Wage dich in den Krater!,Avventurati nel Cratere!,Aventure-se pela Cratera!,Отправляйся в Кратер!,크레이터로 모험을 떠나세요!,クレーター​へ​進​も​う！,前​往​陨​石​坑！
+MAPNODE_EXIT_MOON_DESC,Venture into the Moon!,,¡Aventúrate en la luna!,Aventurez-vous sur la Lune&nbsp;!,Wage dich auf den Mond!,Avventurati sulla Luna!,Aventure-se pela Lua!,Отправляйся на Луну!,달로 모험을 떠나세요!,月​面​へ​進​も​う！,前​往​月​球！
+MAPNODE_EXIT_BUNKER_DESC,Venture into the Bunker!,,¡Aventúrate en el búnker!,Aventurez-vous dans le Bunker&nbsp;!,Wage dich in den Bunker!,Avventurati nel Bunker!,Aventure-se pelo Bunker!,Отправляйся в Бункер!,벙커로 모험을 떠나세요!,シェルター​へ​進​も​う！,前​往​地​堡！
+MAPNODE_EXIT_CORE_DESC,Venture into the Core!,,¡Aventúrate en el núcleo!,Aventurez-vous dans le Noyau&nbsp;!,Wage dich in den Kern!,Avventurati nel Nucleo!,Aventure-se pelo Núcleo!,Отправляйся в Ядро!,코어로 모험을 떠나세요!,地​核​へ​進​も​う！,前​往​地​核！
+MAPNODE_EXIT_DIMENSIONX_DESC,Venture into the Rift!,,¡Aventúrate en La Grieta!,Aventurez-vous dans la Faille&nbsp;!,Wage dich in den Riss!,Avventurati nella Fenditura!,Aventure-se pela Fissura!,Отправляйся в Разлом!,균열로 모험을 떠나세요!,次​元​の​裂​け​目​へ​進​も​う！,前​往​裂​隙！
+MAPNODE_EXIT_LAB_DESC,Venture into the Lab!,,¡Aventúrate en el laboratorio!,Aventurez-vous dans le Labo&nbsp;!,Wage dich ins Labor!,Avventurati nel Laboratorio!,Aventure-se pelo Laboratório!,Отправляйся в Лабораторию!,연구소로 모험을 떠나세요!,ラボ​へ​進​も​う！,前​往​实​验​室！
+MAPNODE_EXIT_ICEAGE_DESC,Venture into the Ice Age!,,¡Aventúrate en La Edad de Hielo!,Aventurez-vous dans l'Âge de glace&nbsp;!,Wage dich in die Eiszeit!,Avventurati nell'Era Glaciale!,Aventure-se pela Era do Gelo!,Отправляйся в Ледниковый период!,빙하기로 모험을 떠나세요!,氷​河​期​へ​進​も​う！,前​往​冰​河​时​代！
+MAPNODE_EXIT_JURASSIC_DESC,Venture into the Jurassic!,,¡Aventúrate en El Jurásico!,Aventurez-vous dans le Jurassique&nbsp;!,Wage dich in die Jurazeit!,Avventurati nel Giurassico!,Aventure-se pelo Jurássico!,Отправляйся в Юрский период!,쥬라기로 모험을 떠나세요!,ジュラ​紀​へ​進​も​う！,前​往​侏​罗​纪！
+MAPNODE_EXIT_FUTURE_DESC,Venture into Das Füture!,,¡Aventúrate en Das Füture!,Aventurez-vous dans Das Füture&nbsp;!,Wage dich in die Zukunft!,Avventurati in Das Füture!,Aventure-se por Das Füture!,Отправляйся в Дас Бÿдущее!,Das Füture로 모험을 떠나세요!,ナチ・フューツァー​へ​進​も​う！,前​往​达​斯·弗​彻！
+MAPNODE_EXIT_THEEND_DESC,Venture into The End!,,¡Aventúrate en El fin!,Aventurez-vous dans La Fin&nbsp;!,Wage dich ans Ende!,Avventurati verso La Fine!,Aventure-se pelo Fim!,Отправляйся в Конец!,종말로 모험을 떠나세요!,ジ・エンド​へ​進​も​う！,前​往​终​结！
+MAPNODE_EXIT_ENDOFTIME_DESC,Venture into the Infinite!,,¡Aventúrate en El infinito!,Aventurez-vous dans l'Infini&nbsp;!,Wage dich in die Unendlichkeit!,Avventurati nell'Infinito!,Aventure-se pelo Infinito!,Отправляйся в Вечность!,무한으로 모험을 떠나세요!,ジ・インフィニティ​へ​進​も​う！,前​往​无​限​世​界！
+MAPNODE_SPECIALEVENT_QUEST_DIMENSIONXPORTAL_NAME,Rift,,Grieta,Faille,Riss,Fenditura,Fissura,Разлом,균열,次​元​の​裂​け​目,裂​隙
+MAPNODE_SPECIALEVENT_QUEST_DIMENSIONXPORTAL_DESC,Venture into the Rift!,,¡Aventúrate en La Grieta!,Aventurez-vous dans la Faille&nbsp;!,Wage dich in den Riss!,Avventurati nella Fenditura!,Aventure-se pela Fissura!,Отправляйся в Разлом!,균열로 모험을 떠나세요!,次​元​の​裂​け​目​へ​進​も​う！,前​往​裂​隙！
+MAPNODE_SPECIALEVENT_QUEST_VOLCANO_NAME,Volcano,,Volcán,Volcan,Vulkan,Vulcano,Vulcão,Вулкан,화산,火​山,火​山
+MAPNODE_SPECIALEVENT_QUEST_VOLCANO_DESC,A mountainous volcano bubbles at the end of the Jurassic...,,Al final del Jurásico burbujea un enorme volcán...,Un volcan gigantesque bouillonne au bout du Jurassique...,Am Ende der Jurazeit brodelt ein gewaltiger Vulkan&nbsp;…,Un vulcano imponente ribolle alla fine del Giurassico...,Um vulcão montanhoso borbulha no fim do Jurássico...,В конце Юрского периода бурлит огромный вулкан...,쥬라기 끝에서 산처럼 거대한 화산이 부글거리고 있습니다...,ジュラ​紀​の​果​て​で、​巨​大​な​火​山​が​煮​え​た​ぎっ​て​い​る...,侏​罗​纪​的​尽​头​有​一​座​冒​着​泡​的​高​山​火​山……
+MAPNODE_SPECIALEVENT_QUEST_ORB_NAME,Glowing Orb,,Orbe brillante,Orbe lumineux,Strahlende Kugel,Sfera Luminosa,Orbe Brilhante,Светящаяся сфера,빛나는 오브,光​る​オーブ,发​光​的​球
+MAPNODE_SPECIALEVENT_QUEST_ORB_DESC,"The orb radiates a mysterious, immense warmth...",,El orbe irradia un calor misterioso e inmenso...,L'orbe dégage une immense chaleur mystérieuse...,"Die Kugel strahlt eine geheimnisvolle, gewaltige Wärme aus&nbsp;…",La sfera irradia un calore misterioso e immenso...,O orbe irradia um calor misterioso e imenso...,"Сфера излучает таинственное, огромное тепло...",오브에서 신비롭고 엄청난 온기가 뿜어져 나옵니다...,オーブ​か​ら​神​秘​的​で​強​烈​な​ぬ​く​も​り​が​あ​ふ​れ​て​い​る...,这​颗​球​散​发​着​神​秘​而​强​烈​的​温​暖……
+MAPNODE_SPECIALEVENT_QUEST_BROKENTIMEMACHINE_NAME,Time Machine,,Máquina del tiempo,Machine temporelle,Die Zeitmaschine,Macchina del Tempo,Máquina do Tempo,Машина времени,타임머신,タイムマシン,时​间​机​器
+MAPNODE_SPECIALEVENT_QUEST_BROKENTIMEMACHINE_DESC,One of Dr. Beanies' inventions lies idle...,,Uno de los inventos del Dr. Beanies está inactivo...,Une des inventions du Dr Beanies est à l'arrêt...,Eine von Dr. Beanies' Erfindungen steht ungenutzt herum&nbsp;…,Una delle invenzioni del Dottor Beanies giace inattiva...,Uma das invenções do Dr. Beanies está parada...,Здесь без дела стоит одно из изобретений Доктора П. О. Душечкина...,닥터 비니스의 발명품 하나가 멈춰 있습니다...,Ｄ​ｒ．​ビーニーズ​の​発​明​品​の​ひ​と​つ​が​放​置​さ​れ​て​い​る...,比​尼​斯​博​士​的​一​项​发​明​闲​置​在​这​里……
+MAPNODE_SPECIALEVENT_QUEST_TIMEMACHINE_NAME,Time Machine,,Máquina del tiempo,Machine temporelle,Die Zeitmaschine,Macchina del Tempo,Máquina do Tempo,Машина времени,타임머신,タイムマシン,时​间​机​器
+MAPNODE_SPECIALEVENT_QUEST_TIMEMACHINE_DESC,Venture into the past or the future!,,¡Aventúrate en el pasado o en el futuro!,Aventurez-vous dans le passé ou le futur&nbsp;!,Wage dich in die Vergangenheit oder die Zukunft!,Avventurati nel passato o nel futuro!,Aventure-se pelo passado ou pelo futuro!,Отправляйся в прошлое или будущее!,과거나 미래로 모험을 떠나세요!,過​去​か​未​来​へ​進​も​う！,前​往​过​去​或​未​来！
+MAPNODE_SPECIALEVENT_QUEST_TIMEMACHINEICEAGE_NAME,Time Machine,,Máquina del tiempo,Machine temporelle,Die Zeitmaschine,Macchina del Tempo,Máquina do Tempo,Машина времени,타임머신,タイムマシン,时​间​机​器
+MAPNODE_SPECIALEVENT_QUEST_TIMEMACHINEICEAGE_DESC,Venture further into the past!,,¡Aventúrate más lejos en el pasado!,Aventurez-vous plus loin dans le passé&nbsp;!,Wage dich weiter in die Vergangenheit!,Avventurati più indietro nel passato!,Aventure-se ainda mais pelo passado!,Отправляйся ещё дальше в прошлое!,더 먼 과거로 모험을 떠나세요!,さ​ら​に​過​去​へ​進​も​う！,前​往​更​遥​远​的​过​去！
+MAPNODE_SPECIALEVENT_QUEST_TIMEMACHINEFUTURE_NAME,Time Machine,,Máquina del tiempo,Machine temporelle,Die Zeitmaschine,Macchina del Tempo,Máquina do Tempo,Машина времени,타임머신,タイムマシン,时​间​机​器
+MAPNODE_SPECIALEVENT_QUEST_TIMEMACHINEFUTURE_DESC,Venture further into the future!,,¡Aventúrate más lejos en el futuro!,Aventurez-vous plus loin dans le futur&nbsp;!,Wage dich weiter in die Zukunft!,Avventurati più avanti nel futuro!,Aventure-se ainda mais pelo futuro!,Отправляйся ещё дальше в будущее!,더 먼 미래로 모험을 떠나세요!,さ​ら​に​未​来​へ​進​も​う！,前​往​更​遥​远​的​未​来！
+MAPNODE_SPECIALEVENT_QUEST_TIMEMACHINEJURASSIC_NAME,Time Machine,,Máquina del tiempo,Machine temporelle,Die Zeitmaschine,Macchina del Tempo,Máquina do Tempo,Машина времени,타임머신,タイムマシン,时​间​机​器
+MAPNODE_SPECIALEVENT_QUEST_TIMEMACHINEJURASSIC_DESC,Dr. Beanies' time machine lies ahead...,,Más adelante está la máquina del tiempo del Dr. Beanies...,La machine temporelle du Dr Beanies vous attend...,Vor dir liegt Dr. Beanies' Zeitmaschine&nbsp;…,Più avanti c'è la macchina del tempo del Dottor Beanies...,A máquina do tempo do Dr. Beanies está logo adiante...,Впереди машина времени Доктора П. О. Душечкина...,앞에 닥터 비니스의 타임머신이 있습니다...,こ​の​先​に​Ｄ​ｒ．​ビーニーズ​の​タイムマシン​が​あ​る...,前​方​是​比​尼​斯​博​士​的​时​间​机​器……
+MAPNODE_SPECIALEVENT_QUEST_TIMEMACHINETHEEND_NAME,Time Machine,,Máquina del tiempo,Machine temporelle,Die Zeitmaschine,Macchina del Tempo,Máquina do Tempo,Машина времени,타임머신,タイムマシン,时​间​机​器
+MAPNODE_SPECIALEVENT_QUEST_TIMEMACHINETHEEND_DESC,Dr. Beanies' time machine lies ahead...,,Más adelante está la máquina del tiempo del Dr. Beanies...,La machine temporelle du Dr Beanies vous attend...,Vor dir liegt Dr. Beanies' Zeitmaschine&nbsp;…,Più avanti c'è la macchina del tempo del Dottor Beanies...,A máquina do tempo do Dr. Beanies está logo adiante...,Впереди машина времени Доктора П. О. Душечкина...,앞에 닥터 비니스의 타임머신이 있습니다...,こ​の​先​に​Ｄ​ｒ．​ビーニーズ​の​タイムマシン​が​あ​る...,前​方​是​比​尼​斯​博​士​的​时​间​机​器……
+MAPNODE_SPECIALEVENT_QUEST_DEADKING_NAME,Dead King,,Rey muerto,Le Roi Mort,Lang lebe der König,Re Morto,Rei Morto,Мёртвый король,죽은 왕,死​ん​だ​王,死​去​的​国​王
+MAPNODE_SPECIALEVENT_QUEST_DEADKING_DESC,The corpse of the King lies ahead...,,Más adelante yace el cadáver del Rey...,Le cadavre du Roi vous attend...,Vor dir liegt die Leiche des Königs&nbsp;…,Più avanti giace il cadavere del Re...,O cadáver do Rei está logo adiante...,Впереди лежит труп Короля...,앞에 왕의 시체가 놓여 있습니다...,こ​の​先​に​王​の​死​体​が​あ​る...,前​方​是​国​王​的​尸​体……
+MAPNODE_SPECIALEVENT_QUEST_DIMENSIONXRIFT_NAME,Chaos Head,,Cabeza del Caos,Tête du Chaos,Chaoskopf,Testa del Caos,Cabeça do Caos,Голова Хаоса,카오스의 머리,カオス​の​頭,混​沌​之​首
+MAPNODE_SPECIALEVENT_QUEST_DIMENSIONXRIFT_DESC,The head of Chaos lies ahead...,,Más adelante yace la cabeza del Caos...,La tête du Chaos vous attend...,Vor dir liegt der Kopf des Chaos&nbsp;…,Più avanti giace la testa del Caos...,A cabeça do Caos está logo adiante...,Впереди голова Хаоса...,앞에 카오스의 머리가 놓여 있습니다...,こ​の​先​に​カオス​の​頭​が​あ​る...,前​方​是​混​沌​的​头​颅……
+MAPNODE_SPECIALEVENT_QUEST_DEADGOD_NAME,Dead God,,Dios muerto,Le Dieu Mort,Gott ist tot,Dio Morto,Deus Morto,Мёртвый бог,죽은 신,死​ん​だ​神,死​去​的​上​帝
+MAPNODE_SPECIALEVENT_QUEST_DEADGOD_DESC,The body of the Child lies ahead...,,Más adelante yace el cuerpo del Niño...,Le corps de l'Enfant vous attend...,Vor dir liegt der Körper des Kindes&nbsp;…,Più avanti giace il corpo del Bambino...,O corpo da Criança está logo adiante...,Впереди лежит тело Дитя...,앞에 아이의 시신이 놓여 있습니다...,こ​の​先​に​子​ど​も​の​体​が​あ​る...,前​方​是​那​个​孩​子​的​身​体……
+EVENT_ODDS_VERY_POSITIVE,Very Positive,,Muy positivo,Très positif,Sehr positiv,Molto positivo,Muito Positivo,Очень положительно,매우 긍정적,と​て​も​良​い,非​常​正​面
+EVENT_ODDS_POSITIVE,Positive,,Positivo,Positif,Positiv,Positivo,Positivo,Положительно,긍정적,良​い,正​面
+EVENT_ODDS_NEGATIVE,Negative,,Negativo,Négatif,Negativ,Negativo,Negativo,Отрицательно,부정적,悪​い,负​面
+EVENT_ODDS_VERY_NEGATIVE,Very Negative,,Muy negativo,Très négatif,Sehr negativ,Molto negativo,Muito Negativo,Очень отрицательно,매우 부정적,と​て​も​悪​い,非​常​负​面
+EVENT_ODDS_NEUTRAL,Neutral,,Neutral,Neutre,Neutral,Neutrale,Neutro,Нейтрально,중립,普​通,中​性
+ENCOUNTER_PREVIEW_RETURN_NAME,Return,,Regreso,Revenir,Rückkehr,Ritorna,Retornar,Возвращение,돌아가기,も​ど​る,返​回
+ENCOUNTER_PREVIEW_RETURN_DESC,Go back to the map.,,Vuelve al mapa.,Retourner à la carte.,Zurück zur Karte.,Torna alla mappa.,Volte ao mapa.,Вернуться на карту.,지도로 돌아갑니다.,マップ​に​戻​る。,回​到​地​图。
+ENCOUNTER_PREVIEW_WATERMARK,Preview,,Vista previa,Aperçu,Vorschau,Anteprima,Prévia,Предпросмотр,미리보기,プレビュー,预​览
+MOD_KEYWORD_STRUP_BOX,"Strength increased.
+Strength affects melee attack and melee ability damage.",,"La fuerza aumenta.
+La fuerza afecta al daño de los ataques y las habilidades cuerpo a cuerpo.","Force augmentée.
+La force affecte les dégâts des attaques et compétences au corps-à-corps.","Stärke erhöht.
+Stärke wirkt sich auf den Schaden von Nahkampfangriffen und -fähigkeiten aus.","La forza aumenta.
+La forza influenza l'attacco corpo a corpo e il danno delle abilità corpo a corpo.","Força aumentada.
+A força afeta o dano de ataques e habilidades corpo-a-corpo.","Сила повышена.
+Сила влияет на урон ближних атак и абилок ближнего боя.","힘이 증가했습니다.
+힘은 근접 공격과 근접 능력 공격력에 영향을 줍니다.","パワー​が​アップ​す​る。
+パワー​は​近​接​攻​撃​と​近​接​アビリティ​の​ダメージ​を​決​め​る。","力​量​提​升。
+力​量​影​响​近​身​攻​击​和​近​身​能​力​的​伤​害。"
+MOD_KEYWORD_STRDOWN_BOX,"Strength decreased.
+Strength affects melee attack and melee ability damage.",,"La fuerza se reduce.
+La fuerza afecta al daño de los ataques y las habilidades cuerpo a cuerpo.","Force diminuée.
+La force affecte les dégâts des attaques et compétences au corps-à-corps.","Stärke verringert.
+Stärke wirkt sich auf den Schaden von Nahkampfangriffen und -fähigkeiten aus.","La forza diminuisce.
+La forza influenza l'attacco corpo a corpo e il danno delle abilità corpo a corpo.","Força diminuída.
+A força afeta o dano de ataques e habilidades corpo-a-corpo.","Сила понижена.
+Сила влияет на урон ближних атак и абилок ближнего боя.","힘이 감소했습니다.
+힘은 근접 공격과 근접 능력 공격력에 영향을 줍니다.","パワー​が​ダウン​す​る。
+パワー​は​近​接​攻​撃​と​近​接​アビリティ​の​ダメージ​を​決​め​る。","力​量​下​降。
+力​量​影​响​近​身​攻​击​和​近​身​能​力​的​伤​害。"
+MOD_KEYWORD_DEXUP_BOX,"Dexterity increased.
+Dexterity affects ranged attack and ranged ability damage.",,"La destreza aumenta.
+La destreza afecta al daño de los ataques y las habilidades a distancia.","Dextérité augmentée.
+La dextérité affecte les dégâts des attaques et compétences à distance.","Geschicklichkeit erhöht.
+Geschicklichkeit wirkt sich auf den Schaden von Fernkampfangriffen und -fähigkeiten aus.","La destrezza aumenta.
+La destrezza influenza il danno da attacco a distanza e il danno da abilità a distanza.","Destreza aumentada.
+A destreza afeta o dano de ataques e habilidades à distância.","Ловкость повышена.
+Ловкость влияет на дальние атаки и урон абилок с дальней атакой.","민첩이 증가했습니다.
+민첩은 원거리 공격과 원거리 능력 공격력에 영향을 줍니다.","テクニック​が​アップ​す​る。
+テクニック​は​遠​距​離​攻​撃​と​遠​距​離​アビリティ​の​ダメージ​を​決​め​る。","灵​巧​提​升。
+灵​巧​影​响​远​程​攻​击​和​远​程​能​力​的​伤​害。"
+MOD_KEYWORD_DEXDOWN_BOX,"Dexterity decreased.
+Dexterity affects ranged attack and ranged ability damage.",,"La destreza se reduce.
+La destreza afecta al daño de los ataques y las habilidades a distancia.","Dextérité diminuée.
+La dextérité affecte les dégâts des attaques et compétences à distance.","Geschicklichkeit verringert.
+Geschicklichkeit wirkt sich auf den Schaden von Fernkampfangriffen und -fähigkeiten aus.","La destrezza diminuisce.
+La destrezza influenza il danno da attacco a distanza e il danno da abilità a distanza.","Destreza diminuída.
+A destreza afeta o dano de ataques e habilidades à distância.","Ловкость понижена.
+Ловкость влияет на дальние атаки и урон абилок с дальней атакой.","민첩이 감소했습니다.
+민첩은 원거리 공격과 원거리 능력 공격력에 영향을 줍니다.","テクニック​が​減​少​す​る。
+テクニック​は​遠​距​離​攻​撃​と​遠​距​離​アビリティ​の​ダメージ​を​決​め​る。","灵​巧​下​降。
+灵​巧​影​响​远​程​攻​击​和​远​程​能​力​的​伤​害。"
+MOD_KEYWORD_CONUP_BOX,"Constitution increased.
+Constitution affects max health and post-battle health regen.",,"La constitución aumenta.
+La constitución afecta al máximo de salud y a la regeneración de salud tras el combate.","Constitution augmentée.
+La constitution affecte les PV max. et la régénération de PV après les combats.","Konstitution erhöht.
+Konstitution wirkt sich auf max. Gesundheit und Lebensregeneration nach dem Kampf aus.","La costituzione aumenta.
+La costituzione influenza la salute massima e la rigenerazione della salute dopo le battaglie.","Constituição aumentada.
+A constituição afeta a saúde máxima e a regeneração de saúde pós-batalha.","Телосложение улучшено.
+Телосложение влияет на максимальное здоровье и восстановление здоровья после боя.","체력이 증가했습니다.
+체력은 최대 체력과 전투 후 체력 회복치에 영향을 줍니다.","タフネス​が​アップ​す​る。
+タフネス​は、​体​力​最​大​値​と​バトル​後​に​自​動​回​復​す​る​体​力​量​を​決​め​る。","体​质​提​升。
+体​质​影​响​生​命​上​限，​也​影​响​生​命​在​战​斗​结​束​之​后​的​自​然​恢​复。"
+MOD_KEYWORD_CONDOWN_BOX,"Constitution decreased.
+Constitution affects max health and post-battle health regen.",,"La constitución se reduce.
+La constitución afecta al máximo de salud y a la regeneración de salud tras el combate.","Constitution diminuée.
+La constitution affecte les PV max. et la régénération de PV après les combats.","Konstitution verringert.
+Konstitution wirkt sich auf max. Gesundheit und Lebensregeneration nach dem Kampf aus.","La costituzione diminuisce.
+La costituzione influenza la salute massima e la rigenerazione della salute dopo le battaglie.","Constituição diminuída.
+A constituição afeta a saúde máxima e a regeneração de saúde pós-batalha.","Телосложение ухудшено.
+Телосложение влияет на максимальное здоровье и восстановление здоровья после боя.","체력이 감소했습니다.
+체력은 최대 체력과 전투 후 체력 회복치에 영향을 줍니다.","タフネス​が​減​少​す​る。
+タフネス​は、​体​力​最​大​値​と​バトル​後​に​自​動​回​復​す​る​体​力​量​を​決​め​る。","体​质​下​降。
+体​质​影​响​生​命​上​限，​也​影​响​生​命​在​战​斗​结​束​之​后​的​自​然​恢​复。"
+MOD_KEYWORD_INTUP_BOX,"Intelligence increased.
+Intelligence affects mana regen.",,"La inteligencia aumenta.
+La inteligencia afecta a la regeneración de maná.","Intelligence augmentée.
+L'intelligence affecte la régénération de mana.","Intelligenz erhöht.
+Intelligenz wirkt sich auf Manaregeneration aus.","L'intelligenza aumenta.
+L'intelligenza influenza la rigenerazione del mana.","Inteligência aumentada.
+A inteligência afeta a regeneração de mana.","Интеллект повышен.
+Интеллект отвечает за восстановление маны.","지능이 증가했습니다.
+지능은 마나 회복에 영향을 줍니다.","か​し​こ​さ​が​アップ​す​る。
+か​し​こ​さ​は​ターン​ご​と​に​回​復​す​る​マナ​量​を​決​め​る。","智​力​提​升。
+智​力​影​响​魔​能​自​然​恢​复。"
+MOD_KEYWORD_INTDOWN_BOX,"Intelligence decreased.
+Intelligence affects mana regen.",,"La inteligencia se reduce.
+La inteligencia afecta a la regeneración de maná.","Intelligence diminuée.
+L'intelligence affecte la régénération de mana.","Intelligenz verringert.
+Intelligenz wirkt sich auf Manaregeneration aus.","L'intelligenza diminuisce.
+L'intelligenza influenza la rigenerazione del mana.","Inteligência diminuída.
+A inteligência afeta a regeneração de mana.","Интеллект понижен.
+Интеллект отвечает за восстановление маны.","지능이 감소했습니다.
+지능은 마나 회복에 영향을 줍니다.","か​し​こ​さ​が​ダウン​す​る。
+か​し​こ​さ​は​ターン​ご​と​に​回​復​す​る​マナ​量​を​決​め​る。","智​力​下​降。
+智​力​影​响​魔​能​自​然​恢​复。"
+MOD_KEYWORD_CHAUP_BOX,"Charisma increased.
+Charisma affects max mana and initial mana.",,"El carisma aumenta.
+El carisma afecta al maná inicial y al máximo de maná.","Charisme augmenté.
+Le charisme affecte le mana max. et le mana initial.","Charisma erhöht.
+Charisma wirkt sich auf max. Mana und Mana zu Kampfbeginn aus.","Il carisma aumenta.
+Il carisma influenza il mana massimo e il mana iniziale.","Carisma aumentado.
+O carisma afeta a mana máxima e a mana inicial.","Харизма повышена.
+Харизма влияет на максимальную и начальную ману.","카리스마가 증가했습니다.
+카리스마는 최대 마나 및 초기 마나 수치에 영향을 줍니다.","カリスマ​が​アップ​す​る。
+カリスマ​は、​マナ​最​大​値​と​バトル​開​始​時​の​マナ​量​を​決​め​る。","魅​力​提​升。
+魅​力​影​响​魔​能​上​限​和​初​始​魔​能。"
+MOD_KEYWORD_CHADOWN_BOX,"Charisma decreased.
+Charisma affects max mana and initial mana.",,"El carisma se reduce.
+El carisma afecta al maná inicial y al máximo de maná.","Charisme diminué.
+Le charisme affecte le mana max. et le mana initial.","Charisma verringert.
+Charisma wirkt sich auf max. Mana und Mana zu Kampfbeginn aus.","Il carisma diminuisce.
+Il carisma influenza il mana massimo e il mana iniziale.","Carisma diminuído.
+O carisma afeta a mana máxima e a mana inicial.","Харизма понижена.
+Харизма влияет на максимальную и начальную ману.","카리스마가 감소했습니다.
+카리스마는 최대 마나 및 초기 마나 수치에 영향을 줍니다.","カリスマ​が​減​少​す​る。
+カリスマ​は、​マナ​最​大​値​と​バトル​開​始​時​の​マナ​量​を​決​め​る。","魅​力​下​降。
+魅​力​影​响​魔​能​上​限​和​初​始​魔​能。"
+MOD_KEYWORD_SPDUP_BOX,"Speed increased.
+Speed affects movement range and turn order.",,"La velocidad aumenta.
+La velocidad afecta al alcance del movimiento y al orden de los turnos.","Vitesse augmentée.
+La vitesse affecte la portée de déplacement et l'ordre du tour.","Geschwindigkeit erhöht.
+Geschwindigkeit wirkt sich auf die Bewegungsreichweite und die Zugreihenfolge aus.","La velocità aumenta.
+La velocità influenza il raggio di movimento e l'ordine dei turni.","Velocidade aumentada.
+A velocidade afeta o alcance do movimento e a ordem dos turnos.","Скорость повышена.
+Скорость влияет на Область перемещения и порядок хода.","속도가 증가했습니다.
+속도는 턴 순서와 이동 범위에 영향을 줍니다.","す​ば​や​さ​が​アップ​す​る。
+す​ば​や​さ​は​移​動​距​離​と​ターン​順​を​決​め​る。","速​度​提​升。
+速​度​影​响​移​动​范​围​和​回​合​次​序。"
+MOD_KEYWORD_SPWDDOWN_BOX,"Speed decreased.
+Speed affects movement range and turn order.",,"La velocidad se reduce.
+La velocidad afecta al alcance del movimiento y al orden de los turnos.","Vitesse diminuée.
+La vitesse affecte la portée de déplacement et l'ordre du tour.","Geschwindigkeit verringert.
+Geschwindigkeit wirkt sich auf die Bewegungsreichweite und die Zugreihenfolge aus.","La velocità diminuisce.
+La velocità influenza il raggio di movimento e l'ordine dei turni.","Velocidade diminuída.
+A velocidade afeta o alcance do movimento e a ordem dos turnos.","Скорость понижена.
+Скорость влияет на Область перемещения и порядок хода.","속도가 감소했습니다.
+속도는 턴 순서와 이동 범위에 영향을 줍니다.","す​ば​や​さ​が​ダウン​す​る。
+す​ば​や​さ​は​移​動​距​離​と​ターン​順​を​決​め​る。","速​度​下​降。
+速​度​影​响​移​动​范​围​和​回​合​次​序。"
+MOD_KEYWORD_LCKUP_BOX,"Luck increased.
+Luck affects base crit chance and all randomness.",,"La suerte aumenta.
+La suerte afecta a la probabilidad de crítico base y a todo lo que depende del azar.","Chance augmentée.
+La chance affecte les chances de coup critique de base ainsi que toute forme d'aléatoire.","Glück erhöht.
+Glück wirkt sich auf die kritische Trefferchance und alle zufälligen Ereignisse aus.","La fortuna aumenta.
+La fortuna influenza la probabilità di colpo critico base e tutte le casualità.","Sorte aumentada.
+A sorte afeta a chance de crítico base e tudo que é aleatório.","Удача повышена.
+Удача влияет на базовый шанс крита и все случайности.","행운이 증가했습니다.
+행운은 기본 치명타 확률과 모든 무작위 확률 요소에 영향을 줍니다.","ラッキー​が​アップ​す​る。
+ラッキー​は​基​礎​クリティカル​率​と​あ​ら​ゆ​る​ランダム​確​率​を​決​め​る。","运​气​提​升。
+运​气​影​响​基​础​暴​击​几​率​和​所​有​随​机​几​率。"
+MOD_KEYWORD_LCKDOWN_BOX,"Luck decreased.
+Luck affects base crit chance and all randomness.",,"La suerte se reduce.
+La suerte afecta a la probabilidad de crítico base y a todo lo que depende del azar.","Chance diminuée.
+La chance affecte les chances de coup critique de base ainsi que toute forme d'aléatoire.","Glück verringert.
+Glück wirkt sich auf die kritische Trefferchance und alle zufälligen Ereignisse aus.","La fortuna diminuisce.
+La fortuna influenza la probabilità di colpo critico base e tutte le casualità.","Sorte diminuída.
+A sorte afeta a chance de crítico base e tudo que é aleatório.","Удача понижена.
+Удача влияет на базовый шанс крита и все случайности.","행운이 감소했습니다.
+행운은 기본 치명타 확률과 모든 무작위 확률 요소에 영향을 줍니다.","ラッキー​が​ダウン​す​る。
+ラッキー​は​基​礎​クリティカル​率​と​あ​ら​ゆ​る​ランダム​確​率​を​決​め​る。","运​气​下​降。
+运​气​影​响​基​础​暴​击​几​率​和​所​有​随​机​几​率。"
+MOD_KEYWORD_ALLSTATSUP_BOX,All Stats increased.,,Todos los atributos aumentan.,Toutes les stats augmentées.,Alle Attribute erhöht.,Tutte le statistiche aumentano.,Todos os atributos aumentados.,Все статы повышены.,모든 스탯이 증가했습니다.,全​ステータス​が​アップ​す​る。,所​有​属​性​提​升。
+MOD_KEYWORD_ALLSTATSDOWN_BOX,All Stats decreased.,,Todos los atributos se reducen.,Toutes les stats diminuées.,Alle Attribute verringert.,Tutte le statistiche diminuiscono.,Todos os atributos diminuídos.,Все статы понижены.,모든 스탯이 감소했습니다.,全​ステータス​が​ダウン​す​る。,所​有​属​性​下​降。
+MOD_KEYWORD_CRITCHANCEUP_BOX,Crit Chance increased.,,La probabilidad de crítico aumenta.,Chances de coup critique augmentées.,Kritische Trefferchance erhöht.,La probabilità di critico aumenta.,Chance de crítico aumentada.,Шанс крита повышен.,치명타 확률이 증가했습니다.,クリティカル​率​が​アップ​す​る。,暴​击​几​率​提​升。
+MOD_KEYWORD_DODGECHANCE_BOX,Dodge Chance increased.,,La probabilidad de esquiva aumenta.,Chances d'esquive augmentées.,Ausweichchance erhöht.,La probabilità di schivata aumenta.,Chance de Esquiva aumentada.,Шанс уворота повышен.,회피 확률이 증가했습니다.,ドッジ​確​率​が​アップ​す​る。,闪​避​几​率​提​升。
+MOD_KEYWORD_EXTRABASICATTACKS_BOX,Can attack extra times each turn.,,Puede atacar más veces cada turno.,Peut attaquer des fois supplémentaires à chaque tour.,Kann in jedem Zug zusätzliche Male angreifen.,Può attaccare più volte ogni turno.,Pode atacar vezes adicionais a cada turno.,Может атаковать дополнительные разы за ход.,턴마다 추가로 공격할 수 있습니다.,毎​ターン​追​加​で​攻​撃​で​き​る。,每​个​回​合​可​以​额​外​攻​击。
+MOD_KEYWORD_EXTRABASICMOVES_BOX,Can move extra times each turn.,,Puede moverse más veces cada turno.,Peut se déplacer des fois supplémentaires à chaque tour.,Kann sich in jedem Zug zusätzliche Male bewegen.,Può muoversi più volte ogni turno.,Pode se mover vezes adicionais a cada turno.,Может перемещаться дополнительные разы за ход.,턴마다 추가로 이동할 수 있습니다.,毎​ターン​追​加​で​移​動​で​き​る。,每​个​回​合​可​以​额​外​移​动。
+MOD_KEYWORD_HEAVIERHITS_BOX,Physical damage inflicts Bruise this turn.,,El daño físico inflige moratón este turno.,Les dégâts physiques infligent Contusion pendant ce tour.,Physischer Schaden verursacht in diesem Zug Beulen.,I danni fisici infliggono Livido in questo turno.,Dano físico aplica Contusão neste turno.,Физический урон накладывает Синяки в этом ходу.,물리 대미지가 이번 턴에 멍을 부여합니다.,こ​の​ターン、​物​理​ダメージ​で​打​ち​身​を​付​与​す​る。,本​回​合​物​理​伤​害​会​施​加​【瘀​伤】。
+MOD_KEYWORD_HEAVYHITS_BOX,Basic attack inflicts Bruise this turn.,,El ataque básico inflige moratón este turno.,L'attaque de base inflige Contusion pendant ce tour.,Der Grundangriff verursacht in diesem Zug Beulen.,L'attacco base infligge Livido in questo turno.,O ataque básico aplica Contusão neste turno.,Базовая атака накладывает Синяки в этом ходу.,기본 공격이 이번 턴에 멍을 부여합니다.,こ​の​ターン、​基​本​攻​撃​で​打​ち​身​を​付​与​す​る。,本​回​合​普​通​攻​击​会​施​加​【瘀​伤】。
+MOD_KEYWORD_LATEBLOOMER_BOX,Gain All Stats Up 3 when this counts down to 0.,,Obtiene 3 de aumento total cuando este contador llega a 0.,Confère Hausse de stats +3 quand ce compteur atteint 0.,"Erhalte Bonus auf alle Attribute 3, wenn dieser Zähler 0 erreicht.",Ottieni Aumento delle Statistiche 3 quando il conto alla rovescia arriva a 0.,Obtenha Todos os atributos aumentados 3 quando isto chegar a 0.,"Получает Повышение всех статов 3, когда счётчик дойдёт до 0.",이 카운트가 0이 되면 모든 스탯 증가 3을 얻습니다.,カウント​が0に​な​る​と、​全​ステータスアップ3を​ゲット​す​る。,倒​计​时​归0时，​获​得3层​【所​有​属​性​提​升】。
+MOD_KEYWORD_MISSCHANCE_BOX,Miss chance increased.,,La probabilidad de fallo aumenta.,Risques d'échec augmentés.,Wahrscheinlichkeit zu verfehlen erhöht.,La probabilità di mancare aumenta.,Chance de erro aumentada.,Шанс промаха повышен.,빗나갈 확률이 증가했습니다.,ミス​確​率​が​アップ​す​る。,落​空​几​率​提​升。
+MOD_KEYWORD_TEMPINJURYIMMUNITY_BOX,"Cannot receive Injuries for any reason, for a limited number of turns.",,No puede sufrir lesiones por ningún motivo durante un número limitado de turnos.,"Ne peut subir aucune blessure, quelle qu'en soit la raison, pendant un nombre de tours limité.",Kann für eine begrenzte Anzahl von Zügen aus keinem Grund Verletzungen erleiden.,"Non può subire ferite per nessun motivo, per un numero limitato di turni.","Não pode receber ferimentos por nenhum motivo, por um número limitado de turnos.",Не может получать повреждения ни по какой причине в течение ограниченного числа ходов.,제한된 턴 동안 어떤 경우에도 부상을 입지 않습니다.,一​定​ターン​の​間、​ど​ん​な​理​由​で​も​負​傷​を​受​け​な​い。,在​有​限​的​回​合​数​内，​不​会​因​任​何​原​因​落​下​伤​残。

@@ -1,0 +1,5 @@
+EMP { 1 { keyword_tooltips.overwrite { BlastResistance 2 Stun 1 } } 2 { keyword_tooltips.overwrite { BlastResistance 4 Stun 1 } } }
+LightningRod { 1 { keyword_tooltips.overwrite { Tech 1 Metal 1 Robot 1 } } }
+ItsAlive { 1 { keyword_tooltips.overwrite { Charmed 1 SafeDoomed 1 DamageUp 1 } } }
+DemoMan { 1 { keyword_tooltips.overwrite { BlastResistance 2 Tech 1 } } 2 { keyword_tooltips.overwrite { BlastResistance 3 Tech 1 } } }
+Blacksmith { 1 { keyword_tooltips.overwrite { AbilityTooltip Hone AbilityTooltip Hone2 } } }

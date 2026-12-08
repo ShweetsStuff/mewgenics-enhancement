@@ -1,0 +1,3 @@
+DeepDive { keyword_tooltips.overwrite { ReviveNextRound 1 AllStatsUp 1 } }
+DeepDive2 { keyword_tooltips.overwrite { ReviveNextRound 1 AllStatsUp 1 } }
+ChargeFists2 { keyword_tooltips.overwrite { RandomMagicMissile 1 ChargeFists 1 } }

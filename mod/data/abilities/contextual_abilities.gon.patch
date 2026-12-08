@@ -1,0 +1,3 @@
+BreakShortCircuit { keyword_tooltips.overwrite { ShortCircuit 1 } }
+BreakShortCircuit_Familiar { keyword_tooltips.overwrite { ShortCircuit 1 } }
+BreakShortCircuit_Manaless { keyword_tooltips.overwrite { ShortCircuit 1 } }

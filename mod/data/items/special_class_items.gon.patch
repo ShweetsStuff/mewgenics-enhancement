@@ -1,0 +1,3 @@
+Necro_SoulDagger_Charged { keyword_tooltips.overwrite { Leech 1 } }
+SleepDart { keyword_tooltips.overwrite { Sleep 1 } }
+SleepDart2 { keyword_tooltips.overwrite { Sleep 1 } }

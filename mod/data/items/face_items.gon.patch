@@ -1,0 +1,5 @@
+LeechBrood { keyword_tooltips.overwrite { Leeches 1 } }
+MudMask { keyword_tooltips.overwrite { shield 3 FragileDuringElement 1 BrittleDuringElement 1 Fragile 1 Brittle 1 } }
+HitlersMustache { keyword_tooltips.overwrite { PermanentMadness 1 Madness 1 } }
+FleshKid { keyword_tooltips.overwrite { AbilityTooltip BasicJump } }
+StevensFartFace { keyword_tooltips.overwrite { Poison 1 } }

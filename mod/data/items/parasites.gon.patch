@@ -1,0 +1,32 @@
+Tapeworm { keyword_tooltips.overwrite { Poison 1 Cursed 1 } }
+Pinworm { keyword_tooltips.overwrite { Cursed 1 } }
+Ringworm { keyword_tooltips.overwrite { Weakness 3 Cursed 1 } }
+Heartworm { keyword_tooltips.overwrite { Cursed 1 } }
+BotflyLarva { keyword_tooltips.overwrite { Cursed 1 } }
+BrainMaggot { keyword_tooltips.overwrite { Cursed 1 } }
+SpiderEgg { keyword_tooltips.overwrite { SpiderInfested 1 Cursed 1 } }
+SpiderWebber { keyword_tooltips.overwrite { Webbed 1 Cursed 1 } }
+AmoebaHat { keyword_tooltips.overwrite { shield 4 Brace 1 MissChance 10 Cursed 1 } }
+AmoebaNeck { keyword_tooltips.overwrite { shield 4 Brace 1 MissChance 10 Cursed 1 } }
+AmoebaFace { keyword_tooltips.overwrite { shield 4 Brace 1 MissChance 10 Cursed 1 } }
+SoulSucker { keyword_tooltips.overwrite { Cursed 1 } }
+BestBud { keyword_tooltips.overwrite { Cursed 1 } }
+AngryWorm { keyword_tooltips.overwrite { Cursed 1 } }
+HealWorm { keyword_tooltips.overwrite { HealthRegenUp 2 Cursed 1 } }
+CymothoaExigua { keyword_tooltips.overwrite { Cursed 1 } }
+EyeWorm { keyword_tooltips.overwrite { MissChance 10 Cursed 1 } }
+Scabies { keyword_tooltips.overwrite { Bruise 2 Cursed 1 } }
+BeanParasite { keyword_tooltips.overwrite { Confusion 5 Cursed 1 } }
+Cordyceps { keyword_tooltips.overwrite { SpeedUp 1 Cursed 1 } }
+Malaria { keyword_tooltips.overwrite { Cursed 1 } }
+TheTick { keyword_tooltips.overwrite { AllStatsUp -1 Cursed 1 } }
+Parousworm { keyword_tooltips.overwrite { Cursed 1 } }
+Hookworm { keyword_tooltips.overwrite { Cursed 1 } }
+Cooties { keyword_tooltips.overwrite { Weakness 1 Rot 1 SpiderInfested 1 Cursed 1 } }
+Lice { keyword_tooltips.overwrite { Bruise 1 Cursed 1 } }
+SacculinaCarcini { keyword_tooltips.overwrite { shield 5 Cursed 1 } }
+Roundworm { keyword_tooltips.overwrite { Cursed 1 } }
+EuhaplorchisCaliforniensis { keyword_tooltips.overwrite { Confusion 3 Cursed 1 } }
+Beepis { keyword_tooltips.overwrite { Cursed 1 } }
+Feebis { keyword_tooltips.overwrite { DoubleCastSpellThisTurn 1 AbilityTooltip BasicPoke Cursed 1 } }
+Cunch { keyword_tooltips.overwrite { ExtraBasicAttacks_Status 1 ExtraBasicMoves_Status 1 Cursed 1 } }

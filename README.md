@@ -1,0 +1,140 @@
+# Mewgenics General Enhancement Mod
+
+![Thumbnail](screenshots/thumbnail.png)
+
+An enhancement mod for *Mewgenics*. This mod is intended to be a grouped address for a lot of issues with the game which I've had, without infringing on any (major) game balance or broader design decisions. Some of these are addressed by other mods, but I wanted an experience that feels very faithful to the game's presentation and doesn't stick out as an obvious modded addition.
+
+### Clarification
+This mod was developed with the assistance of a large language model.
+
+## Features
+Every feature can be turned off in `settings.ini` (see [Settings](#settings)).
+
+### Speed
+- **Skip EVERYTHING:** Click to skip through many of the game's animations, dialogues, cutscenes and other disruptions. Time to skip cutscenes reduced. With all of these changes, I would estimate a run is about **1.5x faster**. There is a LOT of downtime in this game and I'm surprised it hasn't bugged a lot of people.
+- **Auto-continue:** The game now skips the intro, main menu, and file select, and will go immediately into the file you played last. (Needing to do that song and dance on a lot of games is a pet peeve I have...)
+- **Steven:** Dialogue reduced heavily.
+
+### Clarity
+**English, Español, Français, Deutsch, Italiano, Português (Brasil), Русский, 한국어, 日本語, 简体中文 OK!**
+
+- **Map tooltips:** Every world map node has a title and description upon hover. I wrote these myself, hopefully they slot in nicely!
+- **Battle preview:** Click (or right click) on a battle node to preview the encounter. The game isn't deterministic on run start, so this might not always be accurate.
+- **Event outcomes:** Hover over an option in an event to preview its outcomes and chances.
+- **Rewritten descriptions:** All enemy, item, and ability descriptions have been touched up to be far more detailed. There's a new icon set .swf borrowing from the game's to visually depict descriptions better. Flavor text is preserved when present, so it's not overly clerical. These can be extremely overzealous, but this IS a strategy game, so the more information the better, yeah? 
+- **Upgrade tooltips:** Hovering over an ability will also preview its upgraded version.
+- **Item sets:** item tooltips show each set the item belongs to and how far the cat is to getting them (i.e., `Medical Set (0/3)`).
+
+![Battle Preview](screenshots/preview.png)
+
+![Event Outcomes](screenshots/event.png)
+
+![Rewritten Descriptions](screenshots/enemy.png)
+
+![Upgrade Tooltips](screenshots/upgraded.png)
+
+![Item Sets](screenshots/item_set.png)
+
+### Camera
+- **Adventures:** Zoom and pan around the current chapter to see all of its nodes (and being able to preview their battles).
+- **House:** A better free camera for the house.
+
+![Map Zoom](screenshots/map.png)
+
+![House Zoom](screenshots/house.png)
+
+### Battles
+- **Manual unit pathing:** You can now manually draw a cat's path rather than it being determined by the game's algorithm (this behavior is still in the game).
+- **Visible traps:** Fenrir's traps (or other cases of invisible traps) are now rendered fully. Units will not ignore these when pathfinding. This is a design that could be bested by putting sticky notes on your screen where the traps are, so I feel this is reasonable.
+- **Toadie tell:** Toadies (the enemies that disguise into props in the Caves) will now have a tell for when they Disguise into a prop. Toadies that begin disguised in a battle are not affected. Again, this design is just a "sticky note on screen" issue.
+
+## Settings
+`mods/mewgenics-enhancement/settings.ini` holds one `key = value` line per feature. `1` turns it on, `0` off, and a missing key counts as on. With [Mewtator](https://github.com/dancomstock/mewtator), the same settings show as checkboxes under Mod Settings.
+
+| Key | Feature |
+|---|---|
+| `auto_continue` | Launch straight into the last save |
+| `skip_battle_start` | Click skips the battle intro banners |
+| `skip_battle_end` | Click skips victory and defeat banners |
+| `skip_level_up` | Click skips the level-up transition |
+| `skip_loot_floaters` | Click skips loot flying into the inventory |
+| `skip_map_enter` | Click skips map node transitions |
+| `skip_map_walk` | Click speeds up walking on the map |
+| `skip_npc_intro` | Click skips NPC intros |
+| `skip_event_animations` | Click skips event animations |
+| `skip_cutscenes` | Faster cutscene skip and run cutscene skips |
+| `skip_dialogue` | Hold to skip scripted dialogue |
+| `treasure_room` | Faster treasure chests |
+| `map_camera` | World map zoom and pan |
+| `house_camera` | House zoom and pan |
+| `map_tooltips` | World map node tooltips |
+| `battle_preview` | Enemy portraits in battle node tooltips |
+| `encounter_preview` | Right click preview of a battle |
+| `event_odds` | Event outcome chances and results |
+| `item_sets` | Item set progress tooltips |
+| `upgrade_tooltips` | Upgraded ability and passive tooltips |
+| `path_drawing` | Draw movement paths |
+| `visible_traps` | Enemy traps stay visible |
+| `toadie_tell` | Disguised Toadies give themselves away |
+
+## Install
+The mod has two parts: data (loaded by the game's `-modpaths`) and a DLL (loaded by [Mewjector](https://github.com/githubuser508/mewjector) or the game's `-loaddlls`).
+
+Tested on *Mewgenics* 1.2, build 21712. Game updates can move what the mod hooks: if a feature stops working, `mewgenics-enhancement.log` next to the DLL says which hook went missing.
+
+### With Mewtator and Mewjector
+1. Install [Mewjector](https://github.com/githubuser508/mewjector): `version.dll` and `chainloader.ini` go next to `Mewgenics.exe`.
+2. Put the `mewgenics-enhancement` folder into Mewtator's mods folder, enable it, and turn on DLL mods in Mewtator's settings.
+3. Launch through Mewtator.
+
+### Manually
+1. Copy the `mewgenics-enhancement` folder into the game's `mods` folder (create it if needed), so the DLL ends up at `Mewgenics/mods/mewgenics-enhancement/mewgenics-enhancement.dll`.
+2. Either install Mewjector and add the DLL to the `[LoadOrder]` section of its `chainloader.ini` (Mewjector only scans the top of `mods`, not mod folders):
+   ```ini
+   Mod10=mewgenics-enhancement\mewgenics-enhancement.dll
+   ```
+   and set the game's Steam launch options to:
+   ```
+   %command% -modpaths 1 mods/mewgenics-enhancement
+   ```
+   On Linux (Proton), Wine must be told to use Mewjector's `version.dll` (Mewtator does this itself):
+   ```
+   WINEDLLOVERRIDES="version=n,b" %command% -modpaths 1 mods/mewgenics-enhancement
+   ```
+   Or, without Mewjector, let the game load the DLL itself (it shows a warning box at every launch):
+   ```
+   %command% -modpaths 1 mods/mewgenics-enhancement -loaddlls 1 mods/mewgenics-enhancement/mewgenics-enhancement.dll
+   ```
+   The `1` after each option matters: without a count, the option takes every argument after it.
+
+If the DLL ends up loaded twice (by Mewjector and `-loaddlls`), only the first copy runs.
+
+## Build
+The mod is a Windows DLL, built with MinGW-w64 GCC (C++20) and linked fully static. [MinHook](https://github.com/TsudaKageyu/minhook) is the only dependency, included as a submodule.
+
+After cloning and entering the repository directory, initialize the submodules:
+
+```sh
+git submodule update --init --recursive
+```
+
+### Windows (on Linux)
+```sh
+cmake -B build -DCMAKE_TOOLCHAIN_FILE=cmake/mingw_toolchain.cmake
+cmake --build build -j
+```
+
+### Windows (MSys2)
+```sh
+cmake -B build -G "MinGW Makefiles"
+cmake --build build -j
+```
+
+### Release
+```sh
+cmake --build build --target release
+```
+This writes `build/release/mewgenics-enhancement.zip`: the mod files, the DLL and the licenses, without the log, saved state or edited settings a played build folder collects.
+
+## License
+[CC0 1.0](LICENSE): public domain. [MinHook](https://github.com/TsudaKageyu/minhook) is under its own BSD license, shipped with the mod as `MinHook-LICENSE.txt`.

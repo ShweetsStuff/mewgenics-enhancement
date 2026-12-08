@@ -1,0 +1,4 @@
+OddMedallion { keyword_tooltips.overwrite { Cursed 1 } }
+FishNecklace { keyword_tooltips.overwrite { shield 3 Rot 1 PoisonThorns 1 FlyDamageIncrease 1 DamageUp 1 } }
+RavenFeather { keyword_tooltips.overwrite { SoulLink 1 } }
+NubsCollar { keyword_tooltips.overwrite { AbilityTooltip BellyFlop_BasicMove } }
