@@ -36,8 +36,8 @@ Every feature can be turned off in `settings.ini` (see [Settings](#settings)).
 ![Item Sets](screenshots/item_set.png)
 
 ### Camera
-- **Adventures:** Zoom and pan around the current chapter to see all of its nodes (and being able to preview their battles).
-- **House:** A better free camera for the house.
+- **Adventures:** Zoom and pan around the current chapter to see all of its nodes (and being able to preview their battles). Middle click or left click on non-node area to pan. Mouse wheel to zoom.
+- **House:** A better free camera for the house. Middle click to pan. Mouse wheel to zoom.
 
 ![Map Zoom](screenshots/map.png)
 
