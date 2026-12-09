@@ -1583,7 +1583,7 @@ Spawns Wisps next to it.
 Targets a body up to 3 tiles away. This revives it with 100% [img:hp] HP as a Zombie that joins its team.
 Jumps 2-5 tiles.
 100% chance to jump 1 tile in a straight line when targeted by an enemy.
-Holy damage heals it instead.
+Holy healing damages it instead.
 Each turn, it picks at random between hopping away, licking and reanimating a body. Every other turn, spawning Wisps is also an option.
 Its [img:hp] HP can't drop below 1.
 At 1 [img:hp] HP, it jumps into a cat anywhere, reviving and fully healing it, and possesses it. Down that cat, or have it hit itself, to drive it out:
@@ -1596,7 +1596,7 @@ Genera avispas a su lado.
 Elige como objetivo un cadáver a 3 casillas o menos. Lo resucita con el 100 % de sus [img:hp] PS como un zombi que se une a su equipo.
 Salta 2-5 casillas.
 100 % de probabilidad de saltar 1 casilla en línea recta cuando un enemigo lo elige como objetivo.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Cada turno, elige al azar entre alejarse a saltos, lamer y reanimar un cadáver. Cada dos turnos, generar avispas también es una opción.
 Sus [img:hp] PS no pueden bajar de 1.
 Con 1 [img:hp] PS, salta dentro de un gato en cualquier lugar, lo resucita, lo cura por completo y lo posee. Abate a ese gato, o haz que se golpee a sí mismo, para expulsarlo:
@@ -1609,7 +1609,7 @@ Fait apparaître des Feux follets à côté de lui.
 Cible un cadavre situé à 3 cases maximum. Le réanime avec 100&nbsp;% de ses [img:hp] PV sous forme de Zombie qui rejoint son équipe.
 Saute de 2-5 cases.
 100&nbsp;% de chances de sauter de 1 case en ligne droite quand un ennemi le cible.
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 À chaque tour, il choisit au hasard entre s'éloigner en sautillant, lécher et réanimer un cadavre. Un tour sur deux, faire apparaître des Feux follets est aussi une option.
 Ses [img:hp] PV ne peuvent pas descendre sous 1.
 À 1 [img:hp] PV, il saute dans un chat n'importe où, le réanime, le soigne entièrement et le possède. Mettez ce chat K.O., ou faites-le se frapper lui-même, pour l'en chasser&nbsp;:
@@ -1622,7 +1622,7 @@ Lässt neben sich Irrlichter erscheinen.
 Wählt eine Leiche in bis zu 3&nbsp;Feldern Entfernung. Sie wird mit 100&nbsp;% [img:hp] LP als Zombie wiederbelebt, der sich seinem Team anschließt.
 Springt 2-5&nbsp;Felder.
 Springt mit einer Wahrscheinlichkeit von 100&nbsp;% 1&nbsp;Feld in einer geraden Linie, wenn ein Gegner ihn als Ziel wählt.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 In jedem Zug wählt er zufällig zwischen Weghüpfen, Lecken und Wiederbeleben einer Leiche. Jeden zweiten Zug ist auch das Erscheinenlassen von Irrlichtern eine Option.
 Seine [img:hp] LP können nicht unter 1 fallen.
 Bei 1&nbsp;[img:hp] LP springt er in eine beliebige Katze, belebt sie wieder, heilt sie vollständig und ergreift Besitz von ihr. Schicke diese Katze in Ohnmacht oder lass sie sich selbst treffen, um ihn auszutreiben:
@@ -1635,7 +1635,7 @@ Genera Fuochi Fatui accanto a sé.
 Sceglie come bersaglio un cadavere a non più di 3 caselle di distanza. Lo resuscita con il 100% dei [img:hp] PS come Zombie che si unisce alla sua squadra.
 Salta di 2-5 caselle.
 100% di probabilità di saltare di 1 casella in linea retta quando viene preso di mira da un nemico.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Ogni turno, sceglie a caso tra saltellare via, leccare e rianimare un cadavere. Un turno sì e uno no, può anche generare Fuochi Fatui.
 I suoi [img:hp] PS non possono scendere sotto 1.
 A 1 [img:hp] PS, salta dentro un gatto ovunque, lo resuscita, lo cura completamente e lo possiede. Manda KO quel gatto, o fai in modo che colpisca se stesso, per scacciarlo:
@@ -1648,7 +1648,7 @@ Gera Fogos-Fátuos ao seu lado.
 Escolhe um corpo a até 3 espaços de distância. Isto o revive com 100% dos [img:hp] PV como um Zumbi que se junta à sua equipe.
 Pula 2-5 espaços.
 100% de chance de pular 1 espaço em linha reta quando é escolhido como alvo por um inimigo.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 A cada turno, escolhe aleatoriamente entre saltar para longe, lamber e reanimar um corpo. A cada dois turnos, gerar Fogos-Fátuos também é uma opção.
 Seus [img:hp] PV não podem cair abaixo de 1.
 Com 1 [img:hp] PV, pula para dentro de um gato em qualquer lugar, revivendo-o e curando-o totalmente, e o possui. Deixe esse gato inconsciente, ou faça-o atingir a si mesmo, para expulsá-lo:
@@ -1661,7 +1661,7 @@ A cada turno, lambe, gera Fogos-Fátuos e possui um gato de novo, em ordem aleat
 Выбирает тело на расстоянии до 3 плиток. Оживляет его со 100% [img:hp] ОЗ в виде Зомби, который присоединяется к его команде.
 Прыгает на 2-5 плиток.
 С шансом 100% прыгает на 1 плитку по прямой, когда враг выбирает его целью.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Каждый ход случайно выбирает: отпрыгнуть, лизнуть или оживить тело. Через ход также может призвать Огоньки.
 Его [img:hp] ОЗ не могут опуститься ниже 1.
 При 1 [img:hp] ОЗ запрыгивает в котейку в любом месте, оживляет и полностью лечит его и вселяется в него. Отправь этого котейку в отруб или заставь его ударить себя, чтобы изгнать:
@@ -1674,7 +1674,7 @@ A cada turno, lambe, gera Fogos-Fátuos e possui um gato de novo, em ordem aleat
 최대 3칸 떨어진 시체를 대상으로 지정합니다. 시체를 [img:hp] 체력 100%의 좀비로 부활시켜 자신의 팀에 합류시킵니다.
 2-5칸 점프합니다.
 적에게 대상으로 지정되면 100% 확률로 직선으로 1칸 점프합니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 매 턴 깡충 뛰어 달아나기, 핥기, 시체 되살리기 중 하나를 무작위로 고릅니다. 두 턴에 한 번은 위스프 생성도 선택지에 포함됩니다.
 [img:hp] 체력이 1 미만으로 떨어지지 않습니다.
 [img:hp] 체력이 1이 되면 아무 곳의 고양이에게 뛰어들어 부활시키고 완전히 치료한 뒤 빙의합니다. 그 고양이를 쓰러뜨리거나 스스로를 공격하게 해 쫓아내세요:
@@ -1687,7 +1687,7 @@ A cada turno, lambe, gera Fogos-Fátuos e possui um gato de novo, em ordem aleat
 最​大3タイル​先​の​死​体​を​ターゲット​に​す​る。​そ​れ​を [img:hp] 体​力100%の​ゾンビ​と​し​て​復​活​さ​せ、​自​分​の​チーム​に​加​え​る。
 2-5タイルジャンプ​す​る。
 敵​に​ターゲット​に​さ​れ​る​と、100%の​確​率​で​直​線​上​に1タイルジャンプ​す​る。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 毎​ターン、​跳​ね​て​離​れ​る、​な​め​る、​死​体​を​蘇​ら​せ​る、​の​中​か​ら​ランダム​に​選​ぶ。1ターン​お​き​に、​ウィスプ​を​生​み​だ​す​こ​と​も​選​択​肢​に​入​る。
 [img:hp] 体​力​は1未​満​に​な​ら​な​い。
 [img:hp] 体​力​が1に​な​る​と、​好​き​な​場​所​の​ネコ​に​飛​び​込​み、​そ​の​ネコ​を​復​活​さ​せ​て​全​回​復​さ​せ、​取​り​憑​く。​そ​の​ネコ​を​ダウン​さ​せ​る​か、​自​分​自​身​を​攻​撃​さ​せ​る​と​追​い​出​せ​る：
@@ -1700,7 +1700,7 @@ A cada turno, lambe, gera Fogos-Fátuos e possui um gato de novo, em ordem aleat
 选​择3格​以​内​的​一​具​尸​体。​以100%[img:hp]生​命​将​其​复​活​为​加​入​它​队​伍​的​【僵​尸】。
 跳​跃2-5格。
 被​敌​人​选​为​目​标​时，​有100%几​率​沿​直​线​跳​开1格。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 每​个​回​合，​它​会​随​机​选​择​跳​开、​舔​舐​或​复​活​尸​体。​每​隔​一​个​回​合，​生​成​【鬼​火】​也​是​可​选​项。
 它​的[img:hp]生​命​不​会​降​到1以​下。
 [img:hp]生​命​为1时，​它​会​跳​进​任​意​位​置​的​一​只​猫​体​内，​复​活​该​猫​并​完​全​治​疗，​然​后​附​身​于​它。​击​倒​那​只​猫，​或​让​它​攻​击​自​己，​就​能​把​它​赶​出​来：
@@ -2405,236 +2405,236 @@ A cada turno, ataca, se move até 2 espaços para longe e então se disfarça de
 每​个​回​合，​它​先​攻​击，​然​后​移​开​最​多2格，​再​重​新​伪​装。"
 ENEMY_ZOMBIECAT_DESC,"Melee attacker.
 Has a melee attack that destroys a body. It gains +2 [img:con] Constitution and +3 [img:str] Strength, heals 8 [img:hp] HP and takes an extra turn.
-Holy damage heals it instead.
+Holy healing damages it instead.
 When it takes damage, it spawns a Poisoned Food, and loses 1 [img:str] Strength and 1 [img:con] Constitution.
 Eats a nearby body if it can, otherwise attacks.",,"Atacante cuerpo a cuerpo.
 Tiene un ataque cuerpo a cuerpo que destruye un cadáver. Obtiene +2 de [img:con] constitución y +3 de [img:str] fuerza, recupera 8 [img:hp] PS y juega un turno extra.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Cuando sufre daño, genera una comida envenenada y pierde 1 de [img:str] fuerza y 1 de [img:con] constitución.
 Se come un cadáver cercano si puede. Si no, ataca.","Combattant au corps-à-corps.
 Possède une attaque au corps-à-corps qui détruit un cadavre. Il gagne [img:con] Constitution +2 et [img:str] Force +3, récupère 8 [img:hp] PV et joue un tour supplémentaire.
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 Quand il subit des dégâts, il fait apparaître une Nourriture empoisonnée et perd 1 [img:str] Force et 1 [img:con] Constitution.
 Dévore un cadavre proche s'il le peut, sinon il attaque.","Nahkämpfer.
 Hat einen Nahkampfangriff, der eine Leiche zerstört. Er erhält +2&nbsp;[img:con] Konstitution und +3&nbsp;[img:str] Stärke, heilt 8&nbsp;[img:hp] LP und erhält einen zusätzlichen Zug.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 Wenn er Schaden erleidet, lässt er ein Vergiftetes Essen erscheinen und verliert 1&nbsp;[img:str] Stärke und 1&nbsp;[img:con] Konstitution.
 Frisst eine Leiche in der Nähe, falls möglich, ansonsten greift er an.","Attacca in corpo a corpo.
 Ha un attacco corpo a corpo che distrugge un cadavere. Ottiene +2 [img:con] Costituzione e +3 [img:str] Forza, si cura di 8 [img:hp] PS e ottiene un turno extra.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Quando subisce danni, genera un Cibo Avvelenato e perde 1 [img:str] Forza e 1 [img:con] Costituzione.
 Mangia un cadavere vicino se può, altrimenti attacca.","Atacante corpo-a-corpo.
 Possui um ataque corpo-a-corpo que destrói um corpo. Obtém +2 de [img:con] Constituição e +3 de [img:str] Força, cura 8 [img:hp] PV e obtém um turno extra.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 Quando sofre dano, gera uma Comida Envenenada e perde 1 de [img:str] Força e 1 de [img:con] Constituição.
 Devora um corpo próximo se puder, senão ataca.","Атакует вблизи.
 Ближняя атака, которая уничтожает тело. Получает +2 к [img:con] Телосложению и +3 к [img:str] Силе, восстанавливает 8 [img:hp] ОЗ и получает дополнительный ход.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Когда получает урон, призывает Отравленную пищу и теряет 1 [img:str] Силы и 1 [img:con] Телосложения.
 Съедает ближайшее тело, если может, иначе атакует.","근접 공격형입니다.
 시체를 파괴하는 근접 공격을 합니다. [img:con] 체력 +2와 [img:str] 힘 +3을 얻고, [img:hp] 체력을 8 회복하며 추가 턴을 얻습니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 대미지를 받으면 독이 든 먹이를 생성하고, [img:str] 힘을 1, [img:con] 체력을 1 잃습니다.
 가능하면 근처의 시체를 먹고, 그렇지 않으면 공격합니다.","近​接​攻​撃​を​行​う。
 死​体​を​破​壊​す​る​近​接​攻​撃​を​持​つ。[img:con] タフネス+2と [img:str] パワー+3を​ゲット​し、[img:hp] 体​力​を8回​復​し、​追​加​ターン​を​ゲット​す​る。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 ダメージ​を​受​け​る​と、​毒​入​り​食​べ​も​の​を​生​み​だ​し、[img:str] パワー​を1と [img:con] タフネス​を1失​う。
 可​能​な​ら​近​く​の​死​体​を​食​べ、​で​き​な​け​れ​ば​攻​撃​す​る。","近​身​攻​击​者。
 拥​有​一​种​摧​毁​尸​体​的​近​身​攻​击。​它[img:con]体​质+2、[img:str]力​量+3，​恢​复8点[img:hp]生​命，​并​获​得​一​个​额​外​回​合。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 受​到​伤​害​时，​生​成​一​份​【有​毒​的​食​物】，​并​失​去1点[img:str]力​量​和1点[img:con]体​质。
 如​果​可​以，​就​吃​掉​附​近​的​尸​体，​否​则​攻​击。"
 ENEMY_SKELETONCAT_DESC,"Melee attacker.
 It has no [img:hp] HP, only [img:shield] Shield.
-Holy damage heals it instead.
+Holy healing damages it instead.
 When it's downed, it turns into a pile of bones that gets back up on its next turn unless it's destroyed.
 Immune to Poison and Bleed.",,"Atacante cuerpo a cuerpo.
 No tiene [img:hp] PS, solo [img:shield] escudo.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Cuando cae abatido, se convierte en un montón de huesos que se levanta en su siguiente turno a menos que lo destruyan.
 Inmune a veneno y hemorragia.","Combattant au corps-à-corps.
 N'a pas de [img:hp] PV, seulement de la [img:shield] Défense.
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 Quand il est mis K.O., il se change en tas d'os qui se relève à son tour suivant s'il n'est pas détruit.
 Immunisé contre Poison et Saignement.","Nahkämpfer.
 Er hat keine [img:hp] LP, nur [img:shield] Schild.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 Fällt er in Ohnmacht, wird er zu einem Knochenhaufen, der in seinem nächsten Zug wieder aufsteht, sofern er nicht zerstört wird.
 Immun gegen Gift und Blutung.","Attacca in corpo a corpo.
 Non ha [img:hp] PS, solo [img:shield] Scudo.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Quando va in KO, si trasforma in un mucchio di ossa che si rialza nel suo turno successivo, a meno che non venga distrutto.
 Immune a Veleno e Sanguinamento.","Atacante corpo-a-corpo.
 Não tem [img:hp] PV, apenas [img:shield] Escudo.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 Quando fica inconsciente, vira uma pilha de ossos que se levanta em seu próximo turno, a menos que seja destruída.
 Imune a Veneno e Sangramento.","Атакует вблизи.
 У него нет [img:hp] ОЗ, только [img:shield] Щит.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Когда оказывается в отрубе, превращается в груду костей, которая встаёт в его следующий ход, если её не уничтожить.
 Иммунитет к Отравлению и Кровотечению.","근접 공격형입니다.
 [img:hp] 체력 없이 [img:shield] 실드만 있습니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 쓰러지면 뼈 무더기가 되며, 파괴되지 않으면 다음 턴에 다시 일어납니다.
 중독과 출혈에 면역입니다.","近​接​攻​撃​を​行​う。
 [img:hp] 体​力​は​な​く、[img:shield] シールド​の​み​を​持​つ。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 ダウン​す​る​と​骨​の​山​に​な​り、​破​壊​さ​れ​な​け​れ​ば​次​の​ターン​に​起​き​上​が​る。
 毒​と​出​血​が​効​か​な​い。","近​身​攻​击​者。
 它​没​有[img:hp]生​命，​只​有[img:shield]护​盾。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 被​击​倒​时，​它​会​变​成​一​堆​骨​头，​除​非​被​摧​毁，​否​则​会​在​下​个​回​合​重​新​站​起​来。
 免​疫​【中​毒】​和​【出​血】。"
 ENEMY_SKELETONCATBODY_DESC,"It has no [img:hp] HP, only [img:shield] Shield.
-Holy damage heals it instead.
+Holy healing damages it instead.
 It counts as a body.
 After 1 turn, it turns into a Skeleton Cat.
 Immune to Poison and Bleed.",,"No tiene [img:hp] PS, solo [img:shield] escudo.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Cuenta como cadáver.
 Tras 1 turno, se convierte en un gato esquelético.
 Inmune a veneno y hemorragia.","N'a pas de [img:hp] PV, seulement de la [img:shield] Défense.
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 Compte comme un cadavre.
 Après 1 tour, il se transforme en Chat squelette.
 Immunisé contre Poison et Saignement.","Er hat keine [img:hp] LP, nur [img:shield] Schild.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 Zählt als Leiche.
 Nach 1&nbsp;Zug verwandelt er sich in eine Skelettkatze.
 Immun gegen Gift und Blutung.","Non ha [img:hp] PS, solo [img:shield] Scudo.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Conta come un cadavere.
 Dopo 1 turno, si trasforma in un Gatto Scheletrico.
 Immune a Veleno e Sanguinamento.","Não tem [img:hp] PV, apenas [img:shield] Escudo.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 Conta como um corpo.
 Após 1 turno, transforma-se em um Gato Esqueleto.
 Imune a Veneno e Sangramento.","У него нет [img:hp] ОЗ, только [img:shield] Щит.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Считается телом.
 Через 1 ход превращается в Кота-скелета.
 Иммунитет к Отравлению и Кровотечению.","[img:hp] 체력 없이 [img:shield] 실드만 있습니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 시체로 간주됩니다.
 1턴 후 해골 고양이로 변합니다.
 중독과 출혈에 면역입니다.","[img:hp] 体​力​は​な​く、[img:shield] シールド​の​み​を​持​つ。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 死​体​と​し​て​扱​わ​れ​る。
 1ターン​後、​ガイコツネコ​に​変​わ​る。
 毒​と​出​血​が​効​か​な​い。","它​没​有[img:hp]生​命，​只​有[img:shield]护​盾。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 它​算​作​尸​体。
 1个​回​合​后，​它​会​变​成​【骷​髅​猫】。
 免​疫​【中​毒】​和​【出​血】。"
 ENEMY_TALLSKELETONCAT_DESC,"Fires a shot in a straight line with a 15% chance to inflict 1 [img:status:2] Stun.
 Fires a shot in a straight line that gives +5 (+ [img:dex] Dexterity) [img:shield] Shield.
-Holy damage heals it instead.
+Holy healing damages it instead.
 It prefers to spread its attacks across different targets.
 It has no [img:hp] HP, only [img:shield] Shield.
 When it's downed, it turns into a pile of bones that gets back up on its next turn unless it's destroyed.
 Immune to Poison and Bleed.
 Each turn, it throws up to 2 bones, hurting enemies or shielding allies.",,"Dispara un proyectil en línea recta con un 15 % de probabilidad de infligir 1 de [img:status:2] aturdimiento.
 Dispara un proyectil en línea recta que otorga +5 (+ [img:dex] destreza) de [img:shield] escudo.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Prefiere repartir sus ataques entre distintos objetivos.
 No tiene [img:hp] PS, solo [img:shield] escudo.
 Cuando cae abatido, se convierte en un montón de huesos que se levanta en su siguiente turno a menos que lo destruyan.
 Inmune a veneno y hemorragia.
 Cada turno, lanza hasta 2 huesos, que hieren a los enemigos o protegen a los aliados.","Tire un projectile en ligne droite avec 15&nbsp;% de chances d'infliger [img:status:2] Étourdissement +1.
 Tire un projectile en ligne droite qui confère [img:shield] Défense +5 (+ [img:dex] Dextérité).
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 Préfère répartir ses attaques sur plusieurs cibles.
 N'a pas de [img:hp] PV, seulement de la [img:shield] Défense.
 Quand il est mis K.O., il se change en tas d'os qui se relève à son tour suivant s'il n'est pas détruit.
 Immunisé contre Poison et Saignement.
 À chaque tour, il lance jusqu'à 2 os, qui blessent les ennemis ou protègent les alliés.","Feuert einen Schuss in einer geraden Linie ab, der mit einer Wahrscheinlichkeit von 15&nbsp;% 1&nbsp;[img:status:2] Betäubung verursacht.
 Feuert einen Schuss in einer geraden Linie ab, der +5 (+ [img:dex] Geschicklichkeit) [img:shield] Schild verleiht.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 Er verteilt seine Angriffe bevorzugt auf verschiedene Ziele.
 Er hat keine [img:hp] LP, nur [img:shield] Schild.
 Fällt er in Ohnmacht, wird er zu einem Knochenhaufen, der in seinem nächsten Zug wieder aufsteht, sofern er nicht zerstört wird.
 Immun gegen Gift und Blutung.
 In jedem Zug wirft er bis zu 2&nbsp;Knochen, die Gegner verletzen oder Verbündete schützen.","Spara un colpo in linea retta con il 15% di probabilità di infliggere 1 [img:status:2] Stordimento.
 Spara un colpo in linea retta che dà +5 (+ [img:dex] Destrezza) [img:shield] Scudo.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Preferisce distribuire i suoi attacchi su bersagli diversi.
 Non ha [img:hp] PS, solo [img:shield] Scudo.
 Quando va in KO, si trasforma in un mucchio di ossa che si rialza nel suo turno successivo, a meno che non venga distrutto.
 Immune a Veleno e Sanguinamento.
 Ogni turno, lancia fino a 2 ossa, ferendo i nemici o proteggendo gli alleati con lo scudo.","Realiza um disparo em linha reta com 15% de chance de aplicar 1 de [img:status:2] Atordoamento.
 Realiza um disparo em linha reta que concede +5 (+ [img:dex] Destreza) de [img:shield] Escudo.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 Prefere distribuir seus ataques entre alvos diferentes.
 Não tem [img:hp] PV, apenas [img:shield] Escudo.
 Quando fica inconsciente, vira uma pilha de ossos que se levanta em seu próximo turno, a menos que seja destruída.
 Imune a Veneno e Sangramento.
 A cada turno, arremessa até 2 ossos, ferindo inimigos ou protegendo aliados.","Стреляет по прямой, с шансом 15% накладывая [img:status:2] Оглушение 1.
 Стреляет по прямой, давая +5 (+ [img:dex] Ловкость) к [img:shield] Щиту.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Предпочитает распределять атаки между разными целями.
 У него нет [img:hp] ОЗ, только [img:shield] Щит.
 Когда оказывается в отрубе, превращается в груду костей, которая встаёт в его следующий ход, если её не уничтожить.
 Иммунитет к Отравлению и Кровотечению.
 Каждый ход бросает до 2 костей, раня врагов или защищая союзников.","직선으로 탄을 발사하며, 15% 확률로 [img:status:2] 기절 1을 부여합니다.
 직선으로 탄을 발사해 [img:shield] 실드 +5 (+ [img:dex] 민첩)를 줍니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 여러 대상에게 공격을 분산시키는 것을 선호합니다.
 [img:hp] 체력 없이 [img:shield] 실드만 있습니다.
 쓰러지면 뼈 무더기가 되며, 파괴되지 않으면 다음 턴에 다시 일어납니다.
 중독과 출혈에 면역입니다.
 매 턴 뼈를 최대 2개 던져 적에게 상처를 입히거나 아군에게 실드를 줍니다.","直​線​上​に​ショット​を​放​ち、15%の​確​率​で [img:status:2] 気​絶​を1付​与​す​る。
 直​線​上​に​ショット​を​放​ち、[img:shield] シールド​を+5（+ [img:dex] テクニック）​付​与​す​る。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 攻​撃​を​異​な​る​ターゲット​に​分​散​さ​せ​る​こ​と​を​優​先​す​る。
 [img:hp] 体​力​は​な​く、[img:shield] シールド​の​み​を​持​つ。
 ダウン​す​る​と​骨​の​山​に​な​り、​破​壊​さ​れ​な​け​れ​ば​次​の​ターン​に​起​き​上​が​る。
 毒​と​出​血​が​効​か​な​い。
 毎​ターン、​骨​を​最​大2本​投​げ、​敵​を​傷​つ​け​る​か​味​方​を​守​る。","沿​直​线​射​击，​有15%几​率​造​成1层[img:status:2]【眩​晕】。
 沿​直​线​射​击，​令​目​标[img:shield]护​盾+5（+[img:dex]灵​巧）。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 它​倾​向​于​把​攻​击​分​散​到​不​同​目​标​上。
 它​没​有[img:hp]生​命，​只​有[img:shield]护​盾。
 被​击​倒​时，​它​会​变​成​一​堆​骨​头，​除​非​被​摧​毁，​否​则​会​在​下​个​回​合​重​新​站​起​来。
 免​疫​【中​毒】​和​【出​血】。
 每​个​回​合，​它​最​多​投​出2根​骨​头，​伤​害​敌​人​或​为​友​方​提​供​护​盾。"
 ENEMY_TALLSKELETONCATBODY_DESC,"It has no [img:hp] HP, only [img:shield] Shield.
-Holy damage heals it instead.
+Holy healing damages it instead.
 It counts as a body.
 After 1 turn, it turns into a Tall Skeleton Cat.
 Immune to Poison and Bleed.",,"No tiene [img:hp] PS, solo [img:shield] escudo.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Cuenta como cadáver.
 Tras 1 turno, se convierte en un gato esquelético alto.
 Inmune a veneno y hemorragia.","N'a pas de [img:hp] PV, seulement de la [img:shield] Défense.
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 Compte comme un cadavre.
 Après 1 tour, il se transforme en Grand chat squelette.
 Immunisé contre Poison et Saignement.","Er hat keine [img:hp] LP, nur [img:shield] Schild.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 Zählt als Leiche.
 Nach 1&nbsp;Zug verwandelt er sich in eine Große Skelettkatze.
 Immun gegen Gift und Blutung.","Non ha [img:hp] PS, solo [img:shield] Scudo.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Conta come un cadavere.
 Dopo 1 turno, si trasforma in un Gatto Scheletrico Alto.
 Immune a Veleno e Sanguinamento.","Não tem [img:hp] PV, apenas [img:shield] Escudo.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 Conta como um corpo.
 Após 1 turno, transforma-se em um Gato Esqueleto Alto.
 Imune a Veneno e Sangramento.","У него нет [img:hp] ОЗ, только [img:shield] Щит.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Считается телом.
 Через 1 ход превращается в Высокого кота-скелета.
 Иммунитет к Отравлению и Кровотечению.","[img:hp] 체력 없이 [img:shield] 실드만 있습니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 시체로 간주됩니다.
 1턴 후 키 큰 해골 고양이로 변합니다.
 중독과 출혈에 면역입니다.","[img:hp] 体​力​は​な​く、[img:shield] シールド​の​み​を​持​つ。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 死​体​と​し​て​扱​わ​れ​る。
 1ターン​後、​大​ガイコツネコ​に​変​わ​る。
 毒​と​出​血​が​効​か​な​い。","它​没​有[img:hp]生​命，​只​有[img:shield]护​盾。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 它​算​作​尸​体。
 1个​回​合​后，​它​会​变​成​【高​个​子​骷​髅​猫】。
 免​疫​【中​毒】​和​【出​血】。"
@@ -2722,34 +2722,34 @@ Possui um ataque corpo-a-corpo que aplica 1 de [img:status:112] Agarrão e encer
 拥​有​一​种​近​身​攻​击，​造​成1层[img:status:112]【被​擒】，​并​结​束​它​的​回​合。
 [img:status:28]【招​架】+1。"
 ENEMY_MUMMIFIEDMANGY_DESC,"Its lobbed attack has 2-3 range and a 25% chance to inflict 1 [img:status:8] Poison.
-Holy damage heals it instead.
+Holy healing damages it instead.
 When it takes damage, it spawns a Maggot.
 When it's downed, it turns into a Carcass.",,"Su ataque en arco tiene un alcance de 2-3 y un 25 % de probabilidad de infligir 1 de [img:status:8] veneno.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Cuando sufre daño, genera un gusano.
 Cuando cae abatido, se convierte en un cadáver.","Son attaque en cloche a une portée de 2-3 et 25&nbsp;% de chances d'infliger [img:status:8] Poison +1.
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 Quand il subit des dégâts, il fait apparaître un Asticot.
 Quand il est mis K.O., il se transforme en Carcasse.","Sein Angriff, der Hindernisse ignoriert, hat 2-3&nbsp;Reichweite und verursacht mit einer Wahrscheinlichkeit von 25&nbsp;% 1&nbsp;[img:status:8] Gift.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 Wenn er Schaden erleidet, lässt er eine Made erscheinen.
 Fällt er in Ohnmacht, verwandelt er sich in einen Kadaver.","Il suo attacco a parabola ha gittata 2-3 e il 25% di probabilità di infliggere 1 [img:status:8] Veleno.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Quando subisce danni, genera una Larva.
 Quando va in KO, si trasforma in una Carcassa.","Seu ataque em arco tem alcance de 2-3 e 25% de chance de aplicar 1 de [img:status:8] Veneno.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 Quando sofre dano, gera um Verme.
 Quando fica inconsciente, transforma-se em uma Carcaça.","Его дальняя атака по дуге имеет дальность 2-3 и с шансом 25% накладывает [img:status:8] Отравление 1.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Когда получает урон, призывает Опарыша.
 Когда оказывается в отрубе, превращается в Тушу.","투척 공격의 사거리가 2-3이며, 25% 확률로 [img:status:8] 중독 1을 부여합니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 대미지를 받으면 구더기를 생성합니다.
 쓰러지면 시체가 됩니다.","山​な​り​ショット​は​射​程2-3で、25%の​確​率​で [img:status:8] 毒​を1付​与​す​る。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 ダメージ​を​受​け​る​と、​ウジムシ​を​生​み​だ​す。
 ダウン​す​る​と、​死​体​の​残​骸​に​な​る。","它​的​抛​射​攻​击​范​围​为2-3格，​有25%几​率​造​成1层[img:status:8]【中​毒】。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 受​到​伤​害​时，​生​成​一​只​【蛆】。
 被​击​倒​时，​变​成​一​具​【尸​骸】。"
 ENEMY_HORNYCAT_DESC,Fires a shot in a straight line that inflicts 1 [img:status:73] Blind.,,Dispara un proyectil en línea recta que inflige 1 de [img:status:73] ceguera.,Tire un projectile en ligne droite qui inflige [img:status:73] Cécité +1.,"Feuert einen Schuss in einer geraden Linie ab, der 1&nbsp;[img:status:73] Blindheit verursacht.",Spara un colpo in linea retta che infligge 1 [img:status:73] Accecamento.,Realiza um disparo em linha reta que aplica 1 de [img:status:73] Cegueira.,"Стреляет по прямой, накладывая [img:status:73] Слепоту 1.",직선으로 탄을 발사해 [img:status:73] 실명 1을 부여합니다.,直​線​上​に [img:status:73] 失​明​を1付​与​す​る​ショット​を​放​つ。,沿​直​线​射​击，​造​成1层[img:status:73]【瞎​眼】。
@@ -5415,267 +5415,267 @@ Contra-ataca atacantes corpo-a-corpo com um ataque corpo-a-corpo com o braço es
 ENEMY_TATTERS_DESC,"Its lobbed attack has a 2-range circle, and inflicts 1 [img:status:62] Leeches.
 Teleports to a tile within its movement range.
 Counterattacks attackers with a spell that inflicts 1 [img:status:66] Hex.
-Holy damage heals it instead.
+Holy healing damages it instead.
 Flying.",,"Su ataque en arco tiene un círculo de alcance 2 e inflige 1 de [img:status:62] sanguijuelas.
 Se teletransporta a una casilla dentro de su alcance de movimiento.
 Contrataca a quienes lo atacan con un hechizo que inflige 1 de [img:status:66] mal de ojo.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Volador.","Son attaque en cloche frappe un cercle de portée 2 et inflige [img:status:62] Sangsues +1.
 Se téléporte sur une case à portée de déplacement.
 Contre-attaque les attaquants avec un sort qui inflige [img:status:66] Magie vorace +1.
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 Vol.","Sein Angriff, der Hindernisse ignoriert, trifft einen Kreis mit 2&nbsp;Reichweite und verursacht 1&nbsp;[img:status:62] Blutegel.
 Teleportiert sich auf ein Feld innerhalb seiner Bewegungsreichweite.
 Kontert Angreifer mit einem Zauber, der 1&nbsp;[img:status:66] Verhext verursacht.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 Fliegend.","Il suo attacco a parabola colpisce un cerchio con raggio 2 e infligge 1 [img:status:62] Sanguisughe.
 Si teletrasporta su una casella entro il suo raggio di movimento.
 Contrattacca chi lo attacca con un incantesimo che infligge 1 [img:status:66] Maledizione.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Volo.","Seu ataque em arco tem um círculo de alcance 2 e aplica 1 de [img:status:62] Sanguessugas.
 Teletransporta-se para um espaço dentro do seu alcance de movimento.
 Contra-ataca quem o ataca com um encantamento que aplica 1 de [img:status:66] Bruxaria.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 Voador.","Его дальняя атака по дуге бьёт по кругу радиусом 2 и накладывает [img:status:62] Пиявки 1.
 Телепортируется на плитку в пределах своей дальности перемещения.
 Контратакует атакующих заклинанием, которое накладывает [img:status:66] Заклятие 1.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Полёт.","투척 공격이 2칸 원형 범위이며, [img:status:62] 거머리 1을 부여합니다.
 이동 범위 내의 타일로 순간이동합니다.
 공격한 대상에게 [img:status:66] 저주 1을 부여하는 주문으로 반격합니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 비행.","山​な​り​ショット​は​射​程2の​円​形​範​囲​を​持​ち、[img:status:62] 吸​血​ヒル​を1付​与​す​る。
 移​動​範​囲​内​の​タイル​に​テレポート​す​る。
 攻​撃​し​て​き​た​相​手​に、[img:status:66] 呪​い​を1付​与​す​る​スペル​で​反​撃​す​る。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 飛​行。","它​的​抛​射​攻​击​作​用​于​半​径2格​的​圆​形​区​域，​造​成1层[img:status:62]【水​蛭】。
 传​送​到​移​动​范​围​内​的​一​个​格​子。
 用​法​术​反​击​攻​击​者，​造​成1层[img:status:66]【咒​术】。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 【飞​行】。"
 ENEMY_SPOOKIE_DESC,"Its melee attack steals all of a unit's [img:mana] Mana. It refreshes movement.
 Teleports to a tile within its movement range.
-Holy damage heals it instead.
+Holy healing damages it instead.
 Flying.
 Each turn, it licks a unit, then moves away.",,"Su ataque cuerpo a cuerpo roba todo el [img:mana] maná de una unidad. Recarga el movimiento.
 Se teletransporta a una casilla dentro de su alcance de movimiento.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Volador.
 Cada turno, lame a una unidad y luego se aleja.","Son attaque au corps-à-corps vole tout le [img:mana] Mana d'une unité. Réinitialise son déplacement.
 Se téléporte sur une case à portée de déplacement.
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 Vol.
 À chaque tour, il lèche une unité, puis s'éloigne.","Sein Nahkampfangriff stiehlt einer Einheit ihr gesamtes [img:mana] Mana. Er frischt seine Bewegung auf.
 Teleportiert sich auf ein Feld innerhalb seiner Bewegungsreichweite.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 Fliegend.
 In jedem Zug leckt er eine Einheit und bewegt sich dann weg.","Il suo attacco corpo a corpo ruba tutto il [img:mana] Mana di un'unità. Ricarica il movimento.
 Si teletrasporta su una casella entro il suo raggio di movimento.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Volo.
 Ogni turno, lecca un'unità, poi si allontana.","Seu ataque corpo-a-corpo rouba toda a [img:mana] Mana de uma unidade. Reinicia o movimento.
 Teletransporta-se para um espaço dentro do seu alcance de movimento.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 Voador.
 A cada turno, lambe uma unidade e então se afasta.","Его ближняя атака крадёт у юнита всю [img:mana] ману. Восстанавливает перемещение.
 Телепортируется на плитку в пределах своей дальности перемещения.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Полёт.
 Каждый ход лижет юнита, затем отходит.","근접 공격으로 유닛의 [img:mana] 마나를 전부 빼앗습니다. 이동을 초기화합니다.
 이동 범위 내의 타일로 순간이동합니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 비행.
 매 턴 유닛을 핥은 뒤 멀어집니다.","近​接​攻​撃​で​ユニット​の [img:mana] マナ​を​す​べ​て​奪​い、​移​動​アクション​を​リチャージ​す​る。
 移​動​範​囲​内​の​タイル​に​テレポート​す​る。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 飛​行。
 毎​ターン、​ユニット​を​な​め​て​か​ら​離​れ​る​よ​う​に​移​動​す​る。","它​的​近​身​攻​击​会​偷​走​一​个​单​位​的​所​有[img:mana]魔​能。​它​会​刷​新​移​动​行​动。
 传​送​到​移​动​范​围​内​的​一​个​格​子。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 【飞​行】。
 每​个​回​合，​它​舔​一​个​单​位，​然​后​移​开。"
 ENEMY_SCARY_DESC,"Its melee spell inflicts 1 [img:status:59] Fear.
 Teleports to a tile within its movement range.
 Has a melee spell that inflicts 3 [img:status:104] Doomed.
-Holy damage heals it instead.
+Holy healing damages it instead.
 Flying.
 Each turn, it uses one of the two at random.",,"Su hechizo cuerpo a cuerpo inflige 1 de [img:status:59] miedo.
 Se teletransporta a una casilla dentro de su alcance de movimiento.
 Tiene un hechizo cuerpo a cuerpo que inflige 3 de [img:status:104] condenación.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Volador.
 Cada turno, usa uno de los dos al azar.","Son sort au corps-à-corps inflige [img:status:59] Peur +1.
 Se téléporte sur une case à portée de déplacement.
 Possède un sort au corps-à-corps qui inflige [img:status:104] Damnation +3.
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 Vol.
 À chaque tour, il utilise l'un des deux au hasard.","Sein Nahkampfzauber verursacht 1&nbsp;[img:status:59] Angst.
 Teleportiert sich auf ein Feld innerhalb seiner Bewegungsreichweite.
 Hat einen Nahkampfzauber, der 3&nbsp;[img:status:104] Todesurteil verursacht.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 Fliegend.
 In jedem Zug setzt er zufällig einen der beiden ein.","Il suo incantesimo corpo a corpo infligge 1 [img:status:59] Paura.
 Si teletrasporta su una casella entro il suo raggio di movimento.
 Ha un incantesimo corpo a corpo che infligge 3 [img:status:104] Condanna.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Volo.
 Ogni turno, usa uno dei due a caso.","Seu encantamento corpo-a-corpo aplica 1 de [img:status:59] Medo.
 Teletransporta-se para um espaço dentro do seu alcance de movimento.
 Possui um encantamento corpo-a-corpo que aplica 3 de [img:status:104] Perdição.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 Voador.
 A cada turno, usa um dos dois aleatoriamente.","Его ближнее заклинание накладывает [img:status:59] Страх 1.
 Телепортируется на плитку в пределах своей дальности перемещения.
 Ближнее заклинание, которое накладывает [img:status:104] Злой рок 3.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Полёт.
 Каждый ход случайно применяет одно из двух.","근접 주문이 [img:status:59] 두려움 1을 부여합니다.
 이동 범위 내의 타일로 순간이동합니다.
 [img:status:104] 파멸 3을 부여하는 근접 주문을 사용합니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 비행.
 매 턴 둘 중 하나를 무작위로 사용합니다.","近​接​スペル​で [img:status:59] 恐​怖​を1付​与​す​る。
 移​動​範​囲​内​の​タイル​に​テレポート​す​る。
 [img:status:104] ほ​ろ​び​の​さ​だ​め​を3付​与​す​る​近​接​スペル​を​持​つ。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 飛​行。
 毎​ターン、2つ​の​う​ち1つ​を​ランダム​に​使​う。","它​的​近​身​法​术​造​成1层[img:status:59]【害​怕】。
 传​送​到​移​动​范​围​内​的​一​个​格​子。
 拥​有​一​种​近​身​法​术，​造​成3层[img:status:104]【必​死​无​疑】。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 【飞​行】。
 每​个​回​合，​它​随​机​使​用​两​者​之​一。"
 ENEMY_REAPER_DESC,"Attacks everything in a 3x3 area around it 3 times.
 When one of its allies is downed, it teleports next to the killer, gains +1 [img:status:42] All Stats Up and heals 4 [img:hp] HP.
-Holy damage heals it instead.
+Holy healing damages it instead.
 Flying.
 Each turn, it spins if anything is next to it, then moves toward its enemies.",,"Ataca 3 veces todo lo que hay en un área de 3x3 a su alrededor.
 Cuando uno de sus aliados cae abatido, se teletransporta junto a quien lo abatió, obtiene +1 de [img:status:42] aumento total y recupera 4 [img:hp] PS.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Volador.
 Cada turno, gira si tiene algo al lado y luego se mueve hacia sus enemigos.","Attaque 3 fois tout ce qui se trouve dans une zone de 3x3 autour de lui.
 Quand un de ses alliés est mis K.O., il se téléporte à côté du tueur, gagne [img:status:42] Hausse de stats +1 et récupère 4 [img:hp] PV.
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 Vol.
 À chaque tour, il tournoie si quelque chose se trouve à côté de lui, puis se déplace vers ses ennemis.","Greift alles in einem 3x3-Bereich um sich herum 3-mal an.
 Wenn einer seiner Verbündeten in Ohnmacht fällt, teleportiert er sich neben den Mörder, erhält +1&nbsp;[img:status:42] Bonus auf alle Attribute und heilt 4&nbsp;[img:hp] LP.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 Fliegend.
 In jedem Zug dreht er sich, falls etwas neben ihm ist, und bewegt sich dann auf seine Gegner zu.","Attacca tutto in un'area 3x3 intorno a sé 3 volte.
 Quando uno dei suoi alleati va in KO, si teletrasporta accanto a chi l'ha ucciso, ottiene +1 [img:status:42] Aumento delle Statistiche e si cura di 4 [img:hp] PS.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Volo.
 Ogni turno, ruota su se stesso se ha qualcosa accanto, poi si muove verso i suoi nemici.","Ataca tudo em uma área 3x3 ao seu redor 3 vezes.
 Quando um de seus aliados fica inconsciente, se teletransporta para o lado de quem o derrubou, obtém +1 de [img:status:42] Todos os atributos aumentados e cura 4 [img:hp] PV.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 Voador.
 A cada turno, gira se houver algo ao seu lado e então se move em direção aos inimigos.","Атакует всё в области 3x3 вокруг себя 3 раза.
 Когда кто-то из его союзников оказывается в отрубе, телепортируется к убийце, получает [img:status:42] Повышение всех статов +1 и лечит 4 [img:hp] ОЗ.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Полёт.
 Каждый ход крутится, если рядом кто-то есть, затем движется к врагам.","주변 3x3 범위의 모든 대상을 3번 공격합니다.
 아군 하나가 쓰러지면 처치한 유닛 옆으로 순간이동해 [img:status:42] 모든 스탯 증가 +1을 얻고 [img:hp] 체력을 4 회복합니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 비행.
 매 턴 옆에 무언가 있으면 회전한 뒤, 적 쪽으로 이동합니다.","周​囲3x3の​範​囲​の​す​べ​て​を3回​攻​撃​す​る。
 味​方​が​ダウン​す​る​と、​倒​し​た​者​の​隣​に​テレポート​し、[img:status:42] 全​ステータスアップ​を+1ゲット​し​て [img:hp] 体​力​を4回​復​す​る。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 飛​行。
 毎​ターン、​隣​に​何​か​い​れ​ば​回​転​し、​そ​の​後​敵​に​向​かっ​て​移​動​す​る。","攻​击​周​围3x3区​域​内​的​所​有​目​标3次。
 它​的​某​个​友​方​被​击​倒​时，​它​会​传​送​到​击​杀​者​旁​边，[img:status:42]【所​有​属​性​提​升】+1，​并​恢​复4点[img:hp]生​命。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 【飞​行】。
 每​个​回​合，​如​果​身​边​有​东​西，​它​就​旋​转，​然​后​朝​敌​人​移​动。"
 ENEMY_TALLROBES_DESC,"Its lobbed attack has unlimited range, and inflicts 1 [img:status:62] Leeches.
 Spawns a Wisp up to 2 tiles away.
-Holy damage heals it instead.
+Holy healing damages it instead.
 When it's downed, it turns into a Tatters.
 Flying.
 Each turn, it shoots, then spawns a Wisp.",,"Su ataque en arco tiene alcance ilimitado e inflige 1 de [img:status:62] sanguijuelas.
 Genera una avispa a 2 casillas o menos.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Cuando cae abatido, se convierte en Andrajos.
 Volador.
 Cada turno, dispara y luego genera una avispa.","Son attaque en cloche a une portée illimitée et inflige [img:status:62] Sangsues +1.
 Fait apparaître un Feu follet à 2 cases maximum.
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 Quand il est mis K.O., il se transforme en Guenille.
 Vol.
 À chaque tour, il tire, puis fait apparaître un Feu follet.","Sein Angriff, der Hindernisse ignoriert, hat unbegrenzte Reichweite und verursacht 1&nbsp;[img:status:62] Blutegel.
 Lässt ein Irrlicht in bis zu 2&nbsp;Feldern Entfernung erscheinen.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 Fällt er in Ohnmacht, verwandelt er sich in einen Lumpi.
 Fliegend.
 In jedem Zug schießt er und lässt dann ein Irrlicht erscheinen.","Il suo attacco a parabola ha gittata illimitata e infligge 1 [img:status:62] Sanguisughe.
 Genera un Fuoco Fatuo a non più di 2 caselle di distanza.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Quando va in KO, si trasforma in un Laceratore.
 Volo.
 Ogni turno, spara, poi genera un Fuoco Fatuo.","Seu ataque em arco tem alcance ilimitado e aplica 1 de [img:status:62] Sanguessugas.
 Gera um Fogo-Fátuo a até 2 espaços de distância.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 Quando fica inconsciente, transforma-se em um Tateador.
 Voador.
 A cada turno, atira e então gera um Fogo-Fátuo.","Его дальняя атака по дуге имеет неограниченную дальность и накладывает [img:status:62] Пиявки 1.
 Призывает Огонька на расстоянии до 2 плиток.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Когда оказывается в отрубе, превращается в Ветошь.
 Полёт.
 Каждый ход стреляет, затем призывает Огонька.","투척 공격의 사거리에 제한이 없으며, [img:status:62] 거머리 1을 부여합니다.
 최대 2칸 떨어진 곳에 위스프를 생성합니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 쓰러지면 누더기로 변합니다.
 비행.
 매 턴 사격한 뒤 위스프를 생성합니다.","山​な​り​ショット​は​射​程​無​制​限​で、[img:status:62] 吸​血​ヒル​を1付​与​す​る。
 最​大2タイル​先​に​ウィスプ​を​生​み​だ​す。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 ダウン​す​る​と、​ボロヌノン​に​変​わ​る。
 飛​行。
 毎​ターン、​撃っ​て​か​ら​ウィスプ​を​生​み​だ​す。","它​的​抛​射​攻​击​范​围​无​限，​造​成1层[img:status:62]【水​蛭】。
 在2格​以​内​生​成​一​个​【鬼​火】。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 被​击​倒​时，​变​成​【褴​褛​鬼】。
 【飞​行】。
 每​个​回​合，​它​先​射​击，​然​后​生​成​一​个​【鬼​火】。"
 ENEMY_SHAMBLER_DESC,"Dashes forward up to 2 tiles and attacks with Knockback 1.
 Throws an adjacent unit 5-8 tiles.
-Holy damage heals it instead.
+Holy healing damages it instead.
 [img:status:153] Trample.
 Each turn, it throws adjacent units, then lunges in a random direction.",,"Avanza a la carrera hasta 2 casillas y ataca con 1 de retroceso.
 Lanza a una unidad adyacente 5-8 casillas.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 [img:status:153] Pisotón.
 Cada turno, lanza a las unidades adyacentes y luego arremete en una dirección al azar.","Avance de 2 cases maximum et attaque avec Recul +1.
 Lance une unité adjacente à 5-8 cases.
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 [img:status:153] Piétinement.
 À chaque tour, il lance les unités adjacentes, puis bondit dans une direction aléatoire.","Stürmt bis zu 2&nbsp;Felder vorwärts und greift mit Rückstoß&nbsp;1 an.
 Wirft eine angrenzende Einheit 5-8&nbsp;Felder weit.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 [img:status:153] Trampel.
 In jedem Zug wirft er angrenzende Einheiten und stürzt sich dann in eine zufällige Richtung.","Scatta in avanti fino a 2 caselle e attacca con Contraccolpo 1.
 Scaglia un'unità adiacente di 5-8 caselle.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 [img:status:153] Calpestamento.
 Ogni turno, scaglia le unità adiacenti, poi si lancia in una direzione casuale.","Avança até 2 espaços com um impulso e ataca com Empurrão 1.
 Arremessa uma unidade adjacente a 5-8 espaços.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 [img:status:153] Atropelamento.
 A cada turno, arremessa unidades adjacentes e então investe em uma direção aleatória.","Делает рывок вперёд до 2 плиток и атакует с Отбрасыванием 1.
 Бросает соседнего юнита на 5-8 плиток.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 [img:status:153] Затаптывание.
 Каждый ход бросает соседних юнитов, затем делает выпад в случайном направлении.","전방으로 최대 2칸 대시한 뒤 넉백 1로 공격합니다.
 인접한 유닛을 5-8칸 던집니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 [img:status:153] 짓밟기.
 매 턴 인접한 유닛을 던진 뒤, 무작위 방향으로 돌진합니다.","最​大2タイル​前​方​に​ダッシュ​し、​ノックバック1で​攻​撃​す​る。
 隣​接​す​る​ユニット​を5-8タイル​投​げ​る。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 [img:status:153] 押​し​の​け。
 毎​ターン、​隣​接​す​る​ユニット​を​投​げ​て​か​ら、​ランダム​な​方​向​に​突​進​す​る。","向​前​突​进​最​多2格​并​攻​击，​击​退1格。
 把​一​个​相​邻​单​位​扔​出5-8格。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 [img:status:153]【横​冲​直​撞】。
 每​个​回​合，​它​先​扔​出​相​邻​单​位，​然​后​朝​随​机​方​向​猛​扑。"
 ENEMY_GRAVEWORM_DESC,"Its lobbed attack has 3-5 range.
@@ -5701,7 +5701,7 @@ Quando sofre dano, se afasta.","Его дальняя атака по дуге �
 受​到​伤​害​时，​会​移​开。"
 ENEMY_BUTTZOMBIE_DESC,"Melee attacker.
 Teleports to a tile within its movement range.
-Holy damage heals it instead.
+Holy healing damages it instead.
 Attacks everything around it 3 times.
 Its attacks can't hit the same unit twice in a turn.
 It can't be backstabbed.
@@ -5711,7 +5711,7 @@ Its spell hits every adjacent unit with Knockback 1 and inflicts 4 [img:status:8
 Attacks from any direction backstab it.
 Each turn, it farts, then teleports next to an enemy and flips back up.",,"Atacante cuerpo a cuerpo.
 Se teletransporta a una casilla dentro de su alcance de movimiento.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Ataca 3 veces todo lo que hay a su alrededor.
 Sus ataques no pueden golpear a la misma unidad dos veces en un turno.
 No se le puede atacar por la espalda.
@@ -5721,7 +5721,7 @@ Su hechizo golpea con 1 de retroceso a todas las unidades adyacentes e inflige 4
 Los ataques desde cualquier dirección cuentan como ataques por la espalda.
 Cada turno, se tira un pedo, luego se teletransporta junto a un enemigo y vuelve a darse la vuelta.","Combattant au corps-à-corps.
 Se téléporte sur une case à portée de déplacement.
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 Attaque 3 fois tout ce qui l'entoure.
 Ses attaques ne peuvent pas toucher deux fois la même unité dans un tour.
 Ne peut pas être attaqué par derrière.
@@ -5731,7 +5731,7 @@ Son sort frappe toutes les unités adjacentes avec Recul +1 et inflige [img:stat
 Toutes les attaques, de n'importe quelle direction, comptent comme des attaques sournoises.
 À chaque tour, il pète, puis se téléporte à côté d'un ennemi et se remet à l'endroit.","Nahkämpfer.
 Teleportiert sich auf ein Feld innerhalb seiner Bewegungsreichweite.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 Greift alles um sich herum 3-mal an.
 Seine Angriffe können dieselbe Einheit nicht zweimal pro Zug treffen.
 Kann nicht von hinten angegriffen werden.
@@ -5741,7 +5741,7 @@ Sein Zauber trifft jede angrenzende Einheit mit Rückstoß&nbsp;1 und verursacht
 Angriffe aus jeder Richtung zählen als Angriffe von hinten.
 In jedem Zug furzt er, teleportiert sich dann neben einen Gegner und dreht sich wieder um.","Attacca in corpo a corpo.
 Si teletrasporta su una casella entro il suo raggio di movimento.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Attacca tutto ciò che ha intorno 3 volte.
 I suoi attacchi non possono colpire la stessa unità due volte nello stesso turno.
 Non può essere colpito alle spalle.
@@ -5751,7 +5751,7 @@ Il suo incantesimo colpisce ogni unità adiacente con Contraccolpo 1 e infligge 
 Gli attacchi da qualsiasi direzione lo colpiscono alle spalle.
 Ogni turno, scoreggia, poi si teletrasporta accanto a un nemico e si raddrizza.","Atacante corpo-a-corpo.
 Teletransporta-se para um espaço dentro do seu alcance de movimento.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 Ataca tudo ao seu redor 3 vezes.
 Seus ataques não podem atingir a mesma unidade duas vezes em um turno.
 Não pode ser apunhalado pelas costas.
@@ -5761,7 +5761,7 @@ Seu encantamento atinge todas as unidades adjacentes com Empurrão 1 e aplica 4 
 Ataques de qualquer direção contam como punhalada pelas costas.
 A cada turno, solta um pum, então se teletransporta para o lado de um inimigo e se desvira.","Атакует вблизи.
 Телепортируется на плитку в пределах своей дальности перемещения.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Атакует всё вокруг себя 3 раза.
 Его атаки не могут попасть по одному юниту дважды за ход.
 Его нельзя ударить в спину.
@@ -5771,7 +5771,7 @@ A cada turno, solta um pum, então se teletransporta para o lado de um inimigo e
 Атаки с любого направления считаются ударами в спину.
 Каждый ход пердит, затем телепортируется к врагу и переворачивается обратно.","근접 공격형입니다.
 이동 범위 내의 타일로 순간이동합니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 주변의 모든 대상을 3번 공격합니다.
 한 턴에 같은 유닛을 두 번 공격할 수 없습니다.
 후방 공격을 받지 않습니다.
@@ -5781,7 +5781,7 @@ A cada turno, solta um pum, então se teletransporta para o lado de um inimigo e
 어느 방향에서 공격해도 후방 공격이 됩니다.
 매 턴 방귀를 뀐 뒤, 적 옆으로 순간이동해 다시 바로 섭니다.","近​接​攻​撃​を​行​う。
 移​動​範​囲​内​の​タイル​に​テレポート​す​る。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 周​囲​の​す​べ​て​を3回​攻​撃​す​る。
 1ターン​に​同​じ​ユニット​を2回​攻​撃​で​き​な​い。
 バックスタブ​を​受​け​な​い。
@@ -5791,7 +5791,7 @@ A cada turno, solta um pum, então se teletransporta para o lado de um inimigo e
 ど​の​方​向​か​ら​の​攻​撃​も​バックスタブ​に​な​る。
 毎​ターン、​オナラ​を​し​て​か​ら​敵​の​隣​に​テレポート​し、​元​の​向​き​に​戻​る。","近​身​攻​击​者。
 传​送​到​移​动​范​围​内​的​一​个​格​子。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 攻​击​周​围​的​所​有​目​标3次。
 它​的​攻​击​在​一​个​回​合​内​不​能​命​中​同​一​单​位​两​次。
 不​能​被​背​刺。
@@ -5803,112 +5803,112 @@ A cada turno, solta um pum, então se teletransporta para o lado de um inimigo e
 ENEMY_SKELESHAMBLER_DESC,"Dashes forward up to 2 tiles and attacks with Knockback 1.
 Throws an adjacent unit 5-8 tiles.
 It has no [img:hp] HP, only [img:shield] Shield.
-Holy damage heals it instead.
+Holy healing damages it instead.
 When it's downed, it turns into a pile of bones that gets back up on its next turn unless it's destroyed.
 [img:status:153] Trample.
 Immune to Poison and Bleed.
 Each turn, it throws adjacent units, then lunges in a random direction.",,"Avanza a la carrera hasta 2 casillas y ataca con 1 de retroceso.
 Lanza a una unidad adyacente 5-8 casillas.
 No tiene [img:hp] PS, solo [img:shield] escudo.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Cuando cae abatido, se convierte en un montón de huesos que se levanta en su siguiente turno a menos que lo destruyan.
 [img:status:153] Pisotón.
 Inmune a veneno y hemorragia.
 Cada turno, lanza a las unidades adyacentes y luego arremete en una dirección al azar.","Avance de 2 cases maximum et attaque avec Recul +1.
 Lance une unité adjacente à 5-8 cases.
 N'a pas de [img:hp] PV, seulement de la [img:shield] Défense.
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 Quand il est mis K.O., il se change en tas d'os qui se relève à son tour suivant s'il n'est pas détruit.
 [img:status:153] Piétinement.
 Immunisé contre Poison et Saignement.
 À chaque tour, il lance les unités adjacentes, puis bondit dans une direction aléatoire.","Stürmt bis zu 2&nbsp;Felder vorwärts und greift mit Rückstoß&nbsp;1 an.
 Wirft eine angrenzende Einheit 5-8&nbsp;Felder weit.
 Er hat keine [img:hp] LP, nur [img:shield] Schild.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 Fällt er in Ohnmacht, wird er zu einem Knochenhaufen, der in seinem nächsten Zug wieder aufsteht, sofern er nicht zerstört wird.
 [img:status:153] Trampel.
 Immun gegen Gift und Blutung.
 In jedem Zug wirft er angrenzende Einheiten und stürzt sich dann in eine zufällige Richtung.","Scatta in avanti fino a 2 caselle e attacca con Contraccolpo 1.
 Scaglia un'unità adiacente di 5-8 caselle.
 Non ha [img:hp] PS, solo [img:shield] Scudo.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Quando va in KO, si trasforma in un mucchio di ossa che si rialza nel suo turno successivo, a meno che non venga distrutto.
 [img:status:153] Calpestamento.
 Immune a Veleno e Sanguinamento.
 Ogni turno, scaglia le unità adiacenti, poi si lancia in una direzione casuale.","Avança até 2 espaços com um impulso e ataca com Empurrão 1.
 Arremessa uma unidade adjacente a 5-8 espaços.
 Não tem [img:hp] PV, apenas [img:shield] Escudo.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 Quando fica inconsciente, vira uma pilha de ossos que se levanta em seu próximo turno, a menos que seja destruída.
 [img:status:153] Atropelamento.
 Imune a Veneno e Sangramento.
 A cada turno, arremessa unidades adjacentes e então investe em uma direção aleatória.","Делает рывок вперёд до 2 плиток и атакует с Отбрасыванием 1.
 Бросает соседнего юнита на 5-8 плиток.
 У него нет [img:hp] ОЗ, только [img:shield] Щит.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Когда оказывается в отрубе, превращается в груду костей, которая встаёт в его следующий ход, если её не уничтожить.
 [img:status:153] Затаптывание.
 Иммунитет к Отравлению и Кровотечению.
 Каждый ход бросает соседних юнитов, затем делает выпад в случайном направлении.","전방으로 최대 2칸 대시한 뒤 넉백 1로 공격합니다.
 인접한 유닛을 5-8칸 던집니다.
 [img:hp] 체력 없이 [img:shield] 실드만 있습니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 쓰러지면 뼈 무더기가 되며, 파괴되지 않으면 다음 턴에 다시 일어납니다.
 [img:status:153] 짓밟기.
 중독과 출혈에 면역입니다.
 매 턴 인접한 유닛을 던진 뒤, 무작위 방향으로 돌진합니다.","最​大2タイル​前​方​に​ダッシュ​し、​ノックバック1で​攻​撃​す​る。
 隣​接​す​る​ユニット​を5-8タイル​投​げ​る。
 [img:hp] 体​力​は​な​く、[img:shield] シールド​の​み​を​持​つ。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 ダウン​す​る​と​骨​の​山​に​な​り、​破​壊​さ​れ​な​け​れ​ば​次​の​ターン​に​起​き​上​が​る。
 [img:status:153] 押​し​の​け。
 毒​と​出​血​が​効​か​な​い。
 毎​ターン、​隣​接​す​る​ユニット​を​投​げ​て​か​ら、​ランダム​な​方​向​に​突​進​す​る。","向​前​突​进​最​多2格​并​攻​击，​击​退1格。
 把​一​个​相​邻​单​位​扔​出5-8格。
 它​没​有[img:hp]生​命，​只​有[img:shield]护​盾。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 被​击​倒​时，​它​会​变​成​一​堆​骨​头，​除​非​被​摧​毁，​否​则​会​在​下​个​回​合​重​新​站​起​来。
 [img:status:153]【横​冲​直​撞】。
 免​疫​【中​毒】​和​【出​血】。
 每​个​回​合，​它​先​扔​出​相​邻​单​位，​然​后​朝​随​机​方​向​猛​扑。"
 ENEMY_SKELESHAMBLERDEAD_DESC,"It has no [img:hp] HP, only [img:shield] Shield.
-Holy damage heals it instead.
+Holy healing damages it instead.
 It counts as a body.
 After 1 turn, it turns into a Skeleton Shambler.
 Immune to Poison and Bleed.",,"No tiene [img:hp] PS, solo [img:shield] escudo.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Cuenta como cadáver.
 Tras 1 turno, se convierte en un tambaleante esquelético.
 Inmune a veneno y hemorragia.","N'a pas de [img:hp] PV, seulement de la [img:shield] Défense.
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 Compte comme un cadavre.
 Après 1 tour, il se transforme en Molosse squelettique.
 Immunisé contre Poison et Saignement.","Er hat keine [img:hp] LP, nur [img:shield] Schild.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 Zählt als Leiche.
 Nach 1&nbsp;Zug verwandelt er sich in einen Skelettschlurfer.
 Immun gegen Gift und Blutung.","Non ha [img:hp] PS, solo [img:shield] Scudo.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Conta come un cadavere.
 Dopo 1 turno, si trasforma in uno Scheletro Barcollatore.
 Immune a Veleno e Sanguinamento.","Não tem [img:hp] PV, apenas [img:shield] Escudo.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 Conta como um corpo.
 Após 1 turno, transforma-se em um Esqueleto Cambaleante.
 Imune a Veneno e Sangramento.","У него нет [img:hp] ОЗ, только [img:shield] Щит.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Считается телом.
 Через 1 ход превращается в Скелетного шамблера.
 Иммунитет к Отравлению и Кровотечению.","[img:hp] 체력 없이 [img:shield] 실드만 있습니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 시체로 간주됩니다.
 1턴 후 해골 샴블러로 변합니다.
 중독과 출혈에 면역입니다.","[img:hp] 体​力​は​な​く、[img:shield] シールド​の​み​を​持​つ。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 死​体​と​し​て​扱​わ​れ​る。
 1ターン​後、​スケルトンシャンブラー​に​変​わ​る。
 毒​と​出​血​が​効​か​な​い。","它​没​有[img:hp]生​命，​只​有[img:shield]护​盾。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 它​算​作​尸​体。
 1个​回​合​后，​它​会​变​成​【骷​髅​行​尸】。
 免​疫​【中​毒】​和​【出​血】。"
@@ -6036,7 +6036,7 @@ Seu ataque corpo-a-corpo atinge 2 vezes.","Его ближняя атака бь
 它​的​近​身​攻​击​命​中2次。"
 ENEMY_BONEWORM_DESC,"Ranged attacker.
 It has no [img:hp] HP, only [img:shield] Shield.
-Holy damage heals it instead.
+Holy healing damages it instead.
 It prefers to spread its attacks across different targets.
 Immune to Poison and Bleed.
 Doesn't move. Each turn, it attacks, then grows 1 taller, up to height 3, gaining 1 [img:shield] Shield and +1 [img:status:43] Damage Up. When it's hit while taller than 1, it shrinks by 1 and loses the [img:status:43] Damage Up.
@@ -6047,7 +6047,7 @@ At height 2:
 Its lobbed attack has 7 range.
 Damage it takes is also capped at 1.",,"Atacante a distancia.
 No tiene [img:hp] PS, solo [img:shield] escudo.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Prefiere repartir sus ataques entre distintos objetivos.
 Inmune a veneno y hemorragia.
 No se mueve. Cada turno, ataca y luego crece 1 de altura, hasta una altura de 3, y obtiene 1 de [img:shield] escudo y +1 de [img:status:43] daño aumentado. Cuando lo golpean mientras mide más de 1, encoge 1 y pierde el [img:status:43] daño aumentado.
@@ -6058,7 +6058,7 @@ Con altura 2:
 Su ataque en arco tiene un alcance de 7.
 El daño que sufre también tiene un máximo de 1.","Combattant à distance.
 N'a pas de [img:hp] PV, seulement de la [img:shield] Défense.
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 Préfère répartir ses attaques sur plusieurs cibles.
 Immunisé contre Poison et Saignement.
 Ne se déplace pas. À chaque tour, il attaque, puis grandit de 1, jusqu'à une hauteur de 3, et gagne 1 [img:shield] Défense et [img:status:43] Dégâts (+) +1. Quand il est touché alors que sa hauteur dépasse 1, il rétrécit de 1 et perd [img:status:43] Dégâts (+).
@@ -6069,7 +6069,7 @@ Les dégâts qu'il subit sont limités à 1.
 Son attaque en cloche a une portée de 7.
 Les dégâts qu'il subit sont aussi limités à 1.","Fernkämpfer.
 Er hat keine [img:hp] LP, nur [img:shield] Schild.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 Er verteilt seine Angriffe bevorzugt auf verschiedene Ziele.
 Immun gegen Gift und Blutung.
 Bewegt sich nicht. In jedem Zug greift er an und wächst dann um 1, bis zu einer Höhe von 3, wobei er 1&nbsp;[img:shield] Schild und +1&nbsp;[img:status:43] Schaden hoch erhält. Wird er getroffen, während er höher als 1 ist, schrumpft er um 1 und verliert das [img:status:43] Schaden hoch.
@@ -6080,7 +6080,7 @@ Bei Höhe 2:
 Sein Angriff, der Hindernisse ignoriert, hat 7&nbsp;Reichweite.
 Erlittener Schaden ist ebenfalls auf 1 begrenzt.","Attacca a distanza.
 Non ha [img:hp] PS, solo [img:shield] Scudo.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Preferisce distribuire i suoi attacchi su bersagli diversi.
 Immune a Veleno e Sanguinamento.
 Non si muove. Ogni turno, attacca, poi cresce di 1, fino ad altezza 3, ottenendo 1 [img:shield] Scudo e +1 [img:status:43] Danno +. Quando viene colpito mentre è più alto di 1, si rimpicciolisce di 1 e perde il [img:status:43] Danno +.
@@ -6091,7 +6091,7 @@ Ad altezza 2:
 Il suo attacco a parabola ha gittata 7.
 Anche qui i danni che subisce sono limitati a 1.","Atacante à distância.
 Não tem [img:hp] PV, apenas [img:shield] Escudo.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 Prefere distribuir seus ataques entre alvos diferentes.
 Imune a Veneno e Sangramento.
 Não se move. A cada turno, ataca e então cresce 1 de altura, até a altura 3, obtendo 1 de [img:shield] Escudo e +1 de [img:status:43] Dano Aumentado. Quando é atingido com altura maior que 1, encolhe 1 e perde o [img:status:43] Dano Aumentado.
@@ -6102,7 +6102,7 @@ Na altura 2:
 Seu ataque em arco tem alcance de 7.
 O dano que sofre também é limitado a 1.","Атакует издалека.
 У него нет [img:hp] ОЗ, только [img:shield] Щит.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Предпочитает распределять атаки между разными целями.
 Иммунитет к Отравлению и Кровотечению.
 Не перемещается. Каждый ход атакует, затем вырастает на 1, до высоты 3, получая 1 [img:shield] Щит и [img:status:43] Повышенный урон +1. Когда по нему попадают при высоте больше 1, уменьшается на 1 и теряет [img:status:43] Повышенный урон.
@@ -6113,7 +6113,7 @@ O dano que sofre também é limitado a 1.","Атакует издалека.
 Его дальняя атака по дуге имеет дальность 7.
 Получаемый урон тоже ограничен 1.","원거리 공격형입니다.
 [img:hp] 체력 없이 [img:shield] 실드만 있습니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 여러 대상에게 공격을 분산시키는 것을 선호합니다.
 중독과 출혈에 면역입니다.
 이동하지 않습니다. 매 턴 공격한 뒤 키가 1 자라며, 최대 높이 3까지 자랍니다. 자랄 때마다 [img:shield] 실드 1과 [img:status:43] 공격력 증가 +1을 얻습니다. 높이가 1보다 클 때 맞으면 1 줄어들고 [img:status:43] 공격력 증가를 잃습니다.
@@ -6124,7 +6124,7 @@ O dano que sofre também é limitado a 1.","Атакует издалека.
 투척 공격의 사거리가 7입니다.
 받는 대미지가 역시 최대 1로 제한됩니다.","遠​距​離​攻​撃​を​行​う。
 [img:hp] 体​力​は​な​く、[img:shield] シールド​の​み​を​持​つ。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 攻​撃​を​異​な​る​ターゲット​に​分​散​さ​せ​る​こ​と​を​優​先​す​る。
 毒​と​出​血​が​効​か​な​い。
 移​動​し​な​い。​毎​ターン、​攻​撃​し​て​か​ら​最​大​高​さ3ま​で1ず​つ​伸​び、[img:shield] シールド​を1と [img:status:43] ダメージアップ​を+1ゲット​す​る。​高​さ​が1よ​り​大​き​い​時​に​攻​撃​を​受​け​る​と、1縮​ん​で [img:status:43] ダメージアップ​を​失​う。
@@ -6135,7 +6135,7 @@ O dano que sofre também é limitado a 1.","Атакует издалека.
 山​な​り​ショット​の​射​程​は7。
 受​け​る​ダメージ​は​こ​の​時​も​最​大1に​な​る。","远​程​攻​击​者。
 它​没​有[img:hp]生​命，​只​有[img:shield]护​盾。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 它​倾​向​于​把​攻​击​分​散​到​不​同​目​标​上。
 免​疫​【中​毒】​和​【出​血】。
 不​会​移​动。​每​个​回​合，​它​先​攻​击，​然​后​长​高1节，​最​高3节，​获​得1点[img:shield]护​盾​和[img:status:43]【伤​害​提​升】+1。​高​于1节​时​被​命​中，​会​缩​短1节，​并​失​去[img:status:43]【伤​害​提​升】。
@@ -10276,52 +10276,52 @@ A cada turno, ataca uma unidade adjacente se puder. Senão, aplica Atração. Ma
 ENEMY_GATEKEEPER_DESC,"Its melee attack sucks out its soul, killing it and permanently lowering its [img:con] Constitution by 2. It gains +2 [img:con] Constitution and heals 8 [img:hp] HP.
 Jumps to any tile. It can't move again this turn.
 Spawns a random Skeleton Cat, Tall Skeleton Cat or Bone Worm.
-Holy damage heals it instead.
+Holy healing damages it instead.
 It goes after the cat with the lowest max [img:hp] HP.
 Each turn, it sucks the soul of a unit it can reach. Otherwise it summons a skeleton. Then it jumps toward its target.",,"Su ataque cuerpo a cuerpo le absorbe el alma a la unidad, la mata y reduce permanentemente su [img:con] constitución en 2. Obtiene +2 de [img:con] constitución y recupera 8 [img:hp] PS.
 Salta a cualquier casilla. No puede volver a moverse este turno.
 Genera al azar un gato esquelético, un gato esquelético alto o una lombriz ósea.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Va a por el gato con menos [img:hp] PS máximos.
 Cada turno, absorbe el alma de una unidad a la que pueda llegar. Si no, invoca un esqueleto. Luego salta hacia su objetivo.","Son attaque au corps-à-corps aspire l'âme de la cible, ce qui la tue et réduit définitivement sa [img:con] Constitution de 2. Il gagne [img:con] Constitution +2 et récupère 8 [img:hp] PV.
 Saute sur n'importe quelle case. Ne peut plus se déplacer ce tour-ci.
 Fait apparaître au hasard un Chat squelette, un Grand chat squelette ou un Ver osseux.
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 Poursuit le chat qui a le moins de [img:hp] PV max.
 À chaque tour, il aspire l'âme d'une unité qu'il peut atteindre. Sinon, il invoque un squelette. Il saute ensuite vers sa cible.","Sein Nahkampfangriff saugt dem Ziel die Seele aus, tötet es und senkt dauerhaft seine [img:con] Konstitution um 2. Er erhält +2&nbsp;[img:con] Konstitution und heilt 8&nbsp;[img:hp] LP.
 Springt auf ein beliebiges Feld. Er kann sich in diesem Zug nicht erneut bewegen.
 Lässt zufällig eine Skelettkatze, eine Große Skelettkatze oder einen Knochenwurm erscheinen.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 Er verfolgt die Katze mit den niedrigsten max. [img:hp] LP.
 In jedem Zug saugt er die Seele einer Einheit aus, die er erreichen kann. Ansonsten beschwört er ein Skelett. Dann springt er auf sein Ziel zu.","Il suo attacco corpo a corpo risucchia l'anima del bersaglio, uccidendolo e riducendo permanentemente la sua [img:con] Costituzione di 2. Ottiene +2 [img:con] Costituzione e si cura di 8 [img:hp] PS.
 Salta su qualsiasi casella. Non può muoversi di nuovo in questo turno.
 Genera a caso un Gatto Scheletrico, un Gatto Scheletrico Alto o un Verme d'Ossa.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Dà la caccia al gatto con meno [img:hp] PS massimi.
 Ogni turno, risucchia l'anima di un'unità che può raggiungere. Altrimenti evoca uno scheletro. Poi salta verso il suo bersaglio.","Seu ataque corpo-a-corpo suga a alma do alvo, matando-o e reduzindo permanentemente sua [img:con] Constituição em 2. Obtém +2 de [img:con] Constituição e cura 8 [img:hp] PV.
 Pula para qualquer espaço. Não pode se mover de novo neste turno.
 Gera aleatoriamente um Gato Esqueleto, um Gato Esqueleto Alto ou um Verme Ósseo.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 Vai atrás do gato com menos [img:hp] PV máximos.
 A cada turno, suga a alma de uma unidade que consiga alcançar. Senão, invoca um esqueleto. Depois, pula em direção ao alvo.","Его ближняя атака высасывает душу цели, убивая её и навсегда снижая её [img:con] Телосложение на 2. Он получает +2 к [img:con] Телосложению и лечит 8 [img:hp] ОЗ.
 Прыгает на любую плитку. В этом ходу больше не может перемещаться.
 Призывает случайного Кота-скелета, Высокого кота-скелета или Костяного червя.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Преследует котейку с наименьшим макс. запасом [img:hp] ОЗ.
 Каждый ход высасывает душу юнита, до которого может дотянуться. Иначе призывает скелета. Затем прыгает к своей цели.","근접 공격으로 대상의 영혼을 빨아들여 즉사시키고, 대상의 [img:con] 체력을 영구적으로 2 낮춥니다. 자신은 [img:con] 체력 +2를 얻고 [img:hp] 체력을 8 회복합니다.
 임의의 타일로 점프합니다. 이번 턴에는 다시 이동할 수 없습니다.
 해골 고양이, 키 큰 해골 고양이, 뼈 벌레 중 하나를 무작위로 생성합니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 최대 [img:hp] 체력이 가장 낮은 고양이를 쫓습니다.
 매 턴 닿는 유닛의 영혼을 빨아들입니다. 그렇지 않으면 해골을 소환합니다. 그 후 대상 쪽으로 점프합니다.","近​接​攻​撃​で​魂​を​吸​い​取​り、​ユニット​を​倒​し​て [img:con] タフネス​を​永​久​に2下​げ​る。​自​身​は [img:con] タフネス+2を​ゲット​し、[img:hp] 体​力​を8回​復​す​る。
 好​き​な​タイル​に​ジャンプ​す​る。​こ​の​ターン​は​も​う​移​動​で​き​な​い。
 ガイコツネコ、​大​ガイコツネコ、​ボーンワーム​の​い​ず​れ​か​を​ランダム​に​生​み​だ​す。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 最​大 [img:hp] 体​力​が​最​も​低​い​ネコ​を​狙​う。
 毎​ターン、​届​く​ユニット​の​魂​を​吸​い​取​る。​で​き​な​け​れ​ば​ガイコツ​を​召​喚​す​る。​そ​の​後​ターゲット​に​向​かっ​て​ジャンプ​す​る。","它​的​近​身​攻​击​会​吸​走​目​标​的​灵​魂，​杀​死​它，​并​永​久​降​低​它2点[img:con]体​质。​它[img:con]体​质+2，​并​恢​复8点[img:hp]生​命。
 跳​到​任​意​格​子。​本​回​合​不​能​再​移​动。
 随​机​生​成​一​只​【骷​髅​猫】、​【高​个​子​骷​髅​猫】​或​【骨​虫】。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 它​会​追​击​最​大[img:hp]生​命​最​低​的​猫。
 每​个​回​合，​它​会​吸​走​一​个​够​得​着​的​单​位​的​灵​魂。​否​则​召​唤​一​具​骷​髅。​然​后​朝​目​标​跳​去。"
 ENEMY_FLEA_DESC,Its melee attack also damages itself.,,Su ataque cuerpo a cuerpo también lo daña a sí mismo.,Son attaque au corps-à-corps lui inflige aussi des dégâts.,Sein Nahkampfangriff fügt auch ihm selbst Schaden zu.,Il suo attacco corpo a corpo danneggia anche se stesso.,Seu ataque corpo-a-corpo também causa dano a si mesmo.,Его ближняя атака наносит урон и ему самому.,근접 공격 시 자신도 대미지를 받습니다.,近​接​攻​撃​は​自​分​に​も​ダメージ​を​与​え​る。,它​的​近​身​攻​击​也​会​伤​害​自​己。
@@ -12952,7 +12952,7 @@ ENEMY_ASTROZOMBIE_DESC,"Its melee attack inflicts Concussion.
 Jumps up to 2 tiles.
 Has a melee attack that inflicts Broken Leg.
 Has a melee attack that inflicts Broken Paw.
-Holy damage heals it instead.
+Holy healing damages it instead.
 If an attack would down it, it instead drops to 1 [img:hp] HP, then its head flies off to a random tile 2-4 tiles away, and it heals to full [img:hp] HP and removes all negative statuses.
 Each turn, it uses one of its melee attacks, picked at random. If it can hit nothing, it jumps instead.
 After losing its head:
@@ -12961,7 +12961,7 @@ Only uses its basic attack.",,"Su ataque cuerpo a cuerpo inflige conmoción cere
 Salta hasta 2 casillas.
 Tiene un ataque cuerpo a cuerpo que inflige pata trasera rota.
 Tiene un ataque cuerpo a cuerpo que inflige pata delantera rota.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Si un ataque fuera a abatirlo, en su lugar se queda con 1 [img:hp] PS, luego su cabeza sale volando a una casilla al azar a 2-4 casillas, se cura todos los [img:hp] PS y elimina todos los estados negativos.
 Cada turno, usa uno de sus ataques cuerpo a cuerpo elegido al azar. Si no puede golpear nada, salta en su lugar.
 Tras perder la cabeza:
@@ -12970,7 +12970,7 @@ Solo usa su ataque básico.","Son attaque au corps-à-corps inflige Commotion.
 Saute de 2 cases maximum.
 Possède une attaque au corps-à-corps qui inflige Patte arrière cassée.
 Possède une attaque au corps-à-corps qui inflige Patte brisée.
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 Si une attaque devait le mettre K.O., il tombe plutôt à 1 [img:hp] PV, puis sa tête s'envole vers une case aléatoire située à 2-4 cases, et il récupère tous ses [img:hp] PV et retire toutes ses altérations d'état négatives.
 À chaque tour, il utilise une de ses attaques au corps-à-corps choisie au hasard. S'il ne peut rien toucher, il saute à la place.
 Après avoir perdu sa tête&nbsp;:
@@ -12979,7 +12979,7 @@ N'utilise que son attaque de base.","Sein Nahkampfangriff verursacht Gehirnersch
 Springt bis zu 2&nbsp;Felder.
 Hat einen Nahkampfangriff, der Gebrochenes Bein verursacht.
 Hat einen Nahkampfangriff, der Gebrochene Pfote verursacht.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 Würde ihn ein Angriff in Ohnmacht schicken, sinkt er stattdessen auf 1&nbsp;[img:hp] LP. Dann fliegt sein Kopf auf ein zufälliges Feld in 2-4&nbsp;Feldern Entfernung, und er heilt sich auf volle [img:hp] LP und entfernt alle negativen Statuseffekte.
 In jedem Zug setzt er einen zufällig gewählten Nahkampfangriff ein. Kann er nichts treffen, springt er stattdessen.
 Nachdem er seinen Kopf verloren hat:
@@ -12988,7 +12988,7 @@ Setzt nur seinen Grundangriff ein.","Il suo attacco corpo a corpo infligge Commo
 Salta fino a 2 caselle.
 Ha un attacco corpo a corpo che infligge Gamba Rotta.
 Ha un attacco corpo a corpo che infligge Zampa Rotta.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Se un attacco lo manderebbe KO, scende invece a 1 [img:hp] PS, poi la sua testa vola via su una casella casuale a 2-4 caselle di distanza, e lui si cura fino al massimo dei [img:hp] PS e rimuove tutti gli stati negativi.
 Ogni turno, usa uno dei suoi attacchi corpo a corpo, scelto a caso. Se non può colpire nulla, invece salta.
 Dopo aver perso la testa:
@@ -12997,7 +12997,7 @@ Usa solo il suo attacco base.","Seu ataque corpo-a-corpo aplica Concussão.
 Pula até 2 espaços.
 Possui um ataque corpo-a-corpo que aplica Perna quebrada.
 Possui um ataque corpo-a-corpo que aplica Pata quebrada.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 Se um ataque o deixaria inconsciente, em vez disso cai para 1 [img:hp] PV, então sua cabeça voa para um espaço aleatório a 2-4 espaços de distância, e ele cura todos os [img:hp] PV e remove todos os estados negativos.
 A cada turno, usa um de seus ataques corpo-a-corpo, escolhido aleatoriamente. Se não puder atingir nada, pula em vez disso.
 Após perder a cabeça:
@@ -13006,7 +13006,7 @@ Só usa seu ataque básico.","Его ближняя атака наносит С
 Прыгает на расстояние до 2 плиток.
 Ближняя атака, которая наносит Сломанную ногу.
 Ближняя атака, которая наносит Сломанную лапу.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Если атака должна отправить его в отруб, вместо этого у него остаётся 1 [img:hp] ОЗ, затем его голова отлетает на случайную плитку на расстоянии 2-4 плиток, а он полностью восстанавливает [img:hp] ОЗ и снимает с себя все негативные статусы.
 Каждый ход применяет одну из своих ближних атак, выбранную случайно. Если не может ни по чему попасть, вместо этого прыгает.
 Потеряв голову:
@@ -13015,7 +13015,7 @@ Só usa seu ataque básico.","Его ближняя атака наносит С
 최대 2칸 점프합니다.
 다리 골절을 입히는 근접 공격을 합니다.
 발 골절을 입히는 근접 공격을 합니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 공격에 쓰러지게 되면 대신 [img:hp] 체력이 1로 떨어진 뒤, 머리가 2-4칸 떨어진 무작위 타일로 날아가고, [img:hp] 체력을 전부 회복하며 모든 디버프를 제거합니다.
 매 턴 근접 공격 중 하나를 무작위로 골라 사용합니다. 아무것도 맞힐 수 없으면 대신 점프합니다.
 머리를 잃은 후:
@@ -13024,7 +13024,7 @@ Só usa seu ataque básico.","Его ближняя атака наносит С
 最​大2タイルジャンプ​す​る。
 後​ろ​脚​骨​折​を​負​わ​せ​る​近​接​攻​撃​を​持​つ。
 肉​球​断​裂​を​負​わ​せ​る​近​接​攻​撃​を​持​つ。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 ダウン​す​る​ほ​ど​の​攻​撃​を​受​け​る​と、​代​わ​り​に [img:hp] 体​力​が1に​な​り、​頭​が2-4タイル​先​の​ランダム​な​タイル​に​飛​ん​で​い​き、[img:hp] 体​力​が​全​回​復​し​て​す​べ​て​の​ネガティブ​な​状​態​効​果​を​除​去​す​る。
 毎​ターン、​ランダム​に​選​ん​だ​近​接​攻​撃​を1つ​使​う。​何​に​も​当​て​ら​れ​な​け​れ​ば、​代​わ​り​に​ジャンプ​す​る。
 頭​を​失っ​た​後：
@@ -13033,59 +13033,59 @@ Só usa seu ataque básico.","Его ближняя атака наносит С
 跳​跃​最​多2格。
 拥​有​一​种​造​成​【腿​断​了】​的​近​身​攻​击。
 拥​有​一​种​造​成​【爪​子​断​了】​的​近​身​攻​击。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 如​果​一​次​攻​击​会​击​倒​它，​它​会​改​为​降​到1点[img:hp]生​命，​然​后​它​的​头​会​飞​到2-4格​外​的​随​机​格​子​上，​它​恢​复​全​部[img:hp]生​命​并​移​除​所​有​减​益。
 每​个​回​合，​它​随​机​使​用​一​种​近​身​攻​击。​如​果​什​么​都​打​不​到，​就​改​为​跳​跃。
 失​去​头​后：
 [img:status:39]移​动​范​围+1。
 只​使​用​普​通​攻​击。"
 ENEMY_ASTROZOMBIEHEAD_DESC,"Has a spell that hits every enemy within 3 tiles and inflicts 1 [img:status:59] Fear.
-Holy damage heals it instead.
+Holy healing damages it instead.
 Its basic attack inflicts 4 [img:status:3] Burn and deals Fire damage.
 Flying.
 Immune to Fire and Burn.
 Each turn, it attacks if it can, or else screams.",,"Tiene un hechizo que golpea a todos los enemigos a 3 casillas o menos e inflige 1 de [img:status:59] miedo.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Su ataque básico inflige 4 de [img:status:3] quemadura y daño de fuego.
 Volador.
 Inmune al fuego y a la quemadura.
 Cada turno, ataca si puede o, si no, grita.","Possède un sort qui touche tous les ennemis dans un rayon de 3 cases et inflige [img:status:59] Peur +1.
-Les dégâts sacrés le soignent au lieu de le blesser.
+Les soins sacrés le blessent au lieu de le soigner.
 Son attaque de base inflige [img:status:3] Brûlure +4 et des dégâts de feu.
 Vol.
 Immunisé contre le feu et Brûlure.
 À chaque tour, il attaque s'il le peut, sinon il hurle.","Hat einen Zauber, der jeden Gegner im Umkreis von 3&nbsp;Feldern trifft und 1&nbsp;[img:status:59] Angst verursacht.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 Sein Grundangriff verursacht 4&nbsp;[img:status:3] Verbrennung und Feuerschaden.
 Fliegend.
 Immun gegen Feuer und Verbrennung.
 In jedem Zug greift er an, falls möglich, ansonsten schreit er.","Ha un incantesimo che colpisce ogni nemico entro 3 caselle e infligge 1 [img:status:59] Paura.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Il suo attacco base infligge 4 [img:status:3] Bruciatura e danni da fuoco.
 Volo.
 Immune al fuoco e a Bruciatura.
 Ogni turno, attacca se può, altrimenti urla.","Possui um encantamento que atinge todos os inimigos em até 3 espaços e aplica 1 de [img:status:59] Medo.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 Seu ataque básico aplica 4 de [img:status:3] Queimadura e causa dano de Fogo.
 Voador.
 Imune a Fogo e Queimadura.
 A cada turno, ataca se puder, ou senão grita.","Заклинание, которое бьёт по всем врагам в пределах 3 плиток и накладывает [img:status:59] Страх 1.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Его базовая атака накладывает [img:status:3] Горение 4 и наносит урон Огнём.
 Полёт.
 Иммунитет к Огню и Горению.
 Каждый ход атакует, если может, а иначе кричит.","3칸 이내의 모든 적에게 명중해 [img:status:59] 두려움 1을 부여하는 주문을 사용합니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 기본 공격이 [img:status:3] 화상 4를 부여하고 화염 대미지를 줍니다.
 비행.
 화염과 화상에 면역입니다.
 매 턴 가능하면 공격하고, 그렇지 않으면 비명을 지릅니다.","3タイル​以​内​の​す​べ​て​の​敵​に​当​た​り、[img:status:59] 恐​怖​を1付​与​す​る​スペル​を​持​つ。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 基​本​攻​撃​で [img:status:3] 炎​上​を4付​与​し、​火​属​性​ダメージ​を​与​え​る。
 飛​行。
 火​属​性​と​炎​上​が​効​か​な​い。
 毎​ターン、​可​能​な​ら​攻​撃​し、​で​き​な​け​れ​ば​叫​ぶ。","拥​有​一​个​法​术，​命​中3格​以​内​的​所​有​敌​人，​造​成1层[img:status:59]【害​怕】。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 它​的​普​通​攻​击​造​成4层[img:status:3]【灼​烧】，​并​造​成​火​系​伤​害。
 【飞​行】。
 免​疫​火​焰​和​【灼​烧】。
@@ -13509,52 +13509,52 @@ Age duas vezes por rodada.
 [s:.7]（它​散​发​着​永​恒​不​灭​的​光。）[/s]"
 ENEMY_DEATH_DESC,"Attacks everything in a 3x3 area around it 3 times.
 When one of its allies is downed, it teleports next to the killer, gains +1 [img:status:42] All Stats Up and heals 4 [img:hp] HP.
-Holy damage heals it instead.
+Holy healing damages it instead.
 Flying.
 Acts 4 times per round. Each turn, it spins if units are next to it, then moves toward units.
 [s:.7](He's here to take what he's owed.)[/s]",,"Ataca 3 veces todo lo que hay en un área de 3x3 a su alrededor.
 Cuando uno de sus aliados cae abatido, se teletransporta junto a quien lo abatió, obtiene +1 de [img:status:42] aumento total y recupera 4 [img:hp] PS.
-El daño sagrado lo cura en lugar de dañarlo.
+La curación sagrada le inflige daño en su lugar.
 Volador.
 Actúa 4 veces por ronda. Cada turno, gira si tiene unidades al lado y luego se mueve hacia las unidades.
 [s:.7](Ha venido a cobrarse lo que se le debe).[/s]","Attaque 3 fois tout ce qui se trouve dans une zone de 3x3 autour d'elle.
 Quand un de ses alliés est mis K.O., elle se téléporte à côté du tueur, gagne [img:status:42] Hausse de stats +1 et récupère 4 [img:hp] PV.
-Les dégâts sacrés la soignent au lieu de la blesser.
+Les soins sacrés la blessent au lieu de la soigner.
 Vol.
 Agit 4 fois par manche. À chaque tour, elle tournoie si des unités sont à côté d'elle, puis se déplace vers les unités.
 [s:.7](Elle est là pour reprendre ce qui lui est dû.)[/s]","Greift alles in einem 3x3-Bereich um sich herum 3-mal an.
 Wenn einer seiner Verbündeten in Ohnmacht fällt, teleportiert er sich neben den Mörder, erhält +1&nbsp;[img:status:42] Bonus auf alle Attribute und heilt 4&nbsp;[img:hp] LP.
-Heiliger Schaden heilt ihn stattdessen.
+Heilige Heilung fügt ihm stattdessen Schaden zu.
 Fliegend.
 Handelt 4-mal pro Runde. In jedem Zug dreht er sich, falls Einheiten neben ihm sind, und bewegt sich dann auf Einheiten zu.
 [s:.7](Er ist hier, um seinen Zoll einzufordern.)[/s]","Attacca tutto in un'area 3x3 intorno a sé 3 volte.
 Quando uno dei suoi alleati va in KO, si teletrasporta accanto a chi l'ha ucciso, ottiene +1 [img:status:42] Aumento delle Statistiche e si cura di 4 [img:hp] PS.
-I danni sacri invece lo curano.
+Le cure sacre invece lo danneggiano.
 Volo.
 Agisce 4 volte per round. Ogni turno, ruota su se stesso se ha unità accanto, poi si muove verso le unità.
 [s:.7](È qui per prendersi ciò che gli spetta.)[/s]","Ataca tudo em uma área 3x3 ao seu redor 3 vezes.
 Quando um de seus aliados fica inconsciente, se teletransporta para o lado de quem o derrubou, obtém +1 de [img:status:42] Todos os atributos aumentados e cura 4 [img:hp] PV.
-Dano sagrado o cura em vez disso.
+Curas sagradas causam dano a ele em vez disso.
 Voador.
 Age 4 vezes por rodada. A cada turno, gira se houver unidades ao seu lado e então se move em direção a unidades.
 [s:.7](Está aqui para tomar o que lhe é devido.)[/s]","Атакует всё в области 3x3 вокруг себя 3 раза.
 Когда кто-то из его союзников оказывается в отрубе, телепортируется к убийце, получает [img:status:42] Повышение всех статов +1 и лечит 4 [img:hp] ОЗ.
-Святой урон вместо этого лечит его.
+Святое лечение вместо этого наносит ему урон.
 Полёт.
 Действует 4 раза за раунд. Каждый ход крутится, если рядом есть юниты, затем движется к юнитам.
 [s:.7](Он пришёл забрать своё.)[/s]","주변 3x3 범위의 모든 대상을 3번 공격합니다.
 아군 하나가 쓰러지면 처치한 유닛 옆으로 순간이동해 [img:status:42] 모든 스탯 증가 +1을 얻고 [img:hp] 체력을 4 회복합니다.
-신성 대미지를 받으면 대신 체력을 회복합니다.
+신성 치료 효과를 받으면 대신 대미지를 받습니다.
 비행.
 라운드마다 4번 행동합니다. 매 턴 옆에 유닛이 있으면 회전한 뒤, 유닛 쪽으로 이동합니다.
 [s:.7](받을 빚을 받으러 왔습니다.)[/s]","周​囲3x3の​範​囲​の​す​べ​て​を3回​攻​撃​す​る。
 味​方​が​ダウン​す​る​と、​倒​し​た​者​の​隣​に​テレポート​し、[img:status:42] 全​ステータスアップ​を+1ゲット​し​て [img:hp] 体​力​を4回​復​す​る。
-聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 飛​行。
 各​ラウンド​に4回​行​動​す​る。​毎​ターン、​隣​に​ユニット​が​い​れ​ば​回​転​し、​そ​の​後​ユニット​に​向​かっ​て​移​動​す​る。
 [s:.7]（所​有​物​を​回​収​し​に​やっ​て​き​た。）[/s]","攻​击​周​围3x3区​域​内​的​所​有​目​标3次。
 它​的​某​个​友​方​被​击​倒​时，​它​会​传​送​到​击​杀​者​旁​边，[img:status:42]【所​有​属​性​提​升】+1，​并​恢​复4点[img:hp]生​命。
-神​圣​伤​害​反​而​会​治​疗​它。
+神​圣​治​疗​反​而​会​对​它​造​成​伤​害。
 【飞​行】。
 每​轮​行​动4次。​每​个​回​合，​如​果​身​边​有​单​位，​它​就​旋​转，​然​后​朝​单​位​移​动。
 [s:.7]（他​来​索​命​了。）[/s]"

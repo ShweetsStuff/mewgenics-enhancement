@@ -2739,34 +2739,34 @@ Comece cada batalha com 1 de [img:status:8] Veneno.
 [img:status:156] 呪​い​の​装​備。","你​的​普​通​攻​击​造​成2层[img:status:8]【中​毒】。
 每​场​战​斗​开​始​时​带​有1层[img:status:8]【中​毒】。
 [img:status:156]【被​诅​咒​了】。"
-ITEM_MARKOFTHEBEAST_DESC,"Holy damage heals you instead.
+ITEM_MARKOFTHEBEAST_DESC,"Holy healing damages you instead.
 +6 [img:status:43] Damage Up.
 When downed, your body is destroyed.
-[img:status:156] Cursed.",,"El daño sagrado cura a esta unidad en lugar de dañarla.
+[img:status:156] Cursed.",,"La curación sagrada inflige daño a esta unidad en su lugar.
 +6 de [img:status:43] daño aumentado.
 Al caer abatida, su cadáver se destruye.
-[img:status:156] Maldito.","Les dégâts sacrés vous soignent au lieu de vous blesser.
+[img:status:156] Maldito.","Les soins sacrés vous blessent au lieu de vous soigner.
 [img:status:43] Dégâts (+) +6.
 Quand vous êtes mis K.O., votre cadavre est détruit.
-[img:status:156] Malédiction.","Heiliger Schaden heilt dich stattdessen.
+[img:status:156] Malédiction.","Heilige Heilung fügt dir stattdessen Schaden zu.
 +6&nbsp;[img:status:43] Schaden hoch.
 Fällst du in Ohnmacht, wird deine Leiche zerstört.
-[img:status:156] Verflucht.","I danni sacri invece ti curano.
+[img:status:156] Verflucht.","Le cure sacre invece ti danneggiano.
 +6 [img:status:43] Danno +.
 Quando vai in KO, il tuo cadavere viene distrutto.
-[img:status:156] Maledetto.","Dano sagrado cura você em vez disso.
+[img:status:156] Maledetto.","Curas sagradas causam dano a você em vez disso.
 +6 de [img:status:43] Dano Aumentado.
 Ao ficar inconsciente, seu corpo é destruído.
-[img:status:156] Maldição.","Святой урон вместо этого лечит тебя.
+[img:status:156] Maldição.","Святое лечение вместо этого наносит тебе урон.
 [img:status:43] Повышенный урон +6.
 Когда ты оказываешься в отрубе, твоё тело уничтожается.
-[img:status:156] Проклятое.","신성 대미지를 받으면 대신 체력을 회복합니다.
+[img:status:156] Проклятое.","신성 치료 효과를 받으면 대신 대미지를 받습니다.
 [img:status:43] 공격력 증가 +6.
 쓰러지면 시체가 파괴됩니다.
-[img:status:156] 저주받음.","聖​属​性​ダメージ​を​受​け​る​と​代​わ​り​に​回​復​す​る。
+[img:status:156] 저주받음.","聖​属​性​の​回​復​を​受​け​る​と​代​わ​り​に​ダメージ​を​受​け​る。
 [img:status:43] ダメージアップ+6。
 ダウン​す​る​と、​死​体​が​破​壊​さ​れ​る。
-[img:status:156] 呪​い​の​装​備。","神​圣​伤​害​反​而​会​治​疗​你。
+[img:status:156] 呪​い​の​装​備。","神​圣​治​疗​反​而​会​对​你​造​成​伤​害。
 [img:status:43]【伤​害​提​升】+6。
 被​击​倒​时，​你​的​尸​体​会​被​摧​毁。
 [img:status:156]【被​诅​咒​了】。"
