@@ -12,7 +12,6 @@ BattlePreview battlePreview;
 
 constexpr char LAMBDA_RTTI[] = ".?AV?$_Func_impl_no_alloc@V<lambda_1>@?BE@??EnterNode@MapScreen@glaiel@@QEAAXPEAUMapNode@4@@Z@X$$V@std@@";
 constexpr char UPGRADE_FLAG[] = "upgrade_basic_combats_to_hard";
-constexpr char GON_LOAD_ANCHOR[] = "data/difficulties.gon";
 constexpr char LEVEL_INIT_ANCHOR[] = "void __cdecl glaiel::Level::init(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)";
 constexpr char BOSS_LEVEL_ANCHOR[] = "struct glaiel::MapScreen::BossLevelInfo __cdecl glaiel::MapScreen::select_boss_level(enum glaiel::MapNodeType,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)";
 constexpr char FOLDER_EASY[] = "easy";
@@ -66,7 +65,6 @@ constexpr uintptr_t PASSIVE_CHARGES_OFFSET = 0xb0;
 constexpr uintptr_t TROLL_RECENT_BEGIN_OFFSET = 0x48;
 constexpr uintptr_t TROLL_RECENT_END_OFFSET = 0x50;
 constexpr uintptr_t DATABASE_CHARACTERS_OFFSET = 0x38;
-constexpr uintptr_t GON_RESOURCE_ROOT_OFFSET = 0x28;
 constexpr uintptr_t LEVEL_SPAWNS_FILE_OFFSET = 0x50;
 constexpr uintptr_t LEVEL_SPAWNS_BEGIN_OFFSET = 0xa8;
 constexpr uintptr_t LEVEL_SPAWNS_END_OFFSET = 0xb0;
@@ -149,15 +147,12 @@ using FlagCheck = bool (*)(uintptr_t director, MsvcString* flag);
 using SelectLevel = MsvcString* (*)(uintptr_t mapScreen, MsvcString* out, MsvcString* folder, uintptr_t node, bool isQueueConsumed);
 using SelectBossLevel = BossLevelInfo* (*)(uintptr_t mapScreen, BossLevelInfo* out, int type, MsvcString* fixedContent);
 using LevelGet = uintptr_t (*)(void* unused, MsvcString* path, bool isDeferred);
-using GonLoad = uintptr_t (*)(uintptr_t manager, MsvcString* path, bool isUnused, bool isCached);
 using Delete = void (*)(uintptr_t object, uint32_t flags);
 
 static FlagCheck flag_check;
 static SelectLevel select_level;
 static SelectBossLevel select_boss_level;
 static LevelGet level_get;
-static GonLoad gon_load;
-static uintptr_t resourceManager;
 static Enemy roster[ROSTER_MAX];
 static int rosterCount;
 static uintptr_t predictedNode;
@@ -329,12 +324,9 @@ static void roster_read(uintptr_t level)
     char path[PATH_LENGTH_MAX];
     snprintf(path, sizeof(path), "%s%s", DATA_PREFIX, game::text_get(*(MsvcString*)(level + LEVEL_SPAWNS_FILE_OFFSET)));
 
-    MsvcString pathString;
-    game::string_build(pathString, path);
-    auto resource = gon_load(resourceManager, &pathString, false, true);
-    if (!resource || !game::database_get()) return;
+    auto spawns = game::gon_file_load(path);
+    if (!spawns || !game::database_get()) return;
 
-    auto spawns = resource + GON_RESOURCE_ROOT_OFFSET;
     auto characters = game::database_get() + DATABASE_CHARACTERS_OFFSET;
     auto end = *(uintptr_t*)(level + LEVEL_SPAWNS_END_OFFSET);
 
@@ -495,17 +487,13 @@ void BattlePreview::load()
     auto lambda = jump_follow(image.vtable_slot_get(LAMBDA_RTTI, LAMBDA_CALL_SLOT));
     auto upgrade = lambda ? image.reference_find_in(UPGRADE_FLAG, (void*)lambda) : 0;
     auto levelInitFunction = image.function_find(LEVEL_INIT_ANCHOR);
-    auto gonLoad = image.reference_find_in(GON_LOAD_ANCHOR, (void*)image.function_find(GON_LOAD_ANCHOR, LEVEL_INIT_ANCHOR));
     auto levelInit = image.reference_find_in(LEVEL_INIT_ANCHOR, (void*)levelInitFunction);
 
     flag_check = upgrade ? (FlagCheck)image.call_find(upgrade, CallSide::AFTER) : nullptr;
     select_level = upgrade ? (SelectLevel)image.call_find(upgrade, CallSide::AFTER, SELECT_LEVEL_CALL) : nullptr;
-    gon_load = gonLoad ? (GonLoad)image.call_find(gonLoad, CallSide::AFTER) : nullptr;
-    resourceManager = gonLoad ? image.lea_rcx_find(gonLoad) : 0;
     level_get = levelInit ? (LevelGet)image.call_find(levelInit, CallSide::AFTER, LEVEL_GET_CALL) : nullptr;
     select_boss_level = (SelectBossLevel)image.function_find(BOSS_LEVEL_ANCHOR);
 
-    isEnabled = flag_check && select_level && game::is_display_ready() && gon_load && resourceManager && level_get && select_boss_level;
-    logger.write("battle_preview: select %p, level %p, gon %p, enabled %d", (void*)select_level, (void*)level_get, (void*)gon_load,
-        isEnabled);
+    isEnabled = flag_check && select_level && game::is_display_ready() && game::is_gon_file_ready() && level_get && select_boss_level;
+    logger.write("battle_preview: select %p, level %p, enabled %d", (void*)select_level, (void*)level_get, isEnabled);
 }

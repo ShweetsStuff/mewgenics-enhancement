@@ -90,6 +90,8 @@ ITEM_SET_RADIOACTIVE,Radioactive Set,,Conjunto radiactivo,Ensemble radioactif,Se
 ITEM_SET_NURSE,Nurse Set,,Conjunto de enfermería,Ensemble infirmière,Set: Krankenpfleger,Set Infermiere,Conjunto de Enfermeira,Сестринский набор,간호사 세트,看​護​師​セット,护​士​套​装
 ITEM_SET_HYBRID,Hybrid Set,,Conjunto híbrido,Ensemble hybride,Set: Hybridrüstung,Set Ibrido,Conjunto Híbrido,Гибридный набор,하이브리드 세트,雑​種​セット,混​种​套​装
 ITEM_SET_FATTY,Fatty Set,,Conjunto grasiento,Ensemble grassouillet,Set: Fettige Rüstung,Set Grasso,Conjunto Gorducho,Жировой набор,지방층 세트,ぜ​い​肉​セット,肥​肥​套​装
+ITEM_SET_GUPPY,Guppy Set,,Conjunto de Guppy,Ensemble Guppy,Set: Guppy,Set Guppy,Conjunto de Guppy,Набор Гаппи,구피 세트,グッピーセット,嗝​屁​猫​套​装
+ITEM_SET_BUTCH,Butch Set,,Conjunto de Butch,Ensemble Butch,Set: Butch,Set Butch,Conjunto de Butch,Набор Бутча,부치 세트,ブッチセット,布​奇​套​装
 ITEM_SET_MEDICAL,Medical Set,,Conjunto médico,Ensemble médical,Set: Arztrüstung,Set Medico,Conjunto de Médico,Врачебный набор,의료 세트,医​療​セット,医​疗​套​装
 ITEM_SET_CHIP,Chip Set,,Conjunto de chip,Ensemble puce,Set: Chips,Set Chip,Conjunto de Chip,Чипированный набор,칩 세트,チップセット,芯​片​套​装
 ITEM_SET_DEMONIC,Demonic Set,,Conjunto demoníaco,Ensemble démoniaque,Set: Dämon,Set Demoniaco,Conjunto Demoníaco,Демонический набор,악마 세트,悪​魔​セット,恶​魔​套​装
@@ -242,6 +244,8 @@ EVENT_ODDS_VERY_NEGATIVE,Very Negative,,Muy negativo,Très négatif,Sehr negativ
 EVENT_ODDS_NEUTRAL,Neutral,,Neutral,Neutre,Neutral,Neutrale,Neutro,Нейтрально,중립,普​通,中​性
 ENCOUNTER_PREVIEW_RETURN_NAME,Return,,Regreso,Revenir,Rückkehr,Ritorna,Retornar,Возвращение,돌아가기,も​ど​る,返​回
 ENCOUNTER_PREVIEW_RETURN_DESC,Go back to the map.,,Vuelve al mapa.,Retourner à la carte.,Zurück zur Karte.,Torna alla mappa.,Volte ao mapa.,Вернуться на карту.,지도로 돌아갑니다.,マップ​に​戻​る。,回​到​地​图。
+AUTO_EQUIP_BUTTON_LABEL,Auto Equip,,Autoequipar,Auto-équiper,Auto-Ausrüsten,Auto-equipaggia,Autoequipar,Автоэкипировка,자동 장착,自​動​装​備,自​动​装​备
+AUTO_EQUIP_BUTTON_DESC,"Equip a selection of items automatically on this cat. Items will be equipped based on their properties and the cat's collar, stats, and abilities.",,"Equipa automáticamente una selección de objetos en este gato. Los objetos se eligen según sus propiedades y el collar, las estadísticas y las habilidades del gato.","Équipe automatiquement une sélection d'objets sur ce chat. Les objets sont choisis selon leurs propriétés et le collier, les statistiques et les compétences du chat.","Rüstet diese Katze automatisch mit einer Auswahl an Gegenständen aus. Die Gegenstände werden nach ihren Eigenschaften und nach Klasse, Werten und Fähigkeiten der Katze gewählt.","Equipaggia automaticamente una selezione di oggetti su questo gatto. Gli oggetti vengono scelti in base alle loro proprietà e al collare, alle statistiche e alle abilità del gatto.","Equipa automaticamente uma seleção de itens neste gato. Os itens são escolhidos com base em suas propriedades e na coleira, nos atributos e nas habilidades do gato.","Автоматически надевает на этого кота подборку предметов. Предметы подбираются по их свойствам, а также по ошейнику, характеристикам и абилкам кота.","이 고양이에게 아이템을 자동으로 장착합니다. 아이템은 그 속성과 고양이의 목걸이, 능력치, 능력에 따라 선택됩니다.",こ​の​猫​に​アイテム​を​自​動​で​装​備​す​る。​アイテム​は​そ​の​性​能​と、​猫​の​タグ・ステータス・アビリティ​を​も​と​に​選​ば​れ​る。,自​动​为​这​只​猫​装​备​一​组​物​品。​物​品​会​根​据​其​属​性​以​及​猫​的​项​圈、​属​性​值​和​能​力​来​选​择。
 ENCOUNTER_PREVIEW_WATERMARK,Preview,,Vista previa,Aperçu,Vorschau,Anteprima,Prévia,Предпросмотр,미리보기,プレビュー,预​览
 MOD_KEYWORD_STRUP_BOX,"Strength increased.
 Strength affects melee attack and melee ability damage.",,"La fuerza aumenta.

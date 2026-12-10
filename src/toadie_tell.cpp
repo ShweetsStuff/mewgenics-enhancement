@@ -29,9 +29,8 @@ constexpr int FIDGET_PERIOD_TICKS = 180;
 constexpr int FIDGET_TICKS = 24;
 constexpr int PHASE_SPREAD_SHIFT = 4;
 constexpr double PI = 3.141592653589793;
-constexpr double HOP_HEIGHT = 6.0;
-constexpr double TILT_DEGREES = 6.0;
-constexpr double TILT_WAVES = 2.0;
+constexpr double SHAKE_DEGREES = 2.5;
+constexpr double SHAKE_WAVES = 4.0;
 constexpr uint8_t LEA_RCX_BYTES[] = { 0x48, 0x8D, 0x0D };
 constexpr uint8_t CMP_RCX_BYTES[] = { 0x48, 0x39, 0x0D };
 constexpr int BIND_SCAN_BYTES = 0x40;
@@ -39,7 +38,6 @@ constexpr uintptr_t STATUS_IS_REMOVED_OFFSET = 0x75;
 constexpr uintptr_t DISGUISE_PROP_OFFSET = 0xf0;
 constexpr uintptr_t RENDERER_TRANSFORM_OFFSET = 0x40;
 constexpr uintptr_t RENDERER_SHADER_OFFSET = 0x48;
-constexpr uintptr_t TRANSFORM_Y_OFFSET = 0x88;
 constexpr uintptr_t TRANSFORM_ROTATION_OFFSET = 0xa8;
 
 using ApplyStatus = uintptr_t (*)(MsvcString* name, uintptr_t target, int stacks, uintptr_t config, uintptr_t source, uintptr_t damage,
@@ -76,15 +74,12 @@ static uintptr_t apply_status_hook(MsvcString* name, uintptr_t target, int stack
     return status;
 }
 
-// Every few seconds the prop hops and wiggles, render-only. The game re-copies its position from the Toadie each tick.
+// Every few seconds the prop shakes in place, a quick fading wobble about its base. Rotation is in degrees.
 static void fidget_apply(uintptr_t transform, int tick)
 {
     auto phase = tick % FIDGET_PERIOD_TICKS;
     auto progress = phase < FIDGET_TICKS ? (double)phase / FIDGET_TICKS : 1.0;
-    auto isFidgeting = progress < 1.0;
-
-    *(double*)(transform + TRANSFORM_Y_OFFSET) += isFidgeting ? HOP_HEIGHT * sin(PI * progress) : 0.0;
-    *(double*)(transform + TRANSFORM_ROTATION_OFFSET) = isFidgeting ? TILT_DEGREES * sin(2.0 * PI * TILT_WAVES * progress) * (1.0 - progress) : 0.0;
+    *(double*)(transform + TRANSFORM_ROTATION_OFFSET) = SHAKE_DEGREES * sin(2.0 * PI * SHAKE_WAVES * progress) * (1.0 - progress);
 }
 
 static uintptr_t late_update_hook(uintptr_t status, uintptr_t first, uintptr_t second, uintptr_t third)

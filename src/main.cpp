@@ -1,4 +1,5 @@
 #include "auto_continue.hpp"
+#include "auto_equip.hpp"
 #include "clip.hpp"
 #include "crash.hpp"
 #include "dialogue_skip.hpp"
@@ -63,6 +64,7 @@ BOOL WINAPI DllMain(HMODULE module, DWORD reason, LPVOID)
     pathDrawing.load();
     itemSets.load();
     upgradeTooltips.load();
+    autoEquip.load();
 
     logger.write("hooks enabled: %s", MH_StatusToString(MH_EnableHook(MH_ALL_HOOKS)));
     return TRUE;

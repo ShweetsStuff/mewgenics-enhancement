@@ -89,6 +89,8 @@ namespace game
     void matrix_set(uintptr_t object, const Matrix& matrix);
     uintptr_t database_get();
     uintptr_t director_get();
+    bool is_gon_file_ready();
+    uintptr_t gon_file_load(const char* path);
     uintptr_t gon_child(uintptr_t gon, const char* key);
     int gon_type(uintptr_t gon);
     const char* gon_text(uintptr_t gon);
@@ -96,6 +98,7 @@ namespace game
     uintptr_t gon_at(uintptr_t gon, int index);
     const char* gon_key(uintptr_t gon);
     int gon_int(uintptr_t gon, int fallback);
+    bool is_gon_true(uintptr_t gon);
     uintptr_t button_hovered_get(uintptr_t component, bool isAnyState);
     bool is_entity_ready();
     uintptr_t entity_create(uintptr_t scene);

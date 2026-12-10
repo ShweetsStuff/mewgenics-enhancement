@@ -19,6 +19,9 @@ namespace game
     constexpr char STATUS_ANCHOR[] = "status";
     constexpr char BANNER_ANCHOR[] = "CutsceneSkipBanner";
     constexpr char TEXT_SET_ANCHOR[] = "HOUSEBOSS_COUNTDOWN";
+    constexpr char GON_LOAD_ANCHOR[] = "data/difficulties.gon";
+    constexpr char LEVEL_INIT_ANCHOR[] = "void __cdecl glaiel::Level::init(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)";
+    constexpr uintptr_t GON_RESOURCE_ROOT_OFFSET = 0x28;
     constexpr char CURSOR_POINT_MODE[] = "btn_over";
     constexpr char CURSOR_ANCHOR_RTTI[] = ".?AVSaveSelection@glaiel@@";
     constexpr int CURSOR_PRIORITY = 1;
@@ -57,6 +60,7 @@ namespace game
     constexpr int SYMBOL_CREATE_CALL = 1;
     constexpr int INIT_SLOT = 3;
     constexpr uintptr_t GON_INT_OFFSET = 0x50;
+    constexpr uintptr_t GON_BOOL_OFFSET = 0x60;
     constexpr uintptr_t INFO_CALLBACK_STORAGE_OFFSET = 0x60;
     constexpr uintptr_t INFO_CALLBACK_OFFSET = 0x98;
     constexpr uintptr_t RENDERER_ROOT_OFFSET = 0x80;
@@ -89,6 +93,7 @@ namespace game
     using Localize = void (*)(uintptr_t strings, MsvcString* out, const MsvcString* key);
     using Join = void (*)(MsvcString* out, MsvcString* first, MsvcString* second, MsvcString* separator);
     using Move = void (*)(MsvcString* target, MsvcString* source);
+    using GonLoad = uintptr_t (*)(uintptr_t manager, MsvcString* path, bool isUnused, bool isCached);
     using Destroy = void (*)(MsvcString* string);
     using AudioGet = uintptr_t (*)(uintptr_t component);
     using SoundPlay = void (*)(uintptr_t audio, MsvcString* name, double volume, double pitch, double delay, bool isLooped);
@@ -147,6 +152,8 @@ namespace game
     static SymbolCreate symbol_create;
     static AddChild add_child;
     static uintptr_t* databaseHolder;
+    static GonLoad gon_load;
+    static uintptr_t resourceManager;
     static uintptr_t* tooltipGlobal;
     static uintptr_t strings;
     static uintptr_t* director;
@@ -198,11 +205,15 @@ namespace game
         symbol_create = portrait ? (SymbolCreate)image.call_find(portrait, CallSide::AFTER, SYMBOL_CREATE_CALL) : nullptr;
         add_child = (AddChild)image.function_find(ADD_CHILD_ANCHOR);
         databaseHolder = characterInit ? (uintptr_t*)image.lea_rcx_find(characterInit) : nullptr;
+        auto gonLoad = image.reference_find_in(GON_LOAD_ANCHOR, (void*)image.function_find(GON_LOAD_ANCHOR, LEVEL_INIT_ANCHOR));
+        gon_load = gonLoad ? (GonLoad)image.call_find(gonLoad, CallSide::AFTER) : nullptr;
+        resourceManager = gonLoad ? image.lea_rcx_find(gonLoad) : 0;
 
         logger.write("game: strings %p, localize %p, assign %p, sound %p, director %p, show %p, show_sub %p, free %p", (void*)strings,
             (void*)localize, (void*)string_assign_native, (void*)sound_play_native, (void*)director, (void*)show, (void*)show_sub,
             (void*)free_native);
-        logger.write("game: symbol %p, add child %p, database %p", (void*)symbol_create, (void*)add_child, (void*)databaseHolder);
+        logger.write("game: symbol %p, add child %p, database %p, gon load %p", (void*)symbol_create, (void*)add_child, (void*)databaseHolder,
+            (void*)gon_load);
     }
 
     bool is_loaded()
@@ -309,6 +320,11 @@ namespace game
     int gon_int(uintptr_t gon, int fallback)
     {
         return gon && gon_type(gon) == GON_TYPE_NUMBER ? *(int*)(gon + GON_INT_OFFSET) : fallback;
+    }
+
+    bool is_gon_true(uintptr_t gon)
+    {
+        return gon && gon_type(gon) == GON_TYPE_BOOL && *(uint8_t*)(gon + GON_BOOL_OFFSET);
     }
 
     // The source text of a string, number or bool gon value, or null for anything else.
@@ -567,5 +583,21 @@ namespace game
     uintptr_t database_get()
     {
         return databaseHolder ? *databaseHolder : 0;
+    }
+
+    bool is_gon_file_ready()
+    {
+        return gon_load && resourceManager;
+    }
+
+    // A data file's root gon object through the game's cached resource loader, which also applies mod overrides.
+    uintptr_t gon_file_load(const char* path)
+    {
+        if (!is_gon_file_ready()) return 0;
+
+        MsvcString pathString;
+        string_build(pathString, path);
+        auto resource = gon_load(resourceManager, &pathString, false, true);
+        return resource ? resource + GON_RESOURCE_ROOT_OFFSET : 0;
     }
 }

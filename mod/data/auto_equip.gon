@@ -1,0 +1,2064 @@
+items {
+    ScrapHat { power 3 stats [0 0 0 0 0 0 0] }
+    ScrapMask { power 3 stats [0 0 0 0 0 0 0] }
+    ScrapArmor { power 3 stats [0 0 0 0 0 0 0] }
+    LeatherHat { power 6 stats [0 0 0 0 0 0 0] tags [Brace] }
+    LeatherMask { power 6 stats [0 0 0 0 0 0 0] tags [Brace] }
+    LeatherArmor { power 6 stats [0 0 0 0 0 0 0] tags [Brace] }
+    RagHood { power 4 stats [0 0 0 0 0 0 0] tags [ArmorDodgeChance] }
+    RagMask { power 4 stats [0 0 0 0 0 0 0] tags [ArmorDodgeChance] }
+    RagArmor { power 4 stats [0 0 0 0 0 0 0] tags [ArmorDodgeChance] }
+    RubberHat { power 4 stats [0 0 0 0 0 0 0] tags [Knockback] }
+    RubberMask { power 4 stats [0 0 0 0 0 0 0] tags [Knockback] }
+    RubberArmor { power 4 stats [0 0 0 0 0 0 0] tags [Knockback] }
+    CatHideHat { power 5 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    CatHideMask { power 5 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    CatHideArmor { power 5 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    ThickHide { power 11 stats [0 0 0 0 0 0 0] tags [Brace] }
+    GutsHeart { power 3 stats [0 0 2 0 0 0 0] tags [HealthRegenUp] }
+    GutsLiver { power 3 stats [0 0 2 0 0 0 0] tags [HealthRegenUp] }
+    GutsIntestines { power 3 stats [0 0 2 0 0 0 0] tags [HealthRegenUp] }
+    BonesHat { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [HealthRegenUp IntelligenceUp] }
+    BonesMask { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [HealthRegenUp StrengthUp] }
+    BonesNeck { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [HealthRegenUp DexterityUp] }
+    DirtClodHat { power 14 breakable 1 stats [0 0 0 0 0 0 0] tags [HealthRegenUp role_caster] }
+    DirtClodMask { power 14 breakable 1 stats [0 0 0 0 0 0 0] tags [HealthRegenUp role_caster] }
+    DirtClodNeck { power 14 breakable 1 stats [0 0 0 0 0 0 0] tags [HealthRegenUp role_caster] }
+    BarbedHat { power 6 stats [0 0 0 0 0 0 0] tags [Thorns DamageUp] }
+    BarbedMask { power 6 stats [0 0 0 0 0 0 0] tags [Thorns DamageUp] }
+    BarbedNeck { power 6 stats [0 0 0 0 0 0 0] tags [Thorns DamageUp] }
+    SludgeHat { power -2 stats [0 0 0 0 0 -1 0] }
+    SludgeMask { power -2 stats [0 0 0 0 0 -1 0] }
+    SludgeNeck { power -2 stats [0 0 0 0 0 -1 0] }
+    CoolGlasses { power 0 breakable 1 stats [0 0 0 0 0 2 0] }
+    CoolShirt { power 0 breakable 1 stats [0 0 0 0 0 2 0] }
+    CoolHat { power 0 breakable 1 stats [0 0 0 0 0 2 0] }
+    PaperHat { power 9 breakable 1 stats [0 0 0 0 0 0 0] tags [BleedThorns Bleed role_attack] }
+    PaperMask { power 9 breakable 1 stats [0 0 0 0 0 0 0] tags [BleedThorns Bleed role_attack] }
+    PaperArmor { power 9 breakable 1 stats [0 0 0 0 0 0 0] tags [BleedThorns Bleed role_attack] }
+    CardboardHat { power 2 breakable 1 stats [0 0 0 0 0 0 0] }
+    CardboardMask { power 2 breakable 1 stats [0 0 0 0 0 0 0] }
+    CardboardArmor { power 2 breakable 1 stats [0 0 0 0 0 0 0] }
+    UsedHat { power 1 stats [0 0 0 0 0 0 0] }
+    UsedMask { power 1 stats [0 0 0 0 0 0 0] }
+    UsedArmor { power 1 stats [0 0 0 0 0 0 0] }
+    WoodHat { power 4 breakable 1 stats [0 0 0 0 0 0 0] tags [Thorns] }
+    WoodMask { power 4 breakable 1 stats [0 0 0 0 0 0 0] tags [Thorns] }
+    WoodArmor { power 4 breakable 1 stats [0 0 0 0 0 0 0] tags [Thorns] }
+    RecycledHat { power 3 breakable 1 stats [0 0 0 0 0 0 0] }
+    RecycledMask { power 3 breakable 1 stats [0 0 0 0 0 0 0] }
+    RecycledArmor { power 2 breakable 1 stats [0 0 0 0 0 0 0] }
+    RottenHat { power 3 stats [0 0 0 0 0 -1 0] }
+    RottenMask { power 3 stats [0 0 0 0 0 -1 0] }
+    RottenArmor { power 3 stats [0 0 0 0 0 -1 0] }
+    JankAlloyHat { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Brace] }
+    JankAlloyMask { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Brace] }
+    JankAlloyArmor { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Brace] }
+    AlloyHat { power 12 breakable 1 stats [0 0 0 0 0 0 0] tags [Brace Thorns] }
+    AlloyMask { power 12 breakable 1 stats [0 0 0 0 0 0 0] tags [Brace Thorns] }
+    AlloyArmor { power 12 breakable 1 stats [0 0 0 0 0 0 0] tags [Brace Thorns] }
+    AdvancedAlloyHat { power 18 breakable 1 stats [0 0 0 0 0 0 0] tags [Brace Thorns] }
+    AdvancedAlloyMask { power 18 breakable 1 stats [0 0 0 0 0 0 0] tags [Brace Thorns] }
+    AdvancedAlloyArmor { power 18 breakable 1 stats [0 0 0 0 0 0 0] tags [Brace Thorns] }
+    EliteAlloyHat { power 22 breakable 1 stats [1 1 1 1 1 1 1] tags [Brace Thorns AllStatsUp] }
+    EliteAlloyMask { power 22 breakable 1 stats [1 1 1 1 1 1 1] tags [Brace Thorns AllStatsUp] }
+    EliteAlloyArmor { power 22 breakable 1 stats [1 1 1 1 1 1 1] tags [Brace Thorns AllStatsUp] }
+    TwineHat { power 4 breakable 1 stats [0 0 0 0 0 0 0] tags [Grappled] }
+    TwineMask { power 2 breakable 1 stats [0 0 0 0 0 0 0] tags [Grappled] }
+    TwineArmor { power 2 breakable 1 stats [0 0 0 0 0 0 0] tags [Grappled] }
+    RockHat { power 9 breakable 1 stats [0 0 0 0 -1 0 0] tags [Knockback role_attack] }
+    RockMask { power 9 breakable 1 stats [0 0 0 0 -1 0 0] tags [Knockback role_attack] }
+    RockArmor { power 9 breakable 1 stats [0 0 0 0 -1 0 0] tags [Knockback role_attack] }
+    MinerHat { power 6 stats [0 0 0 0 0 0 0] }
+    MinerMask { power 7 stats [0 0 0 0 0 0 0] }
+    MinerArmor { power 4 stats [0 0 0 0 0 0 0] tags [Knockback AddKnockbackDamage role_attack] }
+    GemstoneHat { power 3 stats [0 0 0 0 0 1 0] tags [KineticSpikes] }
+    GemstoneMask { power 3 stats [0 0 0 0 0 1 0] tags [KineticSpikes] }
+    GemstoneArmor { power 3 stats [0 0 0 0 0 1 0] tags [KineticSpikes] }
+    VeinyHat { power 2 stats [0 0 0 0 0 0 0] tags [SpeedUp] }
+    VeinyMask { power 2 stats [0 0 0 0 0 0 0] tags [StrengthUp] }
+    VeinyArmor { power -3 stats [0 0 0 0 0 0 0] }
+    GimpHat { power 2 stats [0 0 0 0 0 0 0] tags [Charge] }
+    GimpMask { power 2 stats [0 0 0 0 0 0 0] tags [Charge] }
+    GimpArmor { power 2 stats [0 0 0 0 0 0 0] tags [Charge] }
+    BionicHat { power -1 breakable 1 stats [0 0 0 0 3 0 0] }
+    BionicMask { power -1 breakable 1 stats [0 0 0 0 3 0 0] }
+    BionicArmor { power -1 breakable 1 stats [0 0 0 0 3 0 0] }
+    CyborgHat { power 2 stats [0 0 0 1 0 0 0] }
+    CyborgMask { power 8 stats [0 0 0 1 0 0 0] tags [AddBonusRange AddBonusMeleeRange role_melee role_ranged] }
+    CyborgArmor { power 4 stats [0 0 0 1 0 0 0] tags [CritChanceUp role_attack] }
+    LuckyHat { power 0 breakable 1 stats [0 0 0 0 0 0 1] }
+    LuckyMask { power 0 breakable 1 stats [0 0 0 0 0 0 1] }
+    LuckyArmor { power 0 breakable 1 stats [0 0 0 0 0 0 1] }
+    FlyHat { power 0 stats [0 0 0 0 3 -1 0] tags [ArmorDodgeChance] }
+    FlyMask { power 0 stats [0 3 0 0 0 -1 0] tags [ArmorDodgeChance] }
+    FlyNeck { power 0 stats [0 0 3 0 0 -1 0] tags [ArmorDodgeChance] }
+    FaceGrub { power 3 breakable 1 stats [0 0 0 0 0 0 0] }
+    HeadGrub { power 3 breakable 1 stats [0 0 0 0 0 0 0] }
+    NeckGrub { power 3 breakable 1 stats [0 0 0 0 0 0 0] }
+    CrimsonMask { power 8 stats [0 0 0 0 0 0 0] tags [DamageUp] }
+    CrimsonMask_Cursed { power 6 stats [0 0 0 0 0 0 0] tags [DamageUp] }
+    RedCap { power 8 stats [0 0 0 0 0 0 0] tags [DamageUp] }
+    RedCap_Cursed { power 6 stats [0 0 0 0 0 0 0] tags [DamageUp] }
+    PoundOfFlesh { power 8 stats [0 0 0 0 0 0 0] tags [DamageUp] }
+    PoundOfFlesh_Cursed { power 6 stats [0 0 0 0 0 0 0] tags [DamageUp] }
+    FecalMask { power 2 stats [0 0 0 0 0 -1 0] tags [PoisonThorns Poison] }
+    FecalHood { power 2 stats [0 0 0 0 0 -1 0] tags [PoisonThorns Poison] }
+    FecalNecklace { power 2 stats [0 0 0 0 0 -1 0] tags [PoisonThorns Poison] }
+    FecalMask_Cursed { power 0 stats [0 0 0 0 0 -1 0] tags [PoisonThorns Poison] }
+    FecalHood_Cursed { power 0 stats [0 0 0 0 0 -1 0] tags [PoisonThorns Poison] }
+    FecalNecklace_Cursed { power 0 stats [0 0 0 0 0 -1 0] tags [PoisonThorns Poison] }
+    LeafyMask { power 3 stats [0 0 0 0 0 1 0] tags [DodgeChance_Status] }
+    LeafyHat { power 6 stats [0 0 0 0 0 1 0] tags [HealthRegenUp role_caster] }
+    LeafyNecklace { power 5 stats [0 0 0 0 0 1 0] tags [HealthRegenUp role_caster] }
+    CactusMask { power 13 breakable 1 stats [0 0 0 0 0 0 0] tags [Thorns] }
+    CactusHat { power 13 breakable 1 stats [0 0 0 0 0 0 0] tags [Thorns] }
+    CactusNecklace { power 13 breakable 1 stats [0 0 0 0 0 0 0] tags [Thorns] }
+    FaceWrap { power 9 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    HeadWrap { power 9 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    NeckWrap { power 9 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    ManGlasses { power 4 stats [0 0 0 0 0 0 0] }
+    ManHair { power 0 stats [0 0 0 0 0 2 0] }
+    ManTie { power 0 stats [0 0 0 0 0 0 2] }
+    FlowerMask { power 2 stats [0 0 0 0 0 0 0] tags [Tangled role_attack] }
+    FlowerHat { power 2 stats [0 0 0 0 0 0 0] tags [Tangled role_attack] }
+    FlowerNecklace { power 2 stats [0 0 0 0 0 0 0] tags [Tangled role_attack] }
+    HumanFleshMask { power 3 stats [0 0 2 0 0 -1 0] tags [Fear role_attack] }
+    HumanFleshHat { power 2 stats [2 0 0 0 0 -1 0] tags [Fear] }
+    HumanFleshArmor { power 2 stats [0 0 0 0 0 -1 2] tags [Fear] }
+    TentacleMask { power 4 stats [0 0 0 0 0 0 0] tags [Tangled role_attack] }
+    TentacleHat { power 4 stats [0 0 0 0 0 0 0] tags [role_attack] }
+    TentacleNeck { power 5 stats [0 0 0 0 0 0 0] }
+    ObeliskMask { power 11 stats [0 0 0 0 0 0 0] tags [IntelligenceUp CharismaUp] }
+    ObeliskHat { power 11 stats [0 0 0 0 0 0 0] tags [DexterityUp LuckUp] }
+    ObeliskArmor { power 12 stats [0 0 0 0 0 0 0] tags [StrengthUp SpeedUp ConstitutionUp] }
+    ExperimentalMask { power 2 stats [0 0 0 0 0 0 0] }
+    ExperimentalHat { power 2 stats [0 0 0 0 0 0 0] }
+    ExperimentalNeck { power 2 stats [0 0 0 0 0 0 0] }
+    RockyMask { power 8 breakable 1 stats [0 0 0 0 0 0 0] }
+    RockyHat { power 8 breakable 1 stats [0 0 0 0 0 0 0] }
+    RockyNecklace { power 8 breakable 1 stats [0 0 0 0 0 0 0] }
+    SpaceHelmet { power 10 stats [0 0 0 0 0 0 0] tags [Brace] }
+    SpaceAntenna { power 7 stats [0 0 0 0 0 0 0] tags [role_caster] }
+    SpaceBoosters { power 1 stats [0 0 0 0 3 0 0] }
+    TinyPlanet { power 3 stats [0 0 0 -1 0 0 0] tags [Bruise] }
+    MiniMoon { power 4 stats [0 0 0 0 0 0 0] tags [ChanceToBlock role_attack] }
+    AsteroidBelt { power 12 stats [0 0 0 0 0 0 0] tags [Brace ChanceToBlock] }
+    DebrisMask { power 8 stats [0 -1 0 0 0 0 0] tags [KineticSpikes AddBonusRange role_ranged] }
+    DebrisHat { power 8 stats [0 -1 0 0 0 0 0] tags [KineticSpikes AddBonusRange role_ranged] }
+    DebrisArmor { power 8 stats [0 -1 0 0 0 0 0] tags [KineticSpikes AddBonusRange role_ranged] }
+    DryBoneMask { power 8 stats [0 0 0 0 0 0 0] tags [Thorns Bruise] }
+    DryBoneHat { power 8 stats [0 0 0 0 0 0 0] tags [Thorns Bruise] }
+    DryBoneNecklace { power 8 stats [0 0 0 0 0 0 0] tags [Thorns Bruise] }
+    ProtectionTransmitter { power 5 stats [0 0 0 0 0 0 0] tags [Brace] }
+    DamageTransmitter { power -1 stats [0 0 0 0 0 0 0] tags [DamageUp] }
+    EnergyTransmitter { power 7 stats [0 0 0 0 -4 0 0] tags [SpeedUp] }
+    ThrummingCirclet { power 8 stats [0 0 0 0 0 0 0] tags [DamageUp Thorns] }
+    ThrummingSpectacles { power 4 stats [0 0 0 0 0 0 0] tags [HealthRegenUp Shield] }
+    ThrummingCharm { power 5 stats [0 0 0 0 0 0 0] tags [SpellDamageUp Charge role_caster] }
+    WitchesHat { power 4 stats [0 0 0 0 0 0 0] tags [SpellDamageUp role_caster] }
+    WitchesNose { power 4 stats [0 0 0 0 0 0 0] tags [SpellDamageUp role_caster] }
+    WitchesCape { power 4 stats [0 0 0 0 0 0 0] tags [SpellDamageUp role_caster] }
+    StunningHaircut { power 6 stats [0 0 0 0 0 0 0] }
+    StunningChain { power 5 stats [0 0 0 0 0 0 0] }
+    StunningBeard { power 6 stats [0 0 0 0 0 0 0] }
+    SuperheroHat { power 14 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    SuperheroCape { power 3 stats [0 0 0 0 3 0 0] tags [Flying] }
+    SuperheroMask { power 11 stats [0 0 0 0 0 0 0] tags [DamageUp role_attack] }
+    LeadHelmet { power 5 stats [0 0 0 0 -1 0 0] }
+    LeadShoulderPads { power 5 stats [0 0 0 0 -1 0 0] }
+    LeadMask { power 5 stats [0 0 0 0 -1 0 0] }
+    ScaryBaby { power 6 stats [0 0 0 0 0 0 0] tags [Fear] }
+    CharmingBaby { power 12 stats [0 0 0 0 0 0 0] tags [Charmed] }
+    FreezingBaby { power 10 stats [0 0 0 0 0 0 0] tags [Freeze] }
+    Obi { power 3 stats [0 0 0 0 0 0 0] tags [MoveQuivered] }
+    Fukumen { power 4 stats [0 0 0 0 0 0 0] tags [CounterNextAttacks] }
+    Zukin { power 4 stats [0 0 0 0 0 0 0] tags [BackflipWhenTargeted] }
+    ProwlersCap { power 1 stats [0 0 0 0 0 0 0] tags [role_attack] }
+    ProwlersMask { power 1 stats [0 0 0 0 0 0 0] tags [Bleed] }
+    ProwlersVial { power 1 stats [0 0 0 0 0 0 0] }
+    MageHat { power 2 stats [0 0 0 1 0 0 0] tags [Charge role_caster] }
+    MageRobe { power 2 stats [0 0 0 1 0 0 0] tags [Charge role_attack] }
+    MageScarf { power 1 stats [0 0 0 1 0 0 0] tags [Charge] }
+    ThiefHood { power 7 stats [0 0 0 0 0 0 0] tags [CritChanceUp Bleed ArmorDodgeChance role_attack] }
+    ThiefTattoo { power 6 stats [0 0 0 0 0 0 0] tags [CritChanceUp Poison ArmorDodgeChance role_attack] }
+    ThiefCloak { power 4 stats [0 0 0 0 0 0 0] tags [CritChanceUp ArmorDodgeChance role_attack] }
+    FighterHelm { power 1 stats [0 0 0 0 0 0 0] }
+    FighterScar { power 2 stats [0 0 0 0 0 0 0] }
+    FighterShoulderPad { power 1 stats [0 0 0 0 0 0 0] }
+    ClericHat { power 5 stats [0 0 0 0 0 0 0] }
+    ClericTears { power 10 stats [0 0 0 0 0 0 0] tags [DivineShield] }
+    ClericRelic { power 5 stats [0 0 0 0 0 0 0] tags [Brace Fear] }
+    TankHelmet { power 2 stats [0 0 0 0 0 0 0] tags [AddKnockbackDamage] }
+    TankTattoo { power 2 stats [0 0 0 0 0 0 0] }
+    TankPads { power 1 stats [0 0 0 0 0 0 0] tags [Stun] }
+    HunterCap { power 10 stats [0 0 0 0 0 0 1] tags [AllStatsUp] }
+    HunterMonocle { power 5 stats [0 0 0 0 0 0 0] tags [AddBonusRange role_ranged] }
+    HunterQuiver { power 6 stats [0 0 0 0 0 0 0] tags [Quivered] }
+    MysticEye { power 6 stats [0 0 0 0 0 0 0] tags [IncreaseSpellRange ReflectProjectiles role_caster] }
+    TinfoilHat { power 8 stats [0 0 0 0 0 0 0] }
+    DivinersCloth { power 3 stats [0 0 0 0 0 0 0] tags [Charge DodgeChance_Status DodgeChance] }
+    DeathMask { power 4 stats [0 0 0 0 0 0 0] tags [ReviveNextRound] }
+    SpiderHat { power 4 stats [0 0 0 0 0 0 0] }
+    LeechNecklace { power 3 stats [0 0 0 0 0 0 0] tags [Leeches role_caster] }
+    FaceBrand { power 2 stats [0 0 0 0 0 0 0] tags [Shield] }
+    HeadBrand { power 2 stats [0 0 0 0 0 0 0] }
+    PrayerBeads { power 6 stats [0 0 0 0 0 0 0] tags [Brace] }
+    ScrappersMask { power 3 stats [0 0 0 0 0 0 0] tags [Shield] }
+    ScrappersHat { power 2 stats [0 0 0 0 0 0 0] }
+    ScrappersBackpack { power 2 stats [0 0 0 0 0 0 0] }
+    IronJaw { power 5 stats [0 0 0 0 0 0 0] tags [Leech] }
+    FleshShroud { power 3 stats [0 0 0 0 0 0 0] tags [Shield] }
+    HookedNecklace { power 9 stats [0 0 0 0 0 0 0] tags [Thorns Cleave] }
+    GreenmanMask { power 11 stats [0 0 0 0 0 0 0] tags [Brace role_caster] }
+    MushroomHat { power 8 stats [0 0 0 0 0 0 0] tags [Confusion role_attack] }
+    RingOfMushrooms { power 4 stats [0 0 0 0 0 0 0] }
+    CatWhiskers { power 0 stats [1 1 1 1 1 1 1] }
+    CatEars { power 0 stats [1 1 1 1 1 1 1] }
+    CatCollar { power 0 stats [1 1 1 1 1 1 1] }
+    ClownMakeup { power 6 stats [0 0 0 0 0 0 -3] }
+    CapAndBells { power 6 stats [0 0 0 0 0 0 -3] }
+    Ruffle { power 6 stats [0 0 0 0 0 0 -3] }
+    FeatheredVeil { power 3 stats [0 0 0 0 0 0 0] }
+    FeatheredCap { power 0 stats [0 0 0 0 4 0 0] }
+    FeatheredNecklace { power 4 stats [0 0 0 0 0 0 0] tags [ArmorDodgeChance] }
+    TheMind { power 0 stats [0 0 0 7 0 0 0] }
+    TheBody { power 0 stats [0 0 7 0 0 0 0] }
+    TheSoul { power 0 stats [0 0 0 0 0 0 7] }
+    BrickHat { power 6 stats [0 0 0 0 -1 0 0] tags [Bruise] }
+    BrickMask { power 6 stats [0 0 0 0 -1 0 0] tags [Bruise] }
+    BrickNecklace { power 6 stats [0 0 0 0 -1 0 0] tags [Bruise] }
+    SlimyHat { power 4 stats [0 0 0 0 0 -1 0] tags [Immobile Quivered] }
+    SlimyMask { power 4 stats [0 0 0 0 0 -1 0] tags [Immobile Quivered] }
+    SlimyNecklace { power 4 stats [0 0 0 0 0 -1 0] tags [Immobile Quivered] }
+    RatHat { power 2 stats [0 0 0 0 0 0 0] }
+    RatMask { power 2 stats [0 0 0 0 0 0 0] }
+    RatNecklace { power 2 stats [0 0 0 0 0 0 0] }
+    CarapaceHat { power 8 stats [0 0 0 0 0 0 0] }
+    CarapaceMask { power 8 stats [0 0 0 0 0 0 0] }
+    CarapaceNecklace { power 8 stats [0 0 0 0 0 0 0] }
+    RadioactiveHat { power 1 stats [0 0 0 0 0 0 0] }
+    RadioactiveMask { power 1 stats [0 0 0 0 0 0 0] }
+    RadioactiveNecklace { power 1 stats [0 0 0 0 0 0 0] }
+    MoltenHat { power 2 stats [0 0 0 0 0 0 0] tags [Burn role_attack] }
+    MoltenMask { power 2 stats [0 0 0 0 0 0 0] tags [Burn role_attack] }
+    MoltenNecklace { power 2 stats [0 0 0 0 0 0 0] tags [Burn role_attack] }
+    MothersHat { power 4 stats [0 0 0 0 0 0 0] }
+    MothersMask { power 4 stats [0 0 0 0 0 0 0] }
+    MothersNecklace { power 4 stats [0 0 0 0 0 0 0] }
+    NurseHat { power 4 stats [0 0 1 0 0 0 0] tags [HealthRegenUp] }
+    NurseMask { power 4 stats [0 0 1 0 0 0 0] tags [HealthRegenUp] }
+    NurseNecklace { power 4 stats [0 0 1 0 0 0 0] tags [HealthRegenUp] }
+    HybridHat { power -1 stats [0 0 0 0 0 0 0] tags [MoveQuivered] }
+    HybridMask { power 1 stats [0 0 0 0 0 0 0] tags [Quivered] }
+    HybridNecklace { power 3 stats [0 0 0 0 0 0 0] tags [Charge] }
+    FattyHat { power 7 stats [0 0 0 0 0 0 0] tags [Brace Knockback role_attack] }
+    FattyMask { power 7 stats [0 0 0 0 0 0 0] tags [Brace Knockback role_attack] }
+    FattyNecklace { power 7 stats [0 0 0 0 0 0 0] tags [Brace Knockback role_attack] }
+    MedicalHat { power 4 stats [0 0 0 0 0 0 0] }
+    MedicalMask { power 4 stats [0 0 0 0 0 0 0] }
+    MedicalNecklace { power 4 stats [0 0 0 0 0 0 0] }
+    OcularChip { power 5 stats [0 0 0 -1 0 -1 0] tags [role_caster] }
+    CerebralChip { power 5 stats [0 0 0 -1 0 -1 0] tags [role_caster] }
+    SpinalChip { power 5 stats [0 0 0 -1 0 -1 0] tags [role_caster] }
+    DemonicHat { power 0 stats [0 0 0 0 0 0 0] tags [Thorns Trample] }
+    DemonicMask { power 6 stats [0 0 0 0 0 0 0] tags [BleedThorns Bleed Trample] }
+    DemonicNecklace { power 8 stats [0 0 0 0 0 0 0] tags [DamageUp] }
+    FrozenHat { power 7 stats [0 0 0 0 0 0 0] tags [Slow Freeze role_attack] }
+    FrozenMask { power 7 stats [0 0 0 0 0 0 0] tags [Slow Freeze role_attack] }
+    FrozenNecklace { power 7 stats [0 0 0 0 0 0 0] tags [Slow Freeze role_attack] }
+    SaberToothedHat { power 13 stats [0 0 0 0 0 0 0] tags [Thorns] }
+    CavemanBeard { power 18 stats [0 0 0 0 0 0 0] tags [Brace] }
+    SaberToothedPelt { power 14 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    RuneofJera { power 3 stats [0 0 0 0 0 0 0] }
+    RuneofHagalaz { power 6 stats [0 0 0 0 0 0 0] }
+    RuneofPerthro { power 4 stats [0 0 0 0 0 0 0] }
+    CavemanWig { power 2 stats [2 0 0 -1 0 0 0] }
+    CavemanEyebrows { power 6 stats [0 0 2 -1 0 0 0] }
+    CavemanNecklace { power 3 stats [0 0 0 -1 0 0 2] tags [role_attack] }
+    DinoHat { power 9 stats [0 0 0 -1 0 0 0] tags [StrengthUp] }
+    DinoMask { power 9 stats [0 0 0 -1 0 0 0] tags [ConstitutionUp] }
+    DinoNecklace { power 9 stats [0 0 0 -1 0 0 0] tags [SpeedUp] }
+    BigRockHat { power 16 stats [0 0 0 0 -2 0 0] tags [Brace] }
+    BigRockMask { power 16 stats [0 0 0 0 -2 0 0] tags [Brace] }
+    BigRockNecklace { power 16 stats [0 0 0 0 -2 0 0] tags [Brace] }
+    PhoenixHat { power 8 stats [0 0 0 0 0 0 0] tags [SpeedUp Charge ArmorDodgeChance] }
+    PhoenixMask { power 8 stats [0 0 0 0 0 0 0] tags [SpeedUp Charge ArmorDodgeChance] }
+    PhoenixNecklace { power 8 stats [0 0 0 0 0 0 0] tags [SpeedUp Charge ArmorDodgeChance] }
+    AncestorsSkull { power 0 stats [0 0 0 0 0 0 0] }
+    AncestorsJaw { power 0 stats [0 0 0 0 0 0 0] }
+    AncestorsBones { power 0 stats [0 0 0 0 0 0 0] }
+    CopycatHat { power 2 stats [0 0 0 0 0 0 0] }
+    CopycatMask { power 2 stats [0 0 0 0 0 0 0] }
+    CopycatScarf { power 2 stats [0 0 0 0 0 0 0] }
+    PersuasionDevice { power 6 stats [0 0 0 0 -2 0 0] tags [Charmed] }
+    PersuasionDevice_Fixed { power 6 stats [0 0 0 0 -2 0 0] tags [Charmed] }
+    ChaosDevice { power 0 stats [0 0 0 0 0 0 0] }
+    ChaosDevice_Fixed { power 5 stats [0 0 0 0 0 0 0] }
+    MagicMirror { power 2 stats [0 0 0 0 0 0 0] tags [Thorns] }
+    MagicMirror_Fixed { power 4 stats [0 0 0 0 0 0 0] tags [ReflectProjectiles] }
+    MeStone { power -1 stats [0 0 0 0 0 0 0] }
+    MeStone_Fixed { power 8 stats [0 0 0 0 0 0 0] }
+    AngryFace { power -51 stats [0 0 0 0 0 0 0] }
+    AngryFace_Fixed { power -6 stats [0 0 0 0 0 0 0] }
+    FartFace { power 2 stats [0 0 0 0 0 0 0] }
+    FartFace_Fixed { power 2 stats [0 0 0 0 0 0 0] }
+    SpiderInjector { power 2 stats [0 0 0 0 0 0 0] }
+    SpiderInjector_Fixed { power 2 stats [0 0 0 0 0 0 0] }
+    PartyDetonator { power -9 stats [0 0 0 0 0 0 0] }
+    PartyDetonator_Fixed { power 6 stats [0 0 0 0 0 0 0] }
+    AirHorn { power 6 stats [0 0 0 0 0 0 0] }
+    AirHorn_Fixed { power 6 stats [0 0 0 0 0 0 0] tags [Madness] }
+    TheLoner { power 8 stats [0 0 0 0 0 0 0] }
+    TheLoner_Fixed { power 6 stats [0 0 0 0 0 0 0] }
+    GlassCannon { power 6 stats [0 0 0 0 0 0 0] }
+    GlassCannon_Fixed { power 6 stats [0 0 0 0 0 0 0] }
+    PrincessHat { power -65 breakable 1 stats [0 0 0 0 0 0 0] }
+    PrincessHat_Fixed { power 6 stats [0 0 0 0 0 0 0] }
+    HardPill { power 8 stats [0 0 0 0 0 0 0] }
+    HardPill_Fixed { power 15 stats [0 0 0 0 0 0 0] tags [Brace] }
+    BubbleBoy { power 0 stats [0 0 0 0 0 0 0] }
+    BubbleBoy_Fixed { power 6 stats [0 0 0 0 0 0 0] tags [Confusion] }
+    Redacted { power -2 stats [0 0 0 0 0 0 0] }
+    Redacted_Fixed { power 6 stats [0 0 0 0 0 0 0] }
+    Stopwatch { power 0 stats [0 0 0 0 0 0 0] }
+    Stopwatch_Fixed { power 6 stats [0 0 0 0 0 0 0] }
+    StorageLocker { power -1 stats [0 0 0 0 0 0 0] }
+    StorageLocker_Fixed { power 2 stats [0 0 0 0 0 0 0] }
+    MysteriousDice { power 0 stats [0 0 0 0 0 0 0] }
+    MysteriousDice_Fixed { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    ExperimentalTreatment { power 0 stats [0 0 0 0 0 0 0] }
+    ExperimentalTreatment_Fixed { power 1 stats [0 0 0 0 0 0 0] tags [role_caster] }
+    UltraVision3000 { power 0 stats [0 0 0 0 0 0 0] }
+    UltraVision3000_Fixed { power 1 stats [0 0 0 0 0 0 4] tags [Marked role_attack] }
+    NuclearKnife { power 7 stats [0 0 0 0 0 0 0] }
+    NuclearKnife_Glowing { power 14 stats [0 0 0 0 0 0 0] }
+    NuclearKnife_Fixed { power 6 stats [0 0 0 0 0 0 0] }
+    FoodMedium { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    FoodBig { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Chicken { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Catnip { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    CatnipBig { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    RoidRage { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    SpeedBall { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    BrainCandy { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    DiscoBiscuit { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Clover { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Upper { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Percs { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Antidote { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Kidney { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    Enema { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    SitrusBerry { power 9 breakable 1 stats [0 0 0 0 0 0 0] }
+    SmellingSalts { power 10 breakable 1 stats [0 0 0 0 0 0 0] }
+    Lard { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    KiloOfCatnip { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    BagOfGrass { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    ViperBottle { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    SuperBandage { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    RottenMeat { power 6 stats [0 0 0 0 0 0 0] }
+    Mushrooms { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [AllStatsUp] }
+    Star { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Trample Thorns] }
+    Bullseye { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    StemCells { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    Eyeball { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    WitchsEye { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [BackflipWhenTargeted] }
+    ForbiddenFruit { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [AllStatsUp] }
+    PCP { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [DamageUp Madness] }
+    WishBone { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [TempLuckUp] }
+    MetalCoat { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    ShoePolish { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Pearl { power 6 breakable 1 stats [0 0 0 0 0 0 2] }
+    BigToe { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    RaptorEgg { power 7 breakable 1 stats [0 0 0 0 0 0 0] }
+    FighterSeal { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    HunterSeal { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    TankSeal { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    ClericSeal { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    ThiefSeal { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    MageSeal { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    ColorlessSeal { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    PsychicSeal { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    JesterSeal { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    TinkererSeal { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    ButcherSeal { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    DruidSeal { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    MonkSeal { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    NecromancerSeal { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Turkey { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    DeadHummingbird { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [DodgeChance_Status] }
+    UnstableDNA { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    RedPill { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    ForbiddenPill { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    MissingNipple { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    Experimentx { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    StevensConsumable1 { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    StevensConsumable2 { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    JokerCard { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Gizzard { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Flying] }
+    AlluringDoodie { power -4 breakable 1 stats [0 0 0 0 0 0 0] }
+    ChildSkull { power 26 stats [0 0 0 0 0 0 0] tags [role_attack] }
+    PawShards { power -3 stats [0 0 0 0 0 0 0] tags [Bleed role_attack] }
+    Splinters { power -3 stats [1 0 -1 0 0 0 0] }
+    FaceShards { power 0 stats [0 0 0 0 0 0 0] tags [Thorns] }
+    BadSplinters { power 2 stats [0 0 -2 0 0 0 0] tags [Thorns] }
+    CursedHairball { power 3 stats [0 0 0 0 0 0 0] tags [Poison role_attack] }
+    MarkOfTheBeast { power 19 stats [0 0 0 0 0 0 0] tags [DamageUp] }
+    PutridPile { power 2 stats [0 0 0 0 0 -1 0] tags [Poison role_attack] }
+    VibratingMeteorite { power -3 stats [0 0 0 0 0 0 0] }
+    CursedRock { power 3 stats [-2 0 0 0 0 0 0] }
+    Clam { power -2 breakable 1 stats [0 0 0 0 0 -1 0] }
+    BirdPoopHat { power -3 stats [0 0 0 0 0 -1 0] }
+    Callus { power -2 stats [0 0 0 0 0 0 0] }
+    SlagTight { power 11 stats [0 0 0 -4 0 0 0] tags [Brace Bruise role_attack] }
+    MetalRod { power 3 stats [0 0 -1 -1 0 0 0] tags [Stun] }
+    BigToeCursed { power -1 stats [0 0 0 0 0 0 0] }
+    GoldenIdol { power -3 stats [0 0 0 0 0 0 -2] }
+    MageCollar { power 0 stats [0 0 0 2 0 0 0] }
+    MetalPlate { power -1 stats [0 0 2 0 0 0 0] }
+    HuntersPatch { power 0 stats [0 2 0 0 0 0 0] }
+    AngelicAura { power 0 stats [0 0 1 1 0 0 0] }
+    CoinBag { power 0 stats [0 0 0 0 0 0 0] }
+    SamsonsChains { power 0 stats [2 0 0 0 0 0 0] }
+    Banana { power 0 stats [0 0 0 0 0 -1 0] }
+    Slime { power 0 stats [0 0 0 0 0 -1 0] }
+    GunslingerPistol { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    WesternHat { power 0 stats [0 0 0 0 0 0 0] }
+    Poncho { power 0 stats [0 0 0 0 0 0 0] }
+    AtomicMark { power 0 stats [0 0 0 2 0 0 0] }
+    AstroTaser { power 6 stats [0 0 0 0 0 0 0] tags [Stun] }
+    OddRemote_Enemy { power 6 stats [0 0 0 0 0 0 0] }
+    Pebble { power 2 stats [0 0 0 0 0 0 0] }
+    Dreadlocks { power 0 stats [0 0 0 0 0 0 0] }
+    BabyHair { power 0 stats [0 0 0 0 0 0 0] }
+    BulbHead { power 0 stats [0 0 0 0 0 0 0] }
+    MuggerMask { power 0 stats [0 0 0 0 0 0 0] }
+    NecromancerMask { power 0 stats [0 0 0 0 0 0 0] }
+    TinkererHat { power 0 stats [0 0 0 0 0 0 0] }
+    ButcherMask { power 0 stats [0 0 0 0 0 0 0] }
+    PsychicMask { power 0 stats [0 0 0 0 0 0 0] }
+    JesterHat { power 0 stats [0 0 0 0 0 0 0] }
+    MonkMask { power 0 stats [0 0 0 0 0 0 0] }
+    DruidNeck { power 0 stats [0 0 0 0 0 0 0] }
+    TerminatorShotgun { power 6 stats [0 0 0 0 0 0 0] }
+    TerminatorSniper { power 6 stats [0 0 0 0 0 0 0] }
+    TerminatorUzi { power 6 stats [0 0 0 0 0 0 0] }
+    TerminatorCoolGlasses { power 0 stats [0 0 0 0 0 0 0] }
+    TerminatorCoolGlasses2 { power 0 stats [0 0 0 0 0 0 0] }
+    CaveCatClub { power 6 stats [0 0 0 0 0 0 0] tags [Stun] }
+    SuperDunceCap { power 0 stats [0 0 0 -10 0 0 0] }
+    MageCollar_Terminator { power 0 stats [0 0 0 2 0 0 0] }
+    MetalPlate_Terminator { power -1 stats [0 0 2 0 0 0 0] }
+    HuntersPatch_Terminator { power 0 stats [0 2 0 0 0 0 0] }
+    AngelicAura_Terminator { power 0 stats [0 0 1 1 0 0 0] }
+    CoinBag_Terminator { power 0 stats [0 0 0 0 0 0 0] }
+    SamsonsChains_Terminator { power 0 stats [2 0 0 0 0 0 0] }
+    NecromancerMask_Terminator { power 0 stats [0 0 0 0 0 0 0] }
+    TinkererHat_Terminator { power 0 stats [0 0 0 0 0 0 0] }
+    ButcherMask_Terminator { power 0 stats [0 0 0 0 0 0 0] }
+    PsychicMask_Terminator { power 0 stats [0 0 0 0 0 0 0] }
+    JesterHat_Terminator { power 0 stats [0 0 0 0 0 0 0] }
+    MonkMask_Terminator { power 0 stats [0 0 0 0 0 0 0] }
+    DruidNeck_Terminator { power 0 stats [0 0 0 0 0 0 0] }
+    Pebble_Terminator { power 2 stats [0 0 0 0 0 0 0] }
+    LoansharksFedora { power 20 stats [0 0 0 0 0 0 0] tags [CritChanceUp role_attack] }
+    Rabiesface { power 0 stats [0 0 0 0 0 0 0] }
+    Mustache { power 0 stats [0 0 0 0 0 1 0] }
+    Glasses { power 0 stats [0 0 -1 2 0 0 0] }
+    Muzzle { power 2 stats [-2 0 0 1 0 1 0] }
+    FaceCovering { power 2 stats [0 0 1 0 0 0 0] }
+    Bozo { power 1 stats [0 0 0 -1 0 2 0] tags [Fear role_attack] }
+    Bandage { power 6 stats [0 0 -1 0 0 0 0] tags [HealthRegenUp] }
+    MysticalBlindfold { power -15 stats [0 0 0 4 0 2 0] }
+    ThirdEye { power 4 stats [0 0 0 0 0 0 0] tags [AddBonusRange role_ranged] }
+    Flower { power 4 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    HockeyMask { power 10 stats [0 0 0 0 0 0 0] }
+    BanditMask { power 2 stats [0 0 0 0 0 0 0] tags [role_attack] }
+    InfamousMask { power 5 stats [0 0 0 0 -2 0 0] }
+    BearTrapMask { power 7 stats [0 0 0 0 0 0 0] tags [BleedThorns Bleed] }
+    PinsAndNeedles { power 2 stats [0 0 0 0 0 0 0] tags [Thorns Charge] }
+    NinjaBandana { power 1 stats [0 0 0 0 0 0 0] tags [Quivered] }
+    Monocle { power 2 stats [0 0 0 0 0 1 0] }
+    PhantomMask { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [ChanceToBlock] }
+    WhiteBelt { power 5 stats [0 0 0 0 0 0 0] tags [Brace] }
+    BrownBelt { power 7 stats [0 0 0 0 0 0 0] tags [DamageUp BackflipWhenTargeted] }
+    BlackBelt { power 9 stats [0 0 0 0 0 0 0] }
+    EyeOfRa { power 14 stats [0 0 0 0 0 0 0] tags [Burn Blind role_attack] }
+    Bandages { power 4 stats [0 0 0 0 0 0 0] }
+    HorseBlinders { power 1 stats [0 0 0 0 0 0 0] }
+    SurvivalistMask { power 6 stats [0 0 0 0 0 0 0] }
+    LeechBrood { power -2 stats [0 0 0 0 0 0 0] }
+    GlyphOfProtection { power 2 stats [0 0 0 0 0 0 0] tags [Shield role_caster] }
+    FeatheredMask { power 2 stats [0 0 0 0 0 0 0] tags [ArmorDodgeChance] }
+    Debris { power 4 stats [0 0 0 0 0 0 0] tags [Brace] }
+    MudMask { power 3 breakable 1 stats [0 0 0 0 0 0 0] }
+    VisionPlugin { power 2 stats [0 0 0 0 0 0 0] tags [AddBonusRange role_ranged] }
+    RubberBand { power 3 stats [0 0 0 0 0 0 0] tags [AddBonusMeleeRange role_melee] }
+    MuertosMask { power 5 stats [0 0 0 0 0 0 0] }
+    RhinestoneStickers { power 6 stats [0 0 0 0 0 0 0] tags [RandomMagicMissile] }
+    BlessedAshes { power 4 stats [0 0 0 0 0 0 0] tags [Shield] }
+    AttractiveHairClip { power 1 stats [0 0 0 0 0 0 0] }
+    ChampionsMask { power 4 stats [0 0 0 0 0 0 0] tags [StrengthUp DexterityUp ConstitutionUp SpeedUp IntelligenceUp CharismaUp LuckUp] }
+    BarbedScrap { power 10 stats [0 0 0 0 0 0 0] tags [Thorns DamageUp] }
+    LeatherHideMask { power 12 stats [0 0 0 0 0 0 0] tags [HealthRegenUp Brace] }
+    RecycledGimpMask { power 5 stats [0 0 0 0 0 0 0] tags [Charge] }
+    GemstoneBones { power 11 stats [0 0 0 0 0 1 0] tags [KineticSpikes StrengthUp RandomMagicMissile] }
+    CoolRocks { power 9 stats [0 0 0 0 -1 2 0] tags [Knockback role_attack] }
+    MinerImplant { power 14 stats [0 0 0 1 0 0 0] tags [AddBonusRange AddBonusMeleeRange role_melee role_ranged] }
+    HolyTears { power 28 stats [0 0 0 0 0 0 0] tags [DivineShield role_caster] }
+    EyeOfGod { power 34 stats [0 0 0 0 0 0 0] tags [AddBonusRange role_ranged] }
+    PeaceSymbolFacePaint { power 0 stats [0 0 0 0 0 0 0] }
+    HitlersMustache { power -21 stats [0 0 0 0 0 0 0] }
+    RadGlasses { power 4 stats [0 0 0 0 0 2 0] }
+    FleshKid { power 25 stats [0 0 0 0 4 0 0] }
+    LilTumor { power -3 stats [0 0 0 0 0 0 0] }
+    ConjoinedAmeoba { power 19 stats [0 0 0 -2 0 0 0] tags [Brace HealthRegenUp Knockback] }
+    MinersBeard { power 4 stats [0 0 0 0 0 0 0] }
+    EtherealEyes { power 4 stats [0 0 0 0 0 0 0] tags [DodgeChance_Status] }
+    DoodieMask { power 3 stats [0 0 0 0 0 -2 0] }
+    TinasFriend { power 2 stats [0 0 0 0 0 0 0] }
+    StevensFartFace { power -3 stats [0 0 0 0 0 0 0] }
+    StevensMustache { power 0 stats [0 0 0 0 0 5 -2] }
+    StevenMask1 { power 3 stats [0 0 0 0 0 0 0] tags [role_caster] }
+    StevenMask2 { power 1 stats [0 0 0 0 0 0 0] }
+    Intruder { power 2 stats [0 0 0 0 0 0 0] }
+    ChildOfTheGlowingOne2 { power 11 stats [0 0 0 0 0 0 0] tags [DamageUp role_attack] }
+    Antenna { power 0 stats [0 0 0 0 0 0 0] tags [Stun] }
+    Horns { power 2 stats [1 0 0 0 0 0 0] tags [Thorns] }
+    HappyHelmet { power 8 breakable 1 stats [0 0 0 0 0 0 0] }
+    HeadSpring { power 9 stats [0 0 0 0 0 0 0] tags [Knockback] }
+    Wig { power 0 stats [0 0 0 0 0 2 0] }
+    HeadCheese { power 6 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    DunceCap { power 5 stats [0 0 0 -2 0 0 0] tags [role_caster] }
+    PoopHat { power 8 stats [0 0 0 0 0 0 0] }
+    Magneto { power 5 stats [0 0 0 0 0 0 0] tags [Shield] }
+    BlackCandle { power -1 stats [0 0 0 0 0 0 0] }
+    CamoHat { power 2 stats [0 0 0 0 0 0 0] tags [Stealth] }
+    JesterCap { power 3 stats [0 0 0 0 0 1 0] }
+    Halo { power 10 stats [0 0 0 0 0 0 0] tags [DivineShield] }
+    PropellerCap { power 5 stats [0 0 0 0 0 0 0] tags [Flying] }
+    BrainInAJar { power 0 stats [0 0 0 -5 0 0 0] tags [FreeSpell] }
+    MangyWig { power 2 stats [0 0 0 0 0 0 0] }
+    RisingSunBandana { power 8 stats [0 0 0 0 0 0 0] tags [DamageUp] }
+    JewelOfDrog { power 3 stats [0 0 0 0 0 0 0] tags [ReduceManaCost SpellDamageUp role_caster] }
+    LeakyBrain { power 1 stats [0 0 0 -2 0 0 0] tags [role_caster] }
+    FryingPan { power -1 stats [0 0 0 0 0 0 0] }
+    CrownOfHorns { power 12 stats [0 0 0 0 0 0 0] tags [Thorns] }
+    TheRelic { power 10 stats [0 0 0 0 0 0 0] tags [RandomMagicMissile] }
+    FocusBand { power -2 stats [0 0 0 0 0 0 0] }
+    MedicHat { power -1 stats [0 0 0 0 0 0 0] tags [role_attack] }
+    KingsCrown { power 5 stats [0 0 0 0 0 0 0] tags [AlphaCat AllStatsUp] }
+    EmoWig { power 3 stats [-1 -1 -1 -1 -1 -1 -1] tags [TempDamageUp] }
+    ToxicCanister { power 6 stats [0 0 0 0 0 0 0] tags [Poison role_attack] }
+    BrokenMirrorHat { power 22 stats [0 0 0 0 0 0 -7] tags [BleedThorns Bleed role_attack] }
+    TopHat { power 5 stats [0 0 0 0 0 0 0] }
+    Helmet { power 4 stats [0 0 0 0 0 0 0] }
+    ConfusingHat { power 12 stats [0 0 0 0 0 0 0] tags [Confusion] }
+    NightmareHat { power 4 stats [0 0 0 0 0 0 0] tags [role_attack] }
+    CrownOfPestilence { power 3 stats [0 0 0 0 0 0 0] }
+    RainHat { power 4 stats [0 0 0 0 0 0 0] tags [AllStatsUp] }
+    SplinteredCrown { power 2 stats [0 0 0 0 0 0 0] tags [Thorns] }
+    MedievalHelmet { power 9 stats [0 0 0 0 0 0 0] tags [Brace] }
+    ConjoinedEye { power 2 stats [0 0 0 0 0 0 0] tags [ArmorDodgeChance] }
+    StoneHelmet { power 5 stats [0 0 0 0 0 0 0] tags [Brace] }
+    OakHelmet { power 3 breakable 1 stats [0 0 0 0 0 0 0] }
+    RustingHelmet { power 2 stats [0 0 0 0 0 0 0] tags [Shield] }
+    TrainingBand { power 4 stats [0 0 0 0 0 0 0] tags [CritChanceUp role_attack] }
+    SkullClamp { power 20 stats [0 0 0 -6 0 0 0] tags [Brace Stun] }
+    BrainChip { power -13 stats [1 1 1 1 1 1 1] }
+    SpareParts { power 0 stats [0 0 0 0 0 0 0] }
+    SnakeskinHat { power 2 stats [0 0 0 0 0 0 0] }
+    DeathShroud { power 0 stats [0 0 0 0 0 0 0] }
+    BlessedHalo { power 27 stats [0 0 0 0 0 0 0] tags [DivineShield] }
+    CrownOfThorns { power 21 stats [0 0 0 0 0 0 0] tags [Thorns] }
+    RottenGuts { power 9 stats [0 0 2 0 0 -1 0] tags [HealthRegenUp] }
+    PaperRags { power 14 stats [0 0 0 0 0 0 0] tags [BleedThorns Bleed ArmorDodgeChance role_attack] }
+    TieDyeBandana { power 2 stats [0 0 0 0 0 0 0] }
+    BungasCrown { power 1 stats [2 0 1 0 -4 0 0] }
+    Asteroid { power 5 stats [0 0 0 0 0 0 0] }
+    AlienStalk { power 2 stats [0 0 0 0 0 0 0] }
+    FriendlyAmoeba { power 15 stats [0 0 0 -1 0 0 0] tags [Brace HealthRegenUp Knockback] }
+    SpiderBaby { power 2 stats [0 0 0 0 0 0 0] }
+    BorisBrain { power 0 stats [0 0 0 0 0 0 0] tags [Trample] }
+    JohnnysUndies { power 2 stats [0 0 0 0 0 0 0] }
+    QueensCrown { power 5 stats [0 0 0 0 0 0 0] tags [Knockback role_attack] }
+    DustDevilsHorn { power 10 stats [0 0 0 0 0 0 0] tags [Thorns] }
+    ChildOfTheGlowingOne { power 9 stats [0 0 0 0 0 0 0] tags [DivineShield] }
+    SabertoothTigerPelt { power 2 stats [0 0 0 0 0 2 0] tags [DamageUp] }
+    CowSkull { power 11 stats [2 0 0 0 0 0 0] tags [Thorns] }
+    TrashCan { power 22 stats [0 0 0 0 0 0 0] tags [Brace] }
+    ThrobbingCrown { power 6 stats [0 0 0 0 0 0 0] }
+    CrownOfChaos { power 4 stats [0 0 0 0 0 0 0] }
+    ChildsCrown { power 4 stats [0 0 0 0 0 0 0] tags [role_attack] }
+    TinasBellyButton { power 2 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    HitlersToupe { power -8 stats [2 2 0 0 0 0 0] }
+    StevensHat { power 7 stats [0 0 0 -9 0 -9 0] }
+    StevensHelmet { power 15 breakable 1 stats [0 0 0 0 0 0 0] }
+    StevenHat1 { power 19 stats [0 0 0 0 0 0 0] }
+    StevenHat2 { power 3 stats [0 0 0 0 0 0 0] tags [TempRangeUp RangeUp role_caster role_melee role_ranged] }
+    ThrobbingGristle { power 6 stats [0 0 0 0 0 0 0] }
+    PutridLeech { power -5 stats [0 0 0 0 0 0 0] tags [Leech role_caster role_attack] }
+    GuillotinasHead { power -5 stats [0 0 0 0 0 0 0] tags [Fear role_attack] }
+    ScaldingOrb { power -9 stats [0 0 0 0 3 0 0] }
+    BlackShard { power 6 stats [0 0 0 0 0 0 0] }
+    BlackShard_Glowing { power 6 stats [0 0 0 0 0 0 0] }
+    PyrophinasCollar { power 6 stats [0 0 0 0 0 0 0] }
+    ZaratanasCollar { power 6 stats [0 0 0 0 0 0 0] }
+    CryogenicTimeChamber_Empty { power 1 stats [0 0 0 0 0 0 0] }
+    CryogenicTimeChamber_Full { power 6 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    ReceiverAntenna { power 9 stats [0 0 0 0 0 0 0] tags [Charge] }
+    TransmitterAntenna { power 1 stats [0 0 0 0 0 0 0] tags [ReduceManaCost role_caster] }
+    SignalAmplifier { power 2 stats [0 0 0 0 0 0 0] }
+    JarOfRadiation { power 8 stats [0 0 0 0 0 0 0] }
+    JarOfRadiatedBlood { power 2 stats [0 0 0 0 0 0 0] }
+    JarOfChaos { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    JarOfNothing { power 0 stats [0 0 0 0 0 0 0] }
+    Nuke { power 13 stats [0 0 0 0 -2 0 0] tags [Brace] }
+    TinksBow { power 0 stats [0 0 0 0 0 0 0] }
+    LionMane { power 0 stats [1 0 1 -1 -1 1 0] }
+    Gobbler { power 2 stats [0 0 4 0 -2 0 0] tags [Knockback] }
+    SpikedCollar { power 4 stats [0 0 0 0 0 0 0] tags [Thorns] }
+    FrankBolts { power 5 stats [0 0 0 0 0 0 0] }
+    FortuneNecklace { power 3 breakable 1 stats [0 0 0 0 0 0 0] }
+    Scarf { power 5 stats [0 0 0 0 0 1 0] }
+    BulletproofVest { power 3 stats [0 -1 0 0 -1 0 0] }
+    LuckyToe { power 0 stats [0 0 0 0 0 0 2] }
+    Bling { power 3 stats [0 0 0 0 -2 2 0] }
+    OddMedallion { power -3 stats [0 0 0 0 6 0 0] }
+    FishNecklace { power 10 stats [0 0 0 0 0 -6 0] tags [Rot PoisonThorns Poison DamageUp] }
+    TwoOfSpades { power 6 stats [0 0 0 0 0 0 0] tags [role_caster] }
+    ColostomyBag { power 1 stats [0 0 0 0 0 0 0] }
+    SurvivalistGaiter { power 6 stats [0 0 0 0 0 0 0] tags [StealthUntilBasicAttack DodgeChance_Status] }
+    PeaceSymbol { power 5 stats [0 0 0 0 0 0 0] tags [BlessingOfPeace] }
+    EmptyGenerator { power 3 stats [0 0 0 0 0 0 0] tags [role_caster] }
+    DarkFriend { power 8 stats [0 0 0 0 0 0 0] tags [Fear] }
+    FannyPack { power 3 stats [0 0 0 0 0 0 0] tags [ExtraBasicMoves_Status] }
+    MorphineDrip { power 3 stats [0 0 0 0 0 0 0] tags [DelayedPain] }
+    LeatherJacket { power 7 stats [0 0 0 0 0 0 0] }
+    HealingGauze { power 4 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    MarkIV { power 2 stats [0 0 0 0 0 0 0] tags [IntelligenceUp role_caster] }
+    MamaLeech { power 1 stats [0 0 0 0 0 0 0] tags [role_caster] }
+    FuryDice { power 1 stats [0 0 0 0 0 0 1] }
+    DNAMultiplier { power -1 stats [0 0 0 0 0 0 0] }
+    PackOfBlades { power 0 stats [0 0 0 0 0 0 0] tags [SerratedClaws] }
+    Backpack { power 1 stats [0 0 0 0 0 0 0] }
+    StoneOrbit { power 4 stats [0 0 0 0 0 0 0] }
+    AngelicProtection { power 0 stats [0 0 0 0 0 0 0] }
+    ChefsApron { power 12 stats [0 0 0 0 0 0 0] tags [ConstitutionUp] }
+    RadarDish { power 4 stats [0 0 0 0 0 0 0] tags [Marked] }
+    ExtraSetOfEyes { power 5 stats [0 0 0 0 0 0 0] tags [PreEmptiveCounterNextAttacks] }
+    SharkTooth { power 9 stats [0 0 0 0 0 0 0] tags [Bleed role_attack] }
+    SmallRune { power 2 stats [0 0 0 0 0 0 0] tags [ArmorDodgeChance] }
+    QuartzNecklace { power 5 stats [0 0 0 0 0 0 0] tags [Brace] }
+    CinderBlock { power 3 stats [0 0 0 0 0 0 0] }
+    BoxingCharm { power 3 stats [0 0 0 0 0 0 0] tags [Quivered] }
+    Crucifix { power 8 stats [0 0 0 0 0 0 0] }
+    TatteredScrap { power 0 stats [0 0 0 0 0 0 0] }
+    MeekStone { power 6 stats [0 0 0 0 0 0 0] tags [AllStatsUp] }
+    Stomach { power 1 stats [0 0 0 0 0 0 0] }
+    WaterFeeder { power 6 stats [0 0 0 0 0 0 0] tags [HealthRegenUp Wet] }
+    Scrubs { power 3 stats [0 0 0 0 0 0 0] }
+    Scapular { power 8 stats [1 1 1 1 1 1 1] }
+    DirtyBionicArmor { power 13 stats [0 0 0 0 4 0 0] tags [HealthRegenUp role_caster] }
+    LuckyTwine { power 4 stats [0 0 0 0 0 0 1] tags [Grappled] }
+    RavenFeather { power 2 stats [0 0 0 0 0 0 0] tags [SoulLink] }
+    LostSoul { power 12 stats [0 0 0 0 0 0 0] }
+    MothersTeeth { power 24 stats [0 0 0 0 0 0 0] tags [BleedThorns Bleed Thorns] }
+    MegaPoop { power 7 stats [0 0 0 0 0 -1 0] }
+    ZodiacsPoncho { power 5 stats [0 0 0 0 0 0 0] tags [Bounty AddBonusRange role_ranged] }
+    CoffinArmor { power 14 stats [0 0 0 0 0 0 0] tags [Thorns] }
+    NubsCollar { power 2 stats [0 0 0 0 0 0 0] }
+    ChubsCollar { power 3 stats [1 0 0 0 0 0 0] }
+    Blubber { power 0 stats [0 0 7 0 -5 -2 0] }
+    EtherealRings { power 18 stats [0 0 0 0 0 0 0] tags [KineticSpikes RandomMagicMissile] }
+    WhiteRabbitPaw { power 0 stats [0 0 0 0 0 0 5] }
+    GlowingPelt { power 35 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    Polyp { power 3 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    RoboArm { power 10 stats [0 0 0 0 0 0 0] tags [Quivered] }
+    Brambles { power 12 stats [0 0 0 0 0 0 0] tags [Thorns] }
+    CrustySock { power 2 stats [0 0 0 0 0 0 0] }
+    Tombstone { power 11 stats [0 0 0 0 -2 0 0] tags [Knockback Stun role_attack] }
+    BrokenWindow { power 10 stats [0 0 0 0 0 0 0] tags [BleedThorns Bleed] }
+    PyrophinasToenail { power 12 stats [0 0 0 0 0 0 0] }
+    ZaratanaTurd { power 9 stats [0 0 0 0 0 0 0] }
+    StevensGobbler { power 12 stats [0 0 6 0 -99 0 0] tags [Knockback Bruise] }
+    StevensFriend { power 4 stats [0 0 0 0 0 0 0] tags [role_caster] }
+    StevenNeck1 { power 2 stats [0 0 0 0 0 0 0] tags [role_caster] }
+    StevenNeck2 { power 6 stats [0 0 0 0 0 0 0] }
+    AFriendsFoot { power 1 stats [0 0 0 0 0 0 1] tags [LuckUp] }
+    ButchsMask { power 0 stats [0 0 0 0 0 0 0] }
+    ButchsMustache { power 2 stats [0 0 0 0 0 0 0] tags [Bruise] }
+    StrayHairball { power 2 stats [0 0 0 0 0 0 0] tags [PoisonThorns Poison] }
+    ButchsUndies { power 2 stats [0 0 0 0 0 0 0] }
+    StrayAnalGland { power 2 stats [0 0 0 0 0 0 0] }
+    ButchsTshirt { power 3 stats [0 0 0 0 0 0 0] }
+    StrayTail { power 0 stats [0 0 0 0 0 0 0] }
+    StrayCollar { power 10 stats [0 0 0 0 0 0 0] }
+    MagesAmulet { power 4 stats [0 0 0 0 0 0 0] tags [DoubleCastSpell role_caster] }
+    ThiefsAmulet { power 2 stats [0 0 0 0 0 0 0] }
+    TanksAmulet { power 2 stats [0 0 0 0 4 0 0] }
+    FightersAmulet { power 7 stats [0 0 0 0 0 0 0] }
+    HuntersAmulet { power 2 stats [0 0 0 0 0 0 0] tags [role_caster] }
+    ClericsAmulet { power 2 stats [0 0 0 0 2 0 0] }
+    ButchersAmulet { power 2 stats [0 0 0 0 0 0 0] }
+    PsychicsAmulet { power 13 stats [0 0 0 0 0 0 0] tags [AllStatsUp SpellDamageUp role_caster] }
+    TinkerersAmulet { power 6 stats [0 0 0 0 0 0 0] }
+    MonksAmulet { power 4 stats [0 0 0 0 0 0 0] tags [StrengthUp DexterityUp TempStrengthUp TempDexterityUp] }
+    DruidsAmulet { power 0 stats [0 0 0 0 0 0 0] }
+    NecromancersAmulet { power 0 stats [0 0 0 0 0 0 0] }
+    EmptyAmulet { power 4 stats [0 0 0 0 0 0 0] }
+    JestersAmulet { power 0 stats [0 0 0 0 0 0 21] }
+    ButchsDoll { power 0 stats [2 2 2 -1 2 -3 0] }
+    ButchsDNA { power 2 stats [0 0 0 0 0 0 0] }
+    StrayPaw { power 6 stats [0 0 0 0 0 0 0] }
+    StrayEyeball { power 2 stats [0 0 0 0 0 0 0] }
+    MagesPoppet { power 6 stats [0 0 0 0 0 0 0] }
+    ThiefsPoppet { power 6 stats [0 0 0 0 0 0 0] }
+    TanksPoppet { power 6 stats [0 0 0 0 0 0 0] }
+    FightersPoppet { power 6 stats [0 0 0 0 0 0 0] tags [FreeSpell] }
+    HuntersPoppet { power 6 stats [0 0 0 0 0 0 0] tags [Quivered] }
+    ClericsPoppet { power 6 stats [0 0 0 0 0 0 0] }
+    ButchersPoppet { power 6 stats [0 0 0 0 0 0 0] }
+    PsychicsPoppet { power 6 stats [0 0 0 0 0 0 0] }
+    TinkerersPoppet { power 6 stats [0 0 0 0 0 0 0] tags [AllStatsUp] }
+    MonksPoppet { power 6 stats [0 0 0 0 0 0 0] }
+    DruidsPoppet { power 6 stats [0 0 0 0 0 0 0] }
+    NecromancersPoppet { power 6 stats [0 0 0 0 0 0 0] tags [FreeSpell] }
+    BlankPoppet { power 6 stats [0 0 0 0 0 0 0] }
+    JestersPoppet { power 6 stats [0 0 0 0 0 0 0] }
+    ButchsBlade { power 6 stats [0 0 0 0 0 0 0] tags [Bruise Bleed] }
+    ButchsKitten { power 6 stats [0 0 0 0 0 0 0] }
+    StrayBladder { power 6 stats [0 0 0 0 0 0 0] tags [Poison] }
+    StrayHead { power 7 breakable 1 stats [0 0 0 0 0 0 0] }
+    Stray { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Tapeworm { power 1 stats [0 0 -2 0 0 0 0] tags [Poison role_attack] }
+    Pinworm { power -2 stats [-1 0 -1 0 0 0 0] }
+    Ringworm { power 9 stats [0 0 0 0 0 -3 0] tags [Weakness role_attack] }
+    Heartworm { power -8 breakable 1 stats [0 0 0 0 0 0 3] }
+    BotflyLarva { power 1 stats [0 0 0 0 -1 -1 0] }
+    BrainMaggot { power 3 stats [0 0 0 -3 0 0 0] }
+    SpiderEgg { power 1 stats [0 0 0 0 0 0 0] tags [SpiderInfested role_attack] }
+    SpiderWebber { power 3 stats [0 0 0 0 0 0 0] tags [Webbed] }
+    AmoebaHat { power 4 stats [0 0 0 -1 0 0 0] tags [Brace] }
+    AmoebaNeck { power 4 stats [0 0 -1 0 0 0 0] tags [Brace] }
+    AmoebaFace { power 4 stats [0 0 0 0 0 -1 0] tags [Brace] }
+    SoulSucker { power -2 stats [0 0 -1 0 0 0 0] tags [role_caster] }
+    BestBud { power -2 breakable 1 stats [0 0 -1 0 0 0 0] }
+    AngryWorm { power -5 stats [0 0 -1 0 0 0 0] tags [role_attack] }
+    HealWorm { power 3 stats [0 0 -1 0 0 0 0] tags [HealthRegenUp] }
+    CymothoaExigua { power -3 stats [2 2 0 0 0 -2 0] }
+    EyeWorm { power -10 stats [0 0 0 0 0 0 0] }
+    Scabies { power -6 stats [0 0 0 0 0 0 0] }
+    BeanParasite { power -18 stats [0 0 0 5 0 0 0] }
+    Cordyceps { power -5 stats [0 0 0 0 0 0 0] tags [SpeedUp] }
+    NaegleriaFowleri { power -5 stats [0 0 0 0 0 0 0] tags [Brace] }
+    Malaria { power -11 stats [0 0 0 0 0 0 0] }
+    TheTick { power 2 stats [0 0 -1 0 0 0 0] tags [AllStatsUp] }
+    Parousworm { power -2 stats [0 0 -1 0 0 0 0] }
+    Hookworm { power -2 stats [0 0 -1 0 -1 0 0] }
+    Cooties { power 8 stats [-1 -1 -1 -1 -1 -1 -1] tags [Weakness Rot SpiderInfested role_attack] }
+    Lice { power -4 stats [0 0 0 0 0 0 0] }
+    SacculinaCarcini { power 2 stats [0 0 0 0 -1 0 0] }
+    Roundworm { power 2 stats [0 0 -1 0 0 0 0] tags [Knockback] }
+    EuhaplorchisCaliforniensis { power -12 stats [0 0 0 0 4 0 0] }
+    Beepis { power -13 stats [0 0 0 0 0 0 0] tags [role_caster] }
+    Feebis { power 14 stats [0 0 0 0 0 0 0] tags [DoubleCastSpellThisTurn role_caster] }
+    Cunch { power -1 stats [0 0 0 0 0 0 0] tags [ExtraBasicAttacks_Status ExtraBasicMoves_Status role_attack] }
+    MonkFist { power 8 breakable 1 stats [0 0 0 0 0 0 0] tags [role_attack] }
+    MonkStyleChanger { power 8 breakable 1 stats [0 0 0 0 0 0 0] tags [Brace role_melee] }
+    ButcherHook { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    ButcherHook_Temporary { power 6 stats [0 0 0 0 0 0 0] }
+    Necro_SoulDagger_Uncharged { power 6 stats [0 0 0 0 0 0 0] }
+    Necro_SoulDagger_Charged { power 6 stats [0 0 0 0 0 0 0] tags [Leech] }
+    SleepDart { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Sleep] }
+    SleepDart2 { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Sleep] }
+    RatTail { power 0 stats [0 0 0 0 0 0 1] }
+    RatHeart { power 0 stats [0 0 1 0 0 0 0] }
+    RatBeezer { power 2 stats [0 0 0 0 0 0 0] tags [PoisonThorns Poison] }
+    Book { power 0 stats [0 0 0 1 0 0 0] }
+    Dumbell { power 0 stats [1 0 0 0 0 0 0] }
+    Jazzercise { power 0 stats [0 1 0 0 0 0 0] }
+    OldShoe { power 0 stats [0 0 0 0 1 0 0] }
+    BodySpray { power 0 stats [0 0 0 0 0 1 0] }
+    LuckyPenny { power 0 stats [0 0 0 0 0 0 1] }
+    WizCheese { power 0 stats [0 0 1 0 0 0 0] }
+    SnaggleTooth { power 5 stats [0 0 0 0 0 0 0] tags [Bleed role_attack] }
+    JarOfLeeches { power 4 stats [0 0 0 0 0 0 0] tags [Leeches role_attack] }
+    BrassKnuckles { power 4 stats [0 0 0 0 0 0 0] tags [Bruise role_attack] }
+    FlyLarva { power 3 stats [0 0 0 0 0 0 0] tags [Rot role_attack] }
+    StrangeMarble { power 3 stats [0 0 0 0 0 0 0] tags [ManaLeeches role_attack] }
+    VibratingSkull { power 3 stats [0 0 0 0 0 0 0] tags [MagicWeakness role_attack] }
+    BoneMarrow { power 2 stats [0 0 0 0 0 0 0] }
+    Feather { power 2 stats [0 0 0 0 1 0 0] }
+    Weight { power -3 stats [0 0 0 0 0 0 0] tags [Trample] }
+    MatchStick { power 4 stats [0 0 0 0 0 0 0] tags [Burn role_attack] }
+    BeeStinger { power 4 stats [0 0 0 0 0 0 0] tags [Poison role_attack] }
+    PullTab { power 4 stats [0 0 0 0 0 0 0] }
+    SelfDestructButton { power 6 stats [0 0 0 0 0 0 0] }
+    EmptySyringe { power 6 stats [0 0 0 0 0 0 0] }
+    LiquidNitrogen { power 4 stats [0 0 0 0 0 0 0] }
+    Ember { power 3 stats [0 0 0 0 0 0 0] tags [Burn] }
+    Conductor { power 2 stats [0 0 0 0 0 0 0] tags [Stun] }
+    FeedBag { power 1 stats [0 0 0 0 0 0 0] }
+    Nightshade { power 2 stats [0 0 0 0 0 0 0] }
+    Neverstone { power -10 stats [0 0 0 0 0 0 0] }
+    Pawn { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Knight { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Rook { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Queen { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    PetrifiedPoop { power 3 stats [0 0 0 0 0 0 0] tags [Shield] }
+    FishHook { power 1 stats [0 0 0 0 0 0 0] }
+    HumanHand { power 0 stats [2 0 0 0 0 0 0] }
+    HumanBrain { power 0 stats [0 0 0 2 0 0 0] }
+    HumanLeg { power 0 stats [0 2 0 0 0 0 0] }
+    HumanToe { power 0 stats [0 0 0 0 0 0 2] }
+    HumanHeart { power 0 stats [0 0 2 0 0 0 0] }
+    HumanFoot { power 0 stats [0 0 0 0 2 0 0] }
+    MysteriousEye { power 0 stats [0 0 0 0 0 2 0] }
+    D6 { power 1 stats [0 0 0 0 0 0 0] }
+    MetalSquare { power 4 stats [0 0 0 0 0 0 0] tags [Brace] }
+    BlinkingEyeball { power 2 stats [0 0 0 0 0 0 0] }
+    GoldenTooth { power 0 stats [0 0 0 0 0 0 4] }
+    WaterBottle_Full { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    WaterBottle_Half { power 7 breakable 1 stats [0 0 0 0 0 0 0] }
+    WaterBottle_Empty { power 7 breakable 1 stats [0 0 0 0 0 0 0] tags [Confusion] }
+    BloodyCoin { power 6 stats [0 0 0 0 0 0 0] }
+    GlowingCoin { power 6 stats [0 0 0 0 0 0 0] }
+    ElectricCoin { power 6 stats [0 0 0 0 0 0 0] }
+    CounterfeitCoin { power 6 stats [0 0 0 0 0 0 0] }
+    Whistle { power 6 stats [0 0 0 0 0 0 0] }
+    Metronome { power 6 stats [0 0 0 0 0 0 0] }
+    TinkerTools { power 1 stats [0 0 0 0 0 0 0] }
+    RingOfFrost { power 5 stats [0 0 0 0 0 0 0] tags [Freeze] }
+    LuckyCoinPurse { power 2 stats [0 0 0 0 0 0 0] tags [LuckUp] }
+    RageJuice { power 6 stats [0 0 0 0 0 0 0] tags [Brace] }
+    PrayerCard { power 2 stats [0 0 0 0 0 0 0] tags [DivineShield] }
+    TankToy { power 6 stats [0 0 0 0 0 0 0] tags [Trample] }
+    BagOfSeeds { power 6 stats [0 0 0 0 0 0 0] }
+    Libra { power 0 stats [0 0 0 0 0 0 0] }
+    BallOfBandages { power 7 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    Natural20 { power 2 stats [0 0 0 0 0 0 0] tags [role_attack] }
+    Technology { power 8 stats [0 0 0 0 0 0 0] }
+    Spring { power 2 stats [0 0 0 0 2 0 0] }
+    RedDrink { power 6 stats [0 0 0 0 0 0 0] }
+    GreenDrink { power 6 stats [0 0 0 0 0 0 0] }
+    PurpleDrink { power 6 stats [0 0 0 0 0 0 0] }
+    LilBattery { power 6 stats [0 0 0 0 0 0 0] }
+    CarvingKnife { power 6 stats [0 0 0 0 0 0 0] }
+    RazorBlade { power 6 stats [0 0 0 0 0 0 0] }
+    Teleport { power 6 stats [0 0 0 0 0 0 0] }
+    SmallEye { power 4 stats [0 0 0 0 0 0 0] tags [Fear DodgeChance role_attack] }
+    Stickman { power 4 stats [0 0 0 0 0 0 0] tags [AllStatsUp] }
+    CursedStickman { power 0 stats [0 0 0 0 0 0 0] tags [AllStatsUp] }
+    GlowingSeed { power 1 stats [0 0 0 0 0 0 0] tags [role_attack] }
+    MagicSeed { power 1 stats [0 0 0 0 0 0 0] tags [role_attack] }
+    WeirdEgg { power 1 stats [0 0 0 0 0 0 0] }
+    SpottedMushroom { power 2 stats [0 0 0 0 0 0 0] }
+    MundaneStone { power 2 stats [0 0 0 0 0 0 0] tags [role_attack] }
+    EmptySack { power 7 stats [0 0 0 0 0 0 0] }
+    AAABattery { power 2 stats [0 0 0 0 0 0 0] tags [Charge role_caster] }
+    ToolBox { power 6 stats [0 0 0 0 0 0 0] }
+    RubberCement { power 3 stats [0 0 0 0 0 0 0] }
+    CoinPurse { power 0 stats [0 0 0 0 0 0 0] }
+    Fork { power 4 stats [0 0 0 0 0 0 0] }
+    CatONineTails { power 6 stats [0 0 0 0 0 0 0] }
+    Glue { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [DodgeChance_Status] }
+    MyShadow { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    EggSack { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    GorgonsEye { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Petrify] }
+    HotLunch { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    ButterBean { power 6 stats [0 0 0 0 0 0 0] }
+    MomsRing { power 6 stats [0 0 0 0 0 0 0] tags [DamageUp] }
+    MindStone { power 4 stats [0 0 0 0 0 0 0] tags [role_caster] }
+    SkillStone { power 2 stats [0 0 0 0 0 0 0] tags [role_caster] }
+    Multiplier { power 5 stats [0 0 0 0 0 0 0] }
+    SacredHeart { power 11 stats [0 0 0 0 0 0 0] tags [DamageUp RandomMagicMissile] }
+    FetusInAJar { power 6 stats [0 0 0 0 0 0 0] }
+    Breakfast { power 6 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    DreamCatcher { power 6 stats [0 0 0 0 0 0 0] tags [AllStatsUp HealRandomInjury role_caster] }
+    EnchantingPoop { power 2 stats [0 0 0 0 0 0 0] }
+    EnchantingPoop_Cursed { power -2 stats [0 0 0 0 0 0 0] }
+    LunchBox { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    SatanicBible { power 1 stats [0 0 0 0 0 0 0] tags [Charge] }
+    TinyPebble { power 2 stats [0 0 0 0 0 0 0] tags [DodgeChance_Status] }
+    ScrapBag { power 3 stats [0 0 0 0 0 0 0] }
+    Cookbook { power 2 stats [0 0 0 0 0 0 0] }
+    TarotDeck { power 6 stats [0 0 0 0 0 0 0] }
+    TinyCage { power 2 stats [0 0 0 0 0 0 0] }
+    SpellBook { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    BagOfBags { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Steroids { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    HolyWater { power 6 stats [0 0 0 0 0 0 0] }
+    TankJuice { power 6 stats [0 0 0 0 0 0 0] }
+    HuntersFlute { power 6 stats [0 0 0 0 0 0 0] }
+    FriendshipBracelet { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Charmed] }
+    CambionConception { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    EmptyHand { power 8 breakable 1 stats [0 0 0 0 0 0 0] }
+    Fireworks { power 7 breakable 1 stats [0 0 0 0 0 0 0] }
+    SackOfMeat { power 10 breakable 1 stats [0 0 0 0 0 0 0] }
+    DruidsWhistle { power 6 stats [0 0 0 0 0 0 0] }
+    BallOfYarn { power 2 stats [0 0 0 0 0 0 0] tags [AllStatsUp] }
+    BirdHead { power 4 stats [0 0 0 0 0 0 0] tags [SoulLink role_attack] }
+    BrokenMirror { power 0 stats [0 0 0 0 0 0 -99] }
+    Binoculars { power 5 stats [0 0 0 0 0 0 0] tags [AddBonusRange role_ranged] }
+    Bishop { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    GoldenEgg { power 0 stats [0 0 0 0 0 0 0] }
+    BirdFeed { power 0 stats [0 0 0 0 0 0 0] }
+    AngelWing { power 2 stats [0 0 0 0 0 0 0] }
+    SoulJar { power 1 stats [0 0 0 0 0 0 0] }
+    SoulJar_Full { power 6 stats [0 0 0 0 0 0 0] }
+    PetrifiedPinky { power 6 stats [0 0 0 0 0 0 0] }
+    CatRib { power 2 stats [0 0 0 0 0 0 0] }
+    EstusFlask_Full { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    EstusFlask_Half { power 10 breakable 1 stats [0 0 0 0 0 0 0] }
+    EstusFlask_Empty { power 4 breakable 1 stats [0 0 0 0 0 0 0] }
+    LuckyCoin { power 2 stats [0 0 0 0 0 0 2] }
+    HeavyRock { power -5 stats [0 0 0 0 0 0 0] }
+    Ipecac { power 3 stats [0 0 0 0 0 0 0] }
+    MeatCube { power 2 stats [0 0 0 0 0 0 0] }
+    SoyMilk { power 10 stats [0 0 0 0 0 0 0] tags [role_attack] }
+    SpoonBender { power 4 stats [0 0 0 0 0 0 0] tags [RandomMagicMissile role_attack] }
+    Cancer { power -3 stats [0 0 0 0 0 0 0] }
+    Wafer { power 16 stats [0 0 0 0 0 0 0] }
+    LargeMeteor { power 0 stats [0 0 0 0 0 0 0] }
+    BloodyRazor { power 6 stats [0 0 0 0 0 0 0] tags [DamageUp SpellDamageUp] }
+    ImmaculateHeart { power 23 stats [0 0 0 0 0 0 0] tags [DamageUp SpellDamageUp RandomMagicMissile role_caster] }
+    DybbuksRib { power 3 stats [0 0 0 0 0 0 0] }
+    SnakeEyes { power 8 stats [0 0 0 0 0 0 0] tags [LuckUp] }
+    GreenWhistle { power 6 stats [0 0 0 0 0 0 0] }
+    MothersLove { power 24 stats [0 0 0 0 0 0 6] tags [HealthRegenUp] }
+    PentagramSigil { power 3 breakable 1 stats [0 0 0 0 0 0 0] }
+    LuciferSigil { power -2 stats [0 0 0 0 0 0 0] }
+    HexagramSigil { power 4 stats [3 3 0 0 0 0 0] tags [SpellDamageUp role_caster] }
+    ChupacabraTongue { power 6 stats [0 0 0 0 0 0 0] tags [Leech role_attack] }
+    CharonsObal { power 5 stats [0 0 0 0 0 0 0] }
+    HumanHead { power 0 stats [1 1 1 1 1 1 1] }
+    Glitch { power 6 stats [0 0 0 0 0 0 0] }
+    VideoGameCart { power 0 stats [0 0 0 0 0 0 0] }
+    TV { power 4 stats [0 0 0 0 0 0 0] }
+    Triachnid { power 2 stats [0 0 0 0 0 0 0] }
+    GallonOfWater { power 7 breakable 1 stats [0 0 0 0 0 0 0] }
+    ScorchedEarth { power 2 stats [0 0 0 0 0 0 0] tags [role_caster] }
+    LiquidMetal { power 6 stats [0 0 0 0 0 0 0] tags [DodgeChance] }
+    StevenStone { power 4 stats [0 0 0 0 0 2 0] tags [role_caster] }
+    StevenMarrow { power 8 stats [0 0 -3 0 0 0 0] }
+    StevenTrinket1 { power 5 stats [0 0 0 0 0 0 0] tags [Slow Freeze role_attack] }
+    StevenTrinket2 { power 6 stats [0 0 0 0 0 0 0] tags [Confusion role_attack] }
+    NinnyStick { power -5 stats [0 0 0 0 0 0 0] }
+    SkillSplit { power 0 stats [0 0 0 0 0 0 0] }
+    FurnitureBox { power 8 breakable 1 stats [0 0 0 0 -5 0 0] }
+    FurnitureBox_Rare { power 4 breakable 1 stats [0 0 0 0 -5 0 5] }
+    Ankh { power 10 stats [0 0 0 0 0 0 0] }
+    TheBoxCardboard { power 1 stats [0 0 0 0 0 0 0] }
+    TheBoxChest { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    TheBox { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    TheBlackBox { power 6 stats [0 0 0 0 0 0 0] }
+    SkullOfGlorg { power 1 stats [0 0 0 0 0 0 0] tags [role_caster] }
+    GlassShard { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Bleed] }
+    TinkererGlassShard { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Bleed] }
+    RailSpikes { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    NailBoard { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    LilSlugger { power 6 stats [0 0 0 0 0 0 0] }
+    ChumBucket { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    MeatHook { power 6 stats [0 0 0 0 0 0 0] }
+    Kebab { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Pipe { power 6 stats [0 0 0 0 0 0 0] tags [Stun] }
+    ObsidianChunk { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    SoulClaw { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Bomb { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    BoneClub { power 6 stats [0 0 0 0 0 0 0] }
+    Molars { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Whetstone { power 6 stats [0 0 0 0 0 0 0] tags [DamageUp] }
+    Hairspray { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Burn] }
+    Lighter { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Burn] }
+    SeedBombs { power 6 stats [0 0 0 0 0 0 0] }
+    Battery { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Stun] }
+    TinkererBattery { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Stun] }
+    OldHose { power 6 stats [0 0 0 0 0 0 0] }
+    SixPack { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    IceCubes { power 6 stats [0 0 0 0 0 0 0] tags [Freeze] }
+    DryIce { power 6 stats [0 0 0 0 0 0 0] tags [Slow] }
+    Bottles { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    TinkererBottles { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Stick { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    TinkererStick { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    TutorialStick { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    RubberFist { power 6 stats [0 0 0 0 0 0 0] tags [Confusion] }
+    BarbedPaw { power 8 stats [0 0 -1 0 0 0 0] tags [Thorns Bleed] }
+    GnarledClaw { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Garbage { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Poison] }
+    Shotgun { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Revolver { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Sniper { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    SmallBomb { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    PogoStick { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Spitball { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Slow] }
+    MiniJetpack { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    BigStick { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    TinkererBigStick { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    BiggestStick { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    TinkererBiggestStick { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Log { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Bruise] }
+    TinkererLog { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Bruise] }
+    Taser { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Stun] }
+    TinkererTaser { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Stun] }
+    Deathbot { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Crossbow { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Bleed] }
+    TinkererCrossbow { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Bleed] }
+    BucketOfAcid { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Burn Bruise Slow Stun Poison Bleed Weakness Blind Charmed Fear Confusion] }
+    StunGun { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Stun] }
+    SlingShot { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Blind] }
+    TinkererSlingShot { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Blind] }
+    Uzi { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    22Rifle { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    BagOfRocks { power 6 stats [0 0 0 0 0 0 0] tags [Bruise] }
+    Textbook { power 6 stats [0 0 0 0 0 0 0] }
+    BucketOfLard { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    NailGun { power 6 stats [0 0 0 0 0 0 0] tags [Thorns] }
+    StrongMagnet { power 6 stats [0 0 0 0 0 0 0] }
+    SawBlades { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Bleed] }
+    OddRemote { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    ButterflyKnife { power 6 stats [0 0 0 0 0 0 0] tags [Bleed] }
+    BearTraps { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    RustyRazor { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Bleed Poison] }
+    Bricks { power 6 stats [0 0 0 0 0 0 0] tags [Stun] }
+    Mjolnir { power 6 stats [0 0 0 0 0 0 0] }
+    Blackjack { power 10 stats [0 0 0 0 0 0 0] tags [Stun] }
+    BigSpring { power 6 stats [0 0 0 0 0 0 0] }
+    Grenade { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Pinwheel { power 16 breakable 1 stats [0 0 0 0 0 0 0] }
+    CrispPaper { power 6 stats [0 0 0 0 0 0 0] tags [Bleed Burn] }
+    PurpleMushroom { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Confusion] }
+    BlackMushroom { power 6 stats [0 0 0 0 0 0 0] tags [Weakness] }
+    RedMushroom { power 6 stats [0 0 0 0 0 0 0] tags [Charmed] }
+    PoisonVial { power 6 stats [0 0 0 0 0 0 0] tags [Poison] }
+    PopCap { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    CreepyPhoto { power 6 stats [0 0 0 0 0 0 0] tags [Fear] }
+    FingerBone { power 6 stats [0 0 0 0 0 0 0] tags [Immobile] }
+    SpringBoard { power 6 stats [0 0 0 0 0 0 0] }
+    Shovel { power 6 stats [0 0 0 0 0 0 0] }
+    Trowel { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    StaffOfFlame { power 6 stats [0 0 0 0 0 0 0] tags [Burn] }
+    LacedNeedle { power 16 breakable 1 stats [0 0 0 0 0 0 0] tags [Poison] }
+    BattleAxe { power 6 stats [0 0 0 0 0 0 0] }
+    AnointingOil { power 6 stats [0 0 0 0 0 0 0] }
+    Girder { power 10 stats [0 0 0 0 0 0 0] tags [Brace] }
+    InfinityArrow { power 6 stats [0 0 0 0 0 0 0] tags [NextAttackBonusRange] }
+    BentSpoon { power 6 stats [0 0 0 0 0 0 0] }
+    UnderworldStaff { power 8 stats [0 0 0 0 0 0 0] }
+    Bo { power 6 stats [0 0 0 0 0 0 0] }
+    BallPeenHammer { power 6 stats [0 0 0 0 0 0 0] }
+    ButchersCleaver { power 6 stats [0 0 0 0 0 0 0] tags [Cleave] }
+    RainStaff { power 6 stats [0 0 0 0 0 0 0] }
+    LilKitty { power 6 stats [0 0 0 0 0 0 0] }
+    TractorBeam { power 6 stats [0 0 0 0 0 0 0] }
+    RollOfPennies { power 7 stats [0 0 0 0 0 0 0] }
+    GrapplingHook { power 6 stats [0 0 0 0 0 0 0] }
+    Chainsaw { power 11 stats [0 0 0 0 0 0 0] tags [Thorns Cleave] }
+    BurningCoal { power 11 stats [0 0 0 0 0 0 0] tags [SpeedUp Burn] }
+    RainbowRemote { power 6 stats [0 0 0 0 0 0 0] }
+    RubberBat { power 6 stats [0 0 0 0 0 0 0] tags [Confusion] }
+    RustedRod { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    MeatCleaver { power 6 stats [0 0 0 0 0 0 0] tags [Cleave] }
+    SharpStraw { power 6 stats [0 0 0 0 0 0 0] }
+    BagOfGlass { power 6 stats [0 0 0 0 0 0 0] }
+    BagOfMeat { power 6 stats [0 0 0 0 0 0 0] }
+    BagOfGlitter { power 6 stats [0 0 0 0 0 0 0] tags [Blind] }
+    BagOfStuff { power 6 stats [0 0 0 0 0 0 0] }
+    Pickaxe { power 6 stats [0 0 0 0 0 0 0] }
+    RocketLauncher { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    FreyedWires { power 6 stats [0 0 0 0 0 0 0] }
+    OldExtinguisher { power 6 stats [0 0 0 0 0 0 0] }
+    TrashCanLid { power 11 stats [0 0 0 0 0 0 0] }
+    MiniNuke { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Poison] }
+    Kandarian { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Bleed] }
+    Geode { power 7 stats [0 0 0 0 0 0 0] }
+    Rocks { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    ExtraLimb { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    GripTrainer { power 6 stats [0 0 0 0 0 0 0] }
+    ShoeHorn { power 6 stats [0 0 0 0 0 0 0] }
+    Cheese { power 6 stats [0 0 0 0 0 0 0] }
+    LipFiller { power 6 stats [0 0 0 0 0 0 0] }
+    EnergyDrink { power 6 stats [0 0 0 0 0 0 0] }
+    CatPaw { power 6 stats [0 0 0 0 0 0 2] }
+    FlowerMix { power 6 stats [0 0 0 0 0 0 0] }
+    PuzzleBox { power 6 stats [0 0 0 0 0 0 0] tags [Bleed] }
+    Crowbar { power 6 stats [0 0 0 0 0 0 0] }
+    FireFlower { power 6 stats [0 0 0 0 0 0 0] tags [Burn] }
+    Bible { power 8 stats [0 0 0 0 0 0 0] tags [Fear] }
+    CarBattery { power 6 stats [0 0 0 0 0 0 0] }
+    ModelingClay { power 0 stats [0 0 0 0 0 0 0] }
+    ModelingClay_Default { power 6 stats [0 0 0 0 0 0 0] }
+    PharaohStaff { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    SlagMight { power 6 stats [0 0 0 0 0 0 0] tags [Bruise] }
+    MomsToeNail { power 6 stats [0 0 0 0 0 0 0] }
+    AlienBlaster { power 6 stats [0 0 0 0 0 0 0] }
+    PolymorphRemote { power 6 stats [0 0 0 0 0 0 0] }
+    MelonBaller { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Blind] }
+    EtherSoakedRag { power 6 stats [0 0 0 0 0 0 0] tags [HealthRegenUp Sleep] }
+    DeathsScythe { power 6 stats [0 0 0 0 0 0 0] }
+    Necronomicon { power 6 stats [0 0 0 0 0 0 0] }
+    Jitte { power 6 stats [0 0 0 0 0 0 0] tags [Weakness] }
+    AnarchistCookbook { power 6 stats [0 0 0 0 0 0 0] }
+    MomsKnife { power 6 stats [0 0 0 0 0 0 0] }
+    MysteriousBone { power 6 stats [0 0 0 0 0 0 0] tags [Charmed] }
+    HolyGrail { power 6 stats [0 0 0 0 0 0 0] }
+    SpearOfDestiny { power 6 stats [0 0 0 0 0 0 0] }
+    HeavyMace { power 6 stats [0 0 0 0 -6 0 0] }
+    UraniumRod { power 7 stats [0 0 -6 0 0 0 0] tags [Poison Weakness] }
+    Ocarina { power 6 stats [0 0 0 0 0 0 0] }
+    SmallMeteor { power 6 stats [0 0 0 0 0 0 0] }
+    GlowingBone { power 6 stats [0 0 0 0 0 0 0] }
+    IrradiatedObject { power 6 stats [0 0 0 0 0 0 0] }
+    IrradiatedObject_Burn { power 6 stats [0 0 0 0 0 0 0] tags [Burn] }
+    IrradiatedObject_Stun { power 6 stats [0 0 0 0 0 0 0] tags [Stun] }
+    IrradiatedObject_Bleed { power 6 stats [0 0 0 0 0 0 0] tags [Bleed] }
+    IrradiatedObject_Bruise { power 6 stats [0 0 0 0 0 0 0] tags [Bruise] }
+    IrradiatedObject_Poison { power 6 stats [0 0 0 0 0 0 0] tags [Poison] }
+    IrradiatedObject_Sleep { power 6 stats [0 0 0 0 0 0 0] tags [Sleep] }
+    IrradiatedObject_Fear { power 6 stats [0 0 0 0 0 0 0] tags [Fear] }
+    IrradiatedObject_Charmed { power 6 stats [0 0 0 0 0 0 0] tags [Charmed] }
+    IrradiatedObject_Weakness { power 6 stats [0 0 0 0 0 0 0] tags [Weakness] }
+    IrradiatedObject_Confusion { power 6 stats [0 0 0 0 0 0 0] tags [Confusion] }
+    SteelBall { power 6 stats [0 0 0 0 0 0 0] }
+    USAShield { power 13 stats [0 0 0 0 0 0 0] tags [Brace Stun] }
+    TeslaCannon { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Stun] }
+    MeatBomb { power 6 stats [0 0 0 0 0 0 0] }
+    BloodyStick { power 9 stats [0 0 0 0 0 0 0] tags [HealthRegenUp] }
+    BucketOfBlood { power 6 stats [0 0 0 0 0 0 0] }
+    BloodyButterflyKnife { power 6 stats [0 0 0 0 0 0 0] tags [Leech Bleed] }
+    BloodyBearTraps { power 6 stats [0 0 0 0 0 0 0] }
+    BloodyBagOfGlass { power 6 stats [0 0 0 0 0 0 0] }
+    MeatSlugger { power 6 stats [0 0 0 0 0 0 0] tags [Bruise] }
+    BloodyMeatHook { power 6 stats [0 0 0 0 0 0 0] tags [Cleave Bleed] }
+    BloodySoulClaw { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    BloodBucket { power 6 stats [0 0 0 0 0 0 0] }
+    BloodySpikes { power 8 stats [0 0 0 0 0 0 0] tags [Thorns] }
+    BottlesOfBlood { power 6 stats [0 0 0 0 0 0 0] }
+    BlessedAnointingOil { power 6 stats [0 0 0 0 0 0 0] }
+    HarpysClaw { power 6 stats [0 0 0 0 0 0 0] tags [Bleed Poison Confusion Slow Weakness] }
+    RatBomb { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Spinnerets { power 6 breakable 1 stats [0 0 0 0 0 0 0] tags [Webbed] }
+    ZodiacsSixshooter { power 11 breakable 1 stats [0 0 0 0 0 0 0] }
+    GambitsDice { power 6 stats [0 0 0 0 0 0 0] }
+    JohnnysStool { power 11 stats [0 0 0 0 0 0 0] tags [Charge] }
+    AlienTech { power 6 stats [0 0 0 0 0 0 0] }
+    Stacy100 { power 6 stats [0 0 0 0 0 0 0] }
+    BungasBone { power 6 stats [0 0 0 0 0 0 0] }
+    HitlersPistol { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    Bug { power 9 stats [0 0 0 0 0 0 0] }
+    Fate { power 6 stats [0 0 0 0 0 0 0] tags [Stun] }
+    MammothTusk { power 6 stats [0 0 0 0 0 0 0] tags [Bruise Confusion Drowsy] }
+    AmericanFlag { power 6 stats [1 1 1 1 1 1 1] }
+    BookOfBelial { power 6 stats [0 0 0 0 0 0 0] tags [DamageUp] }
+    MegaAlienBlaster { power 6 stats [0 0 0 0 0 0 0] }
+    HellHook { power 6 stats [0 0 0 0 0 0 0] }
+    DemonCore { power 3 stats [0 0 0 0 0 0 0] tags [AllStatsUp Doomed Drowsy] }
+    BagOfChum { power 6 stats [0 0 0 0 0 0 0] }
+    GoldenPickaxe { power 8 stats [0 0 0 0 0 0 0] }
+    ManholeCover { power 16 stats [0 0 0 0 0 0 0] tags [Brace] }
+    TinasLarynx { power 6 stats [0 0 0 0 0 0 0] tags [Fear] }
+    RoboticArm { power 8 stats [0 0 0 0 0 0 0] }
+    StevensShotgun { power 6 stats [0 0 0 0 0 0 0] tags [Confusion] }
+    StevensGristle { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    StevensBagofRocks { power 6 stats [0 0 0 0 0 0 0] tags [Bruise] }
+    StevensBottle { power 6 stats [0 0 0 0 0 0 0] tags [Tarred] }
+    StevenWeapon1 { power 6 stats [0 0 0 0 0 0 0] }
+    StevenWeapon2 { power 6 stats [0 0 0 0 0 0 0] tags [Petrify] }
+    ToyGun { power 6 stats [0 0 0 0 0 0 0] tags [Bruise] }
+    Pliers { power 6 stats [0 0 0 0 0 0 0] tags [Weakness] }
+    FeatherDarts { power 16 breakable 1 stats [0 0 0 0 0 0 0] }
+    FeatheredWing { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    MoneyBag_Small { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    MoneyBag_Medium { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    MoneyBag_Large { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    MoneyBag_Huge { power 6 breakable 1 stats [0 0 0 0 0 0 0] }
+    ThePact { power 6 stats [0 0 0 0 0 0 0] }
+    Probe { power 6 stats [0 0 0 0 0 0 0] tags [Charmed] }
+}
+abilities {
+    head_MiniMoonArmorAsteroid [Burn]
+    BasicButcherMelee [Cleave]
+    BasicButcherMeleeWide [Cleave]
+    BasicButcherMeleeWideSpin [Cleave]
+    BasicButcherMeleeWideDoubleSpin [Cleave]
+    BasicDruidAbility [TempDamageUp]
+    BasicDruidAbilityVersatile [TempDamageUp]
+    BasicNecroRanged [Leeches]
+    BasicDrainMelee [Leech]
+    HogRush2 [Cleave]
+    Burp [Rot]
+    Burp2 [Rot Poison]
+    SelfMutilate [Cleave]
+    SelfMutilate2 [Cleave]
+    Mutilate [Bleed]
+    Mutilate2 [Bleed]
+    SkullBash [Stun]
+    SkullBash2 [Stun]
+    Chomp [Leech]
+    Chomp2 [Leech]
+    Consume [Drowsy]
+    Consume2 [Drowsy]
+    BodySlam2 [Bruise Stun]
+    SliceAndDice [Cleave]
+    SliceAndDice2 [Cleave]
+    Tromp [Bruise]
+    Tromp2 [Bruise]
+    CannonBall [Stun]
+    CannonBall2 [Stun]
+    Monch [Leech]
+    Monch2 [Leech]
+    DeathWind [Poison]
+    DeathWind2 [Poison]
+    Grill [Burn]
+    Grill2 [Burn]
+    Roast [Burn]
+    Roast2 [Burn]
+    BadGas [Poison]
+    BadGas2 [Poison]
+    Sharpen2 [DamageUp]
+    FireFart [Poison Burn]
+    FireFart2 [Poison Burn]
+    TaintedOffering [Sleep Poison Rot]
+    TaintedOffering2 [Sleep Poison Rot]
+    DeliciousScent [Attraction]
+    DeliciousScent2 [Attraction]
+    Reflux [Burn]
+    Reflux2 [Burn]
+    Tryptophan [Sleep]
+    Tryptophan2 [Sleep AllStatsUp]
+    HookBind [Immobile]
+    HookBind2 [Immobile Bleed]
+    Contaminate [CurrentWeaponAddPoison]
+    Contaminate2 [CurrentWeaponAddPoison]
+    LodgeHook [Bleed]
+    LodgeHook2 [Bleed Immobile Bruise]
+    Chonkwalk2 [Trample]
+    Rest [Sleep]
+    Rest2 [Sleep]
+    Brace [Brace]
+    Brace2 [Brace Thorns]
+    SharpenClaws2 [Bleed]
+    Reach [NextAttackBonusRange]
+    Reach2 [NextAttackBonusRange]
+    Focus2 [CritChanceUp]
+    Metabolize2 [HealthRegenUp]
+    Brainstorm [ReduceManaCostExcludeBrainstorm]
+    Brainstorm2 [ReduceManaCost]
+    GainThorns [Thorns]
+    GainThorns2 [Thorns]
+    MarkJump [Marked]
+    BoostSpellRange [TempSpellDamageUp]
+    BoostSpellRange2 [TempSpellDamageUp]
+    Gamble [CritChanceUp]
+    Gamble2 [CritChanceUp]
+    SoulReap2 [AllStatsUp]
+    Flex [Brace]
+    Flex2 [Brace]
+    MiniHook2 [Bleed]
+    Confusion [Confusion]
+    Confusion2 [Confusion]
+    Reflect [Reflect]
+    Reflect2 [Reflect]
+    HealBolt [Stun]
+    HealBolt2 [Stun]
+    Dump2 [Poison Stun]
+    Reduce [DodgeChance_Status]
+    Reduce2 [DodgeChance_Status]
+    Trip [Immobile]
+    Trip2 [Immobile]
+    DollUp2 [Charmed]
+    StackTheDeck2 [NextActionLuckUp]
+    Suppress [Stun]
+    Suppress2 [Stun]
+    CatNap [Sleep]
+    CatNap2 [Sleep AllStatsUp]
+    Gassy_AssBlast2 [Poison]
+    Taint [Poison Bleed Burn]
+    Taint2 [Poison Bleed Burn]
+    WasteTime2 [Charge]
+    LookAtMe2 [Confusion]
+    Rouse [Charge]
+    Rouse2 [Charge]
+    PathOfTheCleric [AllStatsUp]
+    LickHeal2 [Confusion]
+    Hiss [Fear]
+    Hiss2 [Fear]
+    Knead [DamageUp Weakness]
+    Knead2 [DamageUp Weakness]
+    HireHitman2 [AllStatsUp]
+    GymMembership [AllStatsUp]
+    GymMembership2 [AllStatsUp]
+    Toast [Burn]
+    Toast2 [Burn]
+    Zap2 [Stun]
+    Sunburn [Burn Blind]
+    Sunburn2 [Burn Blind]
+    ColdShoulder [Slow]
+    ColdShoulder2 [Slow]
+    ForbiddenFart [Poison]
+    ForbiddenFart2 [Poison]
+    cm_Gizzard [Flying]
+    BreakShortCircuit [ShortCircuit]
+    BreakShortCircuit_Familiar [ShortCircuit]
+    BreakShortCircuit_Manaless [ShortCircuit]
+    ParanoiaBasicMelee [Fear]
+    GrantLife [AllStatsUp]
+    GrantLife2 [AllStatsUp Charge]
+    BattleCry [DamageUp]
+    BattleCry2 [DamageUp]
+    Promote [ChampionUpgradeNextMinion]
+    Promote2 [EliteUpgradeNextMinion]
+    TigerSwipes2 [Bleed]
+    Pounce2 [Bleed]
+    HardenSkin [Thorns Brace]
+    HardenSkin2 [Thorns Brace]
+    HornCharge [Stun]
+    SummonCatepillar [AllStatsUp]
+    SummonCatepillar2 [AllStatsUp]
+    SleepPowder [Sleep]
+    InspirationalSong [TempDamageUp]
+    InspirationalSong2 [TempDamageUp]
+    DeathMetal [Fear]
+    ChaChaSlide2 [Thorns]
+    WeWillRockYou [Petrify]
+    WeWillRockYou2 [Petrify Thorns]
+    TreeForm [Immobile Brace]
+    TreeForm2 [Immobile Brace]
+    Synthesize [Charge]
+    Synthesize2 [Charge]
+    ControlPlants2 [Poison]
+    Entangle [Tangled]
+    Entangle2 [Tangled]
+    Lullaby [Sleep]
+    Lullaby2 [Sleep]
+    WeAreTheChampions [AllStatsUp]
+    WeAreTheChampions2 [AllStatsUp]
+    Cheerlead [AlphaCat DoubleCastSpellThisTurn]
+    Cheerlead2 [AlphaCat DoubleCastSpellThisTurn]
+    NaturesBlessing [DiminishingHealthRegen]
+    NaturesBlessing2 [DiminishingHealthRegen]
+    Chitter [DamageUp]
+    Serenade [HealthRegenUp]
+    Serenade2 [HealthRegenUp]
+    WindyStep [MoveQuivered]
+    WindyStep2 [MoveQuivered TempInitiativeChange]
+    ElkForm [Trample]
+    ElkForm2 [Trample]
+    AntlerSwipe [Bruise]
+    AntlerSwipe2 [Bruise]
+    MockingbirdForm [Flying]
+    MockingbirdForm2 [Flying]
+    MockSong2 [AllStatsUp]
+    Tease [Madness]
+    Tease2 [Madness]
+    FirePunch [Burn]
+    FirePunch2 [Burn]
+    IcePunch [Freeze]
+    IcePunch2 [Freeze]
+    ThunderPunch [Stun]
+    ThunderPunch2 [Stun]
+    SideSlash2 [Bruise]
+    FighterLeap [Bruise]
+    FighterLeap2 [Bruise]
+    Counter [TempCounterAttack]
+    Counter2 [TempPreEmptiveCounterAttack]
+    Nip [Bruise]
+    Nip2 [Bruise]
+    Exert [Drowsy]
+    Exert2 [Drowsy]
+    Enrage [Confusion]
+    Enrage2 [Confusion]
+    Confront2 [TempCritChanceUp]
+    Berserk [Bruise]
+    Berserk2 [Bruise]
+    Stoopzerk [ExtraBasicAttacks_Status]
+    Stoopzerk2 [ExtraBasicAttacks_Status]
+    LastThought [TempStrengthUp]
+    LastThought2 [TempStrengthUp TempDexterityUp TempSpeedUp]
+    SleeperHold [Sleep]
+    SleeperHold2 [Sleep Bruise]
+    Grapple [Grappled]
+    Grapple2 [Grappled]
+    ThinkTooHard [FreeSpell]
+    ThinkTooHard2 [FreeSpell]
+    Bloodzerk [Bloodzerked]
+    Bloodzerk2 [Bloodzerked]
+    Lacerate [Bleed]
+    Lacerate2 [Bleed]
+    ChaosRampage [Madness Confusion]
+    ChaosRampage2 [Madness]
+    MeteorSlam [Burn]
+    MeteorSlam2 [Burn]
+    MuscleMemory2 [Bruise]
+    OneTwoPunch [Bruise]
+    OneTwoPunch2 [Bruise]
+    TeamFlex2 [Brace]
+    Huddle [DamageUp]
+    Huddle2 [DamageUp]
+    AssertDominance [AlphaCat Bruise]
+    AssertDominance2 [AlphaCat Bruise]
+    SuckerPunch2 [Bruise]
+    Pawbreaker2 [Bruise Stun]
+    HailOfNails2 [Immobile]
+    Marked [Marked]
+    Marked2 [Marked]
+    FireShot [Burn]
+    FireShot2 [Burn]
+    Shards2 [Bleed]
+    TerrainWalk2 [Stealth]
+    Extend [TempRangeUp RangeUp]
+    Extend2 [TempRangeUp RangeUp]
+    NeedleShot [Thorns]
+    NeedleShot2 [Thorns]
+    CupidsArrow [Charmed]
+    CupidsArrow2 [Charmed]
+    ArrowSmith [Quivered]
+    ArrowSmith2 [Quivered]
+    Infest [SpiderInfested]
+    Infest2 [SpiderInfested]
+    SentryMode [TowerDefenseStatus]
+    SentryMode2 [TowerDefenseStatus2]
+    Pheromones [Charmed]
+    Pheromones2 [Charmed]
+    CraftArrow [Quivered]
+    CraftArrow2 [Quivered]
+    CharmTrap [Charmed]
+    CharmTrap2 [Charmed]
+    Picnic2 [DamageUp]
+    SoothingShot [Charmed]
+    SoothingShot2 [Charmed]
+    PoisonLace [PoisonLace]
+    PoisonLace2 [PoisonLace]
+    SlopThePigs [AllStatsUp]
+    SlopThePigs2 [AllStatsUp]
+    SpiderInjector [SpiderInfested]
+    SpiderInjector2 [SpiderInfested]
+    PersistentHunt [Marked]
+    PersistentHunt2 [Marked]
+    wp_TinaScream [Fear]
+    Bolt [Stun]
+    Bolt2 [Stun]
+    Fireball [Burn]
+    Fireball2 [Burn]
+    FreezeRay [Freeze]
+    FreezeRay2 [Freeze]
+    WallOfFire [Burn]
+    WallOfFire2 [Burn]
+    MeteorStorm [Stun]
+    MeteorStorm2 [Stun]
+    Slow [Slow]
+    Slow2 [Slow]
+    CryoHeal [Freeze]
+    CryoHeal2 [Freeze]
+    Blizzard [Freeze]
+    Blizzard2 [Freeze]
+    Inferno [Burn]
+    Inferno2 [Burn]
+    Thunderburst [Stun]
+    Thunderburst2 [Stun]
+    DealWithTheDevil [RandomInjury]
+    DealWithTheDevil2 [RandomInjury]
+    ForbiddenFlame [Burn]
+    ForbiddenFlame2 [Burn]
+    WaterSphere [Confusion]
+    WaterSphere2 [Confusion]
+    Shatter [Freeze Slow]
+    Shatter2 [Freeze Slow]
+    ForbiddenFulmination [Stun]
+    ForbiddenFulmination2 [Stun]
+    FireBolt [Burn Stun]
+    FireBolt2 [Burn Stun]
+    IcicleTaser [Slow Stun Freeze]
+    IcicleTaser2 [Slow Stun Freeze]
+    FreezerBurn [Burn Slow]
+    FreezerBurn2 [Burn Slow]
+    Corrupt [RandomInjury SpellDamageUp]
+    Corrupt2 [RandomInjury SpellDamageUp]
+    Smolder [Burn]
+    Smolder2 [Burn]
+    IceSurge [Slow Immobile Freeze]
+    Divide [ExtraBasicAttacks_Status]
+    ForbiddenFrost [Freeze]
+    Teach [TempManaCostReduction]
+    Teach2 [TempManaCostReduction]
+    Replicate [DoubleCastSpell]
+    Replicate2 [DoubleCastSpell]
+    Magnify [TempRangeUp]
+    Magnify2 [TempRangeUp]
+    TriAttack [Burn Slow Stun]
+    TriAttack2 [Burn Slow Stun]
+    Malaise [Weakness]
+    Malaise2 [Weakness Poison]
+    Convert [Charmed]
+    Convert2 [Charmed]
+    HereticMark [Ostracized]
+    HereticMark2 [Ostracized]
+    Haste [TempSpeedUp]
+    Haste2 [TempSpeedUp]
+    WitchHunt [StatBounty]
+    WitchHunt2 [StatBounty Meaty]
+    Revive2 [Charmed]
+    Ethereal [Brace]
+    Ethereal2 [Brace Thorns Reflect]
+    BornAgain [AllStatsUp Sleep]
+    BornAgain2 [AllStatsUp]
+    Enlighten [FreeSpell]
+    Enlighten2 [FreeSpell]
+    Anoint [DiminishingHealthRegen]
+    Anoint2 [DiminishingHealthRegen]
+    EyeForAnEye [Blind Bleed]
+    EyeForAnEye2 [Blind Bleed Madness]
+    WrathOfGod [Blind]
+    WrathOfGod2 [Blind]
+    Adoubement [AlphaCat]
+    Adoubement2 [AlphaCat]
+    DivineProtection [KineticSpikes AlphaCat]
+    DivineProtection2 [KineticSpikes AlphaCat]
+    ChosenWarrior [DamageUp AlphaCat Quivered]
+    ChosenWarrior2 [DamageUp AlphaCat SpellDamageUp Quivered]
+    SwiftSanctify [MoveQuivered AlphaCat]
+    SwiftSanctify2 [MoveQuivered AlphaCat]
+    DivineGift [AllStatsUp]
+    DivineGift2 [AllStatsUp]
+    GetDown [AlphaCat]
+    GetDown2 [AlphaCat]
+    Awaken2 [AllStatsUp]
+    GuardianAngel [AlphaCat DodgeChance_Status]
+    GuardianAngel2 [AlphaCat DodgeChance_Status]
+    BlindingLight [Blind]
+    BlindingLight2 [Blind]
+    CircleOfProtection2 [HealthRegenUp]
+    TurnFoe2 [Madness Confusion]
+    HealingSalve [HealthRegenUp]
+    HealingSalve2 [HealthRegenUp]
+    Bruise [HeavyHits]
+    Bruise2 [HeavyHits]
+    OneWithTheWind [TempMovement]
+    OneWithTheWind2 [TempMovement]
+    Pogo2 [Bruise]
+    TrainArms [ExtraBasicAttacks_Status]
+    TrainArms2 [ExtraBasicAttacks_Status]
+    Porcupine [Thorns Brace]
+    Porcupine2 [Reflect Thorns Brace]
+    DeepDive [AllStatsUp]
+    DeepDive2 [AllStatsUp]
+    Meditate [Sleep AllStatsUp]
+    Meditate2 [Drowsy AllStatsUp]
+    DoomPunch [Doomed Drowsy]
+    DoomPunch2 [Doomed Drowsy]
+    DragonPunch [Confusion]
+    DragonPunch2 [Confusion]
+    TrainLegs [ExtraBasicMoves_Status]
+    TrainLegs2 [ExtraBasicMoves_Status]
+    DetectWeakness [Marked MagicWeakness]
+    DetectWeakness2 [Marked MagicWeakness]
+    HundredHandSlap2 [Bruise]
+    KineticCharge [KineticSpikes]
+    KineticCharge2 [KineticSpikes]
+    TrainBody [Brace]
+    TrainBody2 [Brace]
+    EmptyMind [EmptyMind]
+    EmptyMind2 [EmptyMind]
+    ChargeFists [ChargeFists]
+    ChargeFists2 [ChargeFists]
+    Rebirth2 [AllStatsUp]
+    Weakness [Weakness]
+    Weakness2 [Weakness]
+    SoulSuck [FreeSpell]
+    SoulSuck2 [FreeSpell]
+    EvilIncarnate [Fear]
+    EvilIncarnate2 [Fear Weakness]
+    SoulLink [SoulLink]
+    SoulLink2 [SoulLink]
+    WeAreOne [SoulLink]
+    WeAreOne2 [SoulLink]
+    Scare2 [Fear]
+    SoulTransfer2 [Charmed]
+    Whisper [Fear Madness]
+    Whisper2 [Fear Madness]
+    DarkStep2 [Fear]
+    Leeches [Leeches]
+    Leeches2 [Leeches ManaLeeches]
+    Shriek [Fear Confusion Madness]
+    Shriek2 [Leech Fear Confusion Madness]
+    FullMoon [Lifesteal]
+    FullMoon2 [Lifesteal]
+    BloodGeyser [Fear]
+    BloodGeyser2 [Fear]
+    GigaDrain [Leech]
+    GigaDrain2 [Leech]
+    Bloodletting [Bleed]
+    Bloodletting2 [Bleed]
+    MassPsychosis [Madness]
+    MassPsychosis2 [Madness]
+    Debone [Weakness]
+    Debone2 [Weakness Immobile]
+    Haunt [Fear]
+    Spook [Fear]
+    CarrionShot [Leeches]
+    CarrionShot_Afterlife [Leeches]
+    CarrionShot2 [Leeches]
+    CarrionShot_Afterlife2 [Leeches]
+    LifeDrain [Leech]
+    LifeDrain_Afterlife [Leech]
+    LifeDrain2 [Leech]
+    LifeDrain_Afterlife2 [Leech]
+    CoffinFlop [Madness]
+    CoffinFlop_Afterlife [Madness]
+    CoffinFlop2 [Madness]
+    CoffinFlop_Afterlife2 [Madness]
+    DonateBlood [AllStatsUp]
+    DonateBlood_Afterlife [AllStatsUp]
+    DonateBlood2 [AllStatsUp]
+    DonateBlood_Afterlife2 [AllStatsUp]
+    GoLimp [TempInjuryImmunity]
+    GoLimp2 [TempInjuryImmunity Confusion]
+    DemonicPact [RandomInjury]
+    DemonicPact2 [RandomInjury]
+    LeechSwarm [Leeches]
+    Feed [Leeches]
+    Feed2 [Leeches]
+    Hush [Sleep]
+    Hush2 [Sleep]
+    ForbiddenFamine [Weakness Poison Madness]
+    ForbiddenFamine2 [Weakness Poison Madness Leeches]
+    AbsorbSoul2 [Leech]
+    SpiderEgg [SpiderInfested]
+    SpiderEgg2 [SpiderInfested]
+    MindControl [Charmed]
+    MindControl2 [Charmed]
+    MindBlast [Madness Stun]
+    MindBlast2 [Madness Stun]
+    PsychicChoke [Bruise]
+    PsychicChoke2 [Bruise]
+    Supernova [Blind]
+    Supernova2 [Blind Burn]
+    Flicker2 [Confusion Blind]
+    Vaccuum2 [Confusion]
+    Order2 [AllStatsUp]
+    TemporalShards [BleedThorns]
+    TemporalShards2 [BleedThorns]
+    RealityScramble [Confusion]
+    RealityScramble2 [Confusion]
+    Glare [Madness]
+    Glare2 [Madness Confusion]
+    BlindingFlash [Blind]
+    BlindingFlash2 [Blind]
+    FutureSight [BackflipWhenTargeted]
+    FutureSight2 [BackflipWhenTargeted]
+    MassManaLeech [ManaLeeches Weakness]
+    MassManaLeech2 [ManaLeeches Weakness]
+    BecomeEntropy [Stun]
+    BecomeEntropy2 [Stun]
+    FastForward2 [TempSpeedUp]
+    AncestralRecall2 [AllStatsUp]
+    Hallucinate2 [DamageUp]
+    MassHysteria [Charmed]
+    MassHysteria2 [Charmed]
+    ExtraTurnQuestion [Stun]
+    ExtraTurnQuestion2 [Stun]
+    MindCrack [MagicWeakness]
+    MindCrack2 [MagicWeakness Confusion]
+    ChaosSwap2 [Confusion]
+    Asteroid [Burn]
+    Asteroid2 [Burn Bruise]
+    Stasis [Freeze]
+    Stasis2 [Freeze Blind Confusion]
+    ThinkDeep [Sleep]
+    ThinkDeep2 [Sleep]
+    YouSeeNothing2 [Blind]
+    ForceBlast2 [Stun]
+    IncreaseGravity [Immobile Slow]
+    IncreaseGravity2 [Immobile Slow]
+    Flip [Confusion]
+    Flip2 [Confusion MagicWeakness]
+    ForceCone2 [Bruise]
+    BloatyExplodey [Poison]
+    HornyToadShot [Blind]
+    ScorpionSting [Poison]
+    ScorpionHold [Grappled]
+    SM_BleedCounter [Bleed]
+    PsychicChoke_Enemy [Bruise]
+    DruidCatBasic [DamageUp]
+    FleshLadUppercut [Bruise]
+    PoopCatMelee [Poison Slow]
+    Dclaude_Declaw [Bleed]
+    HeadButt [Stun]
+    HeadButt2 [Stun]
+    Chew [Leech]
+    Chew2 [Leech Bleed]
+    BackBreaker [Immobile]
+    BackBreaker2 [Immobile]
+    Suplex2 [Bruise Immobile]
+    Intimidate [Fear]
+    Intimidate2 [Fear]
+    BellyFlop [Immobile]
+    BellyFlop2 [Immobile]
+    TankTrample2 [Stun]
+    Earthquake [Petrify]
+    Earthquake2 [Petrify]
+    RockToss [Stun]
+    RockToss2 [Stun]
+    BarbedWire [Thorns]
+    BarbedWire2 [Thorns]
+    BowlOver2 [Stun]
+    Gore [Bruise]
+    Gore2 [Bruise]
+    RockTomb [Petrify]
+    RockTomb2 [Petrify]
+    SwapPositions_WideLoad2 [Thorns Brace]
+    BearHug2 [Grappled]
+    Fissure [Petrify]
+    Fissure2 [Petrify]
+    BigRock2 [Stun]
+    Lunge2 [Stun]
+    StoneGaze [Petrify]
+    StoneGaze2 [Petrify]
+    Medusa [Petrify]
+    Medusa2 [Petrify]
+    Anchor [Brace]
+    Anchor2 [Brace]
+    EatRock [Petrify]
+    EatRock2 [AllStatsUp Petrify]
+    PlantFeet2 [AllStatsUp]
+    GangUp2 [Bruise]
+    SteelSkin [Brace]
+    SteelSkin2 [Brace]
+    PushThrough2 [Bruise]
+    Spur [Thorns]
+    Spur2 [Thorns Brace]
+    Supper2 [HealthRegenUp]
+    FullForce [Stun]
+    FullForce2 [Stun Bruise]
+    Thicken [TempBonusKnockback TempBonusKnockbackDamage]
+    Thicken2 [TempBonusKnockback TempBonusKnockbackDamage]
+    T1ChokeReaction [Stun]
+    BoostBackstab [TempBackstab]
+    BoostBackstab2 [Bleed Poison TempBackstab]
+    PoisonGas [Poison]
+    PoisonGas2 [Poison]
+    PoisonNail [Poison]
+    PoisonNail2 [Poison]
+    WeakeningNail [Weakness]
+    WeakeningNail2 [Weakness]
+    SharpNail [Bleed]
+    SharpNail2 [Bleed]
+    Double [DoubleCast]
+    Double2 [DoubleCast]
+    Camouflage [Stealth]
+    Camouflage2 [Stealth]
+    Shadow2 [TempCritChanceUp]
+    Distract2 [Confusion]
+    PickPocket2 [Poison Bleed Weakness Bruise Burn Slow]
+    Backflip [BackflipWhenTargeted]
+    Backflip2 [BackflipWhenTargeted]
+    Blur [DodgeChance_Status]
+    Blur2 [DodgeChance_Status]
+    Declaw [Bleed]
+    Declaw2 [Bleed]
+    PocketSand [Blind]
+    PocketSand2 [Blind]
+    Nightshade [Poison]
+    Nightshade2 [Poison]
+    VenomBarrage [Poison]
+    VenomBarrage2 [Poison]
+    SeverArtery [Bleed]
+    SeverArtery2 [Bleed AllStatsUp]
+    Fade [Stealth]
+    Fade2 [Stealth]
+    SharpenNail [RangeUp]
+    SharpenNail2 [RangeUp]
+    StealKidney [Bleed]
+    StealKidney2 [Bleed Bruise]
+    ThiefSwap2 [Confusion]
+    Pierce [TempRangeUp]
+    Pierce2 [TempRangeUp]
+    WindUp [TempRangeUp]
+    WindUp2 [RangeUp]
+    Jitter [Confusion]
+    Jitter2 [Confusion]
+    Outskirts2 [TempDamageUp]
+    PoisonDip2 [PoisonLace]
+    Research [Tech]
+    Research2 [Tech]
+    Switcheroo2 [Tech]
+    Flamethrower [Burn]
+    Recycle [Tech]
+    Recycle2 [Tech]
+    FreshOffTheForge [Burn]
+    FreshOffTheForge2 [Burn]
+    Math [Stun]
+    Math2 [Stun Tech]
+    Catbot2 [Tech]
+    Upgrade [AllStatsUp]
+    Upgrade2 [AllStatsUp]
+    Eureka [Tech Madness]
+    Eureka2 [Tech]
+    UnreliableShield [Brace]
+    UnreliableShield2 [Brace]
+    SpareParts [Charge Thorns]
+    SpareParts2 [Charge Thorns]
+    BatteryNuke [Burn]
+    BatteryNuke2 [Burn]
+    ShockTherapy [Stun]
+    ShockTherapy2 [Stun]
+    VoltTackle2 [Stun]
+    RefineMaterials [Tech]
+    RefineMaterials2 [Tech]
+}
+passives {
+    Putrefy [Rot]
+    Glutton [Trample]
+    Hooked [Cleave]
+    Stompy [Trample MoveQuivered Cleave]
+    Barbed [Bleed]
+    PainGain [TempDamageUp DamageUp]
+    HeaveHook [Trample]
+    LordOfTheFlies [Charmed DamageUp]
+    Testy [MovementUp]
+    Indigestion [Poison Burn]
+    SelfAssured [AllStatsUp]
+    Furious [DamageUp CritChanceUp]
+    DeathProof [AllStatsUp]
+    Leader [DamageUp RangeUp]
+    Mange [Poison Bleed Bruise Weakness Leeches]
+    Careful [DodgeChance]
+    DirtyClaws [Poison Bleed]
+    LateBloomer [AllStatsUp]
+    Study [Marked]
+    NaturalHealing [HealthRegenUp]
+    LongShot [AddBonusRange]
+    Slugger [DamageUp]
+    Pulp [DamageUp]
+    Amplify [AddSpellDamage]
+    DeathBoon [AllStatsUp]
+    Untouched [CritChanceUp AllStatsUp]
+    Daunt [Fear]
+    WhipCracker [DamageUp]
+    Wiggly [DodgeChance CritChanceUp]
+    StrengthInNumbers [DamageUp]
+    Charming [Charmed]
+    FirstImpression [Quivered MoveQuivered]
+    ZenkaiBoost [AllStatsUp]
+    OneEighty [Confusion]
+    Rabies [Madness]
+    Boils [Brace]
+    BrokenLimb [Thorns]
+    DeepCut [Bleed]
+    PuncturedEye [MissChance]
+    BrainDamage [Brace]
+    PTSD [DamageUp Fear]
+    Anemia [Bleed Charge]
+    Leprosy [Bruise]
+    BloodFrenzy [Madness]
+    Shunned [DodgeChance]
+    Dysentery [Burn]
+    Kamikazee [CritChanceUp]
+    GamblingAddict [MissChance CritChanceUp]
+    SchrodingerDisorder [AllStatsUp]
+    Pox [Poison]
+    Psychosis [Madness]
+    Charred [Bruise]
+    Invincible [RandomInjury]
+    ExplosiveGas [Poison]
+    Toxoplasmosis [Charmed]
+    Ebola [Bleed]
+    Narcolepsy [Sleep]
+    Paranoia [Fear]
+    EatingDisorder [Confusion]
+    Gastritis [Poison]
+    Hypersomnia [Sleep]
+    Fossilized [Brace]
+    SleepParalysis [Sleep SleepParalysis]
+    Diabetes [Confusion]
+    Premonitions [DodgeChance Fear]
+    PillPopper [AllStatsUp]
+    BorrowedTime [DodgeChance Doomed MoveQuivered]
+    CrohnsDisease [Poison]
+    Covid [Poison Weakness]
+    Flu [Slow Weakness]
+    Nudist [DodgeChance]
+    Gigantism [Trample]
+    Dwarfism [DodgeChance]
+    Sociopathy [Madness]
+    Insomnia [ExtraBasicMoves_Status]
+    Phony [NoManaRegen]
+    SpontaneousCombustion [Burn]
+    TheHunger [Leech Madness]
+    GlassBones [BleedThorns Thorns Bruise]
+    Gargantuan [Immobile]
+    EternalYouth [Comfort Stimulation Appeal]
+    WilliamsSyndrome [Charmed]
+    DarkOne [Leech AllStatsUp]
+    FlamingFists [Burn]
+    PoisonIvy [PoisonThorns]
+    EmptyVessels [HealthRegenUp]
+    BarkSkin [Brace Thorns]
+    GoodVibrations [HealthRegenUp]
+    LikeAFish [NonStackingDivineShield HealthRegenUp]
+    SpecialFriends [AllStatsUp]
+    SneakAttack [DamageUp MovementUp Doomed]
+    WildStyle [AllStatsUp]
+    FlowerPower [Brace]
+    RapGod [TempSpeedUp Confusion]
+    Animalistic [DamageUp Quivered]
+    Avenger [AllStatsUp]
+    Scars [Brace]
+    FasterWhenHit [DodgeChance_Status]
+    Vengeful [Marked]
+    HamsterStyle [HealthRegenUp MoveQuivered]
+    SkullSmash [Bruise]
+    TurtleStyle [Brace]
+    FightMe [Brace]
+    DumbMuscle [Bruise]
+    MostValuableCat [AlphaCat]
+    RatStyle [DodgeChance]
+    ReflexPunch [Bruise]
+    Recoil [AllStatsUp]
+    BroodMother [DamageUp Poison]
+    TaintedMother [Poison Bleed]
+    Traps [Quivered]
+    CatchProjectiles [Quivered AllStatsUp]
+    GravityFalls [AddBonusRange]
+    HawkEye [CritChanceUp]
+    LuckSwing [CritChanceUp MissChance]
+    Sniper [Stun]
+    TalkToAnimals [Charmed]
+    ThrillOfTheHunt [AddBonusRange HealthRegenUp]
+    Shrapnel [AddBonusRange AddBonusMeleeRange]
+    BurningPaws [Burn]
+    LightningPaws [Stun]
+    IcePaws [Freeze Slow]
+    Overload [Burn Stun]
+    ChargeUp [FreeSpell SpellDamageUp]
+    DeathChill [Freeze]
+    FireArmor [Burn]
+    IceArmor [Slow Freeze Brace]
+    Resonance [TempSpellDamageUp TempDamageUp]
+    LightningArmor [Charge]
+    LongCast [IncreaseSpellRange AddSpellDamage]
+    LightUpTheStage [KineticSpikes]
+    LatentEnergy [OneUseSpellDamageUp]
+    Five [KineticSpikes DamageUp]
+    MagicGuru [AllStatsUp]
+    One [DoubleCastSpell]
+    Two [Quivered MoveQuivered]
+    Four [SpellDamageUp KineticSpikes]
+    HealingAura [HealthRegenUp]
+    Eternal [AllStatsUp]
+    Blessed [HealthRegenUp]
+    MoraleBoost [AllStatsUp]
+    RangedMedic [AddBonusRange]
+    ThouShaltNotKill [Stun]
+    BlessingOfHolyFire [Burn]
+    Purifier [AllStatsUp]
+    VeneratedTouch [Confusion Stun AllStatsUp]
+    ProtectTheWeak [DodgeChance_Status]
+    ThouShaltObey [Charmed]
+    Heathens [Weakness MagicWeakness]
+    Mixup [Confusion]
+    Turnabout [Confusion Stun]
+    JaggedEdges [Thorns]
+    MindBreaker [MagicWeakness]
+    Tenderize [Bruise Confusion Stun]
+    LongArms [AddBonusRange AddBonusMeleeRange]
+    Harden [Brace]
+    IronSkin [CritChanceUp]
+    Unstoppable [Stun Slow]
+    UnburdenedMotion [Flying DodgeChance]
+    UnburdenedStrikes [Bruise CritChanceUp]
+    UnburdenedThoughts [AddSpellDamage KineticSpikes]
+    PerfectTechnique [AddBonusRange KineticSpikes AddSpellDamage Brace HealthRegenUp]
+    CounterBarrage [Quivered MoveQuivered]
+    FlowState [TempStrengthUp TempDexterityUp TempLuckUp]
+    DancingLights [AddSpellDamage]
+    Vampirism [Leech]
+    InfiniteRebirth [TempSpeedUp]
+    SacrificialLamb [AllStatsUp]
+    OffloadPain [Thorns]
+    NumbingLeeches [ManaLeeches]
+    SoulBound [SoulLink]
+    Superstition [Fear]
+    ImmortalLeeches [Leeches]
+    Flying [Flying]
+    Glow [Blind]
+    RealityShatter [Bleed]
+    MentalStorm [Charge]
+    Beckon [Knockback]
+    MindTempest [AllStatsUp ReduceManaCost SpellDamageUp]
+    Overflow [Brace Flying AddMovement]
+    PsionicRepel [Immobile]
+    MadVisage [Madness]
+    PowerUp [SpellDamageUp]
+    GravityWell [Stun]
+    Twiddle [Quivered]
+    EldritchVisage [MagicWeakness Marked]
+    Thorns [Thorns]
+    HeavyHanded [AddKnockbackDamage Knockback]
+    ThunderThighs [Trample]
+    ChainKnockback [Knockback AddKnockbackDamage]
+    ProtectiveAura [Brace]
+    MountainForm [Trample]
+    HomeRun [Bruise]
+    RockAspect [Petrify]
+    HardHead [Bruise]
+    MyLeg [Thorns Trample Brace]
+    Hardy [HealthRegenUp]
+    SlowAndSteady [RangeUp]
+    ShovingMatch [Knockback]
+    Stoic [MoveQuivered Brace]
+    PriorityTarget [Brace Thorns HealthRegenUp]
+    GoldenClaws [DamageUp]
+    Shadow [Stealth]
+    PoisonTips [Poison]
+    LongStrider [AddMovement ArmorDodgeChance]
+    BountyHunter [Bounty]
+    RazorClaws [Bleed]
+    WeakSpot [CritChanceUp Weakness]
+    Penetrate [AddBonusRange AddBonusMeleeRange]
+    Shiv [Bleed]
+    Critical [Bleed Weakness]
+    Cripple [Stun Weakness]
+    Agile [AddMovement]
+    ShakeDown [CritChanceUp]
+    SweetSpot [AddBonusRange]
+    Pinpoint [Marked]
+    VersionTwo [Tech]
+    EMP [Stun BlastResistance]
+    LightningRod [Tech Robot]
+    ItsAlive [Charmed SafeDoomed DamageUp]
+    Nanobots [DiminishingHealthRegen]
+    DemoMan [Tech BlastResistance]
+    Napalm [Burn BlastResistance]
+    Ingenuity [Tech]
+    Shrapnel_Tinkerer [Thorns]
+}
+classes {
+    Fighter [Burn Freeze Stun Bruise TempCounterAttack Drowsy Confusion ExtraBasicAttacks_Status Sleep Grappled FreeSpell Bloodzerked Madness DamageUp AlphaCat]
+    Hunter [Marked Burn TempRangeUp RangeUp Thorns Charmed Quivered SpiderInfested TowerDefenseStatus PoisonLace AllStatsUp]
+    Mage [Stun Burn Freeze Slow RandomInjury Confusion SpellDamageUp Immobile ExtraBasicAttacks_Status TempManaCostReduction DoubleCastSpell TempRangeUp]
+    Medic [Weakness Charmed Ostracized TempSpeedUp StatBounty Brace AllStatsUp Sleep FreeSpell DiminishingHealthRegen Blind Bleed AlphaCat KineticSpikes DamageUp Quivered MoveQuivered DodgeChance_Status HealthRegenUp]
+    Tank [Stun Leech Immobile Fear Petrify Thorns Bruise Brace TempBonusKnockback TempBonusKnockbackDamage]
+    Thief [TempBackstab Poison Weakness Bleed DodgeChance_Status BackflipWhenTargeted Blind Stealth RangeUp TempRangeUp Confusion]
+    Colorless [Sleep Brace NextAttackBonusRange ReduceManaCostExcludeBrainstorm Thorns TempSpellDamageUp CritChanceUp Confusion Reflect Stun DodgeChance_Status Immobile Poison Bleed Burn Charge AllStatsUp Fear DamageUp Weakness Blind Slow]
+    Monk [HeavyHits TempMovement ExtraBasicAttacks_Status Thorns Brace AllStatsUp Sleep Doomed Drowsy Confusion ExtraBasicMoves_Status Marked MagicWeakness KineticSpikes EmptyMind ChargeFists]
+    Butcher [Rot Cleave Bleed Stun Leech Drowsy Bruise Poison Burn Sleep Attraction Immobile CurrentWeaponAddPoison]
+    Druid [AllStatsUp DamageUp ChampionUpgradeNextMinion TempDamageUp Fear Petrify Immobile Brace Tangled Sleep AlphaCat DoubleCastSpellThisTurn DiminishingHealthRegen HealthRegenUp MoveQuivered Trample Flying]
+    Tinkerer [Tech Burn Stun AllStatsUp Madness Brace Charge Thorns]
+    Necromancer [Weakness FreeSpell Fear SoulLink Madness Leeches Confusion Lifesteal Leech Bleed AllStatsUp TempInjuryImmunity RandomInjury Sleep Poison SpiderInfested]
+    Psychic [Charmed Madness Stun Bruise Blind BleedThorns Confusion BackflipWhenTargeted ManaLeeches Weakness MagicWeakness Burn Freeze Sleep Immobile Slow]
+}
+roles {
+    Fighter [role_melee role_attack]
+    Hunter [role_ranged role_attack]
+    Mage [role_caster role_ranged role_attack]
+    Medic [role_caster role_melee role_attack]
+    Tank [role_melee role_attack]
+    Thief [role_ranged role_attack]
+    Monk [role_caster role_melee role_attack]
+    Butcher [role_melee role_attack]
+    Druid [role_caster role_ranged role_attack]
+    Necromancer [role_ranged role_attack]
+    Psychic [role_caster role_ranged role_attack]
+}

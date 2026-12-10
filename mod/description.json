@@ -1,8 +1,8 @@
 {
 	"title": "Mewgenics Enhancement",
 	"author": "shweet",
-	"version": "1.0.1",
-	"description": "Quality-of-life mod: faster runs (continue last save on launch, click-to-skip transitions, hold to skip dialogue), information the game hides (map node tooltips, battle and encounter previews, event odds, rewritten descriptions, keyword, upgrade and item set tooltips), world map and house camera controls, path drawing and visible traps.\n\nEvery feature can be turned off in Mod Settings.\n\nRequires Mewjector (DLL chainloader): https://www.nexusmods.com/mewgenics/mods/218\n\nSource code: https://github.com/ShweetsStuff/mewgenics-enhancement",
+	"version": "1.1.0",
+	"description": "Quality-of-life mod: faster runs (continue last save on launch, click-to-skip transitions, hold to skip dialogue, auto equip), information the game hides (map node tooltips, battle and encounter previews, event odds, rewritten descriptions, keyword, upgrade and item set tooltips), world map and house camera controls, path drawing and visible traps.\n\nEvery feature can be turned off in Mod Settings.\n\nRequires Mewjector (DLL chainloader): https://www.nexusmods.com/mewgenics/mods/218\n\nSource code: https://github.com/ShweetsStuff/mewgenics-enhancement",
 	"url": "https://github.com/ShweetsStuff/mewgenics-enhancement",
 	"requirements": []
 }

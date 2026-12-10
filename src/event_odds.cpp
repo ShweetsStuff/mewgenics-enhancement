@@ -14,6 +14,7 @@
 #include <iterator>
 #include <string>
 #include <vector>
+#include <windows.h>
 
 EventOdds eventOdds;
 
@@ -81,7 +82,7 @@ constexpr char SUB_ABILITY = 'A';
 constexpr char SUB_ITEM = 'I';
 constexpr char SUB_UNIT = 'U';
 constexpr char SUB_STACKED = 'S';
-constexpr int SUBS_MAX = 8;
+constexpr int SUBS_MAX = 10;
 constexpr int SUB_FIELD_COUNT = 4;
 constexpr int PASSIVE_LEVEL = 1;
 constexpr char KEYWORD_TOOLTIPS_ANCHOR[] = "kw_tooltip_";
@@ -106,6 +107,12 @@ constexpr uint32_t SUB_DESC_DEPTH = 7;
 constexpr uint32_t SUB_ICON_DEPTH = 8;
 constexpr float ITEM_ICON_SCALE = 0.22f;
 constexpr float PORTRAIT_SCALE = 0.24f;
+constexpr char TOOLTIP_RTTI[] = ".?AVToolTip@glaiel@@";
+constexpr int TOOLTIP_LAYOUT_SLOT = 11;
+// comisd xmm6, xmm4 then jae: the sub tooltip layout keeping the topmost box placed so far as the next column's top.
+constexpr char COLUMN_TOP_MIN[] = "\x66\x0f\x2f\xf4\x73\x0a\xf2\x0f";
+constexpr int COLUMN_TOP_JUMP = 4;
+constexpr uint8_t JUMP_SHORT = 0xeb;
 constexpr const wchar_t* STACK_SLOTS[] = { L"{stacks}", L"{absstacks}", L"{-stacks}" };
 
 enum Tier
@@ -567,8 +574,8 @@ static void unit_show(const SubEntry& entry)
     sub_show(entry, info);
 }
 
-// A keyword whose only text needs a stack count, filled in the way the game's own status tooltips do.
-// Fields: icon frame, name key, desc key, stacks.
+// A name and desc key, like a weather or a keyword whose only text needs a stack count, filled in the way the game's own
+// status tooltips do. Fields: icon frame, name key, desc key, stacks.
 static void stacked_show(const SubEntry& entry)
 {
     auto frame = atoi(entry.fields[0]);
@@ -632,7 +639,7 @@ static void keyword_add(KeywordList& list, const SubEntry& entry)
     keyword.stacks = entry.type == SUB_KEYWORD ? atoi(entry.fields[1]) : keyword.isPassive ? PASSIVE_LEVEL : 0;
 }
 
-// Gray side tooltips for the statuses, passives, abilities, items and units an option's outcomes mention, from the
+// Gray side tooltips for the statuses, passives, abilities, items, units and weathers an option's outcomes mention, from the
 // generated SUBS entry: typed entries separated by '|'. Keywords, passives and abilities go to the game's own secondary
 // keyword tooltips in one call, since that call numbers its boxes from one.
 static void subs_show(uintptr_t event, uintptr_t option)
@@ -706,6 +713,22 @@ static void tooltip_show(uintptr_t event, uintptr_t option, const Odds& odds)
     subs_show(event, option);
 }
 
+// Sub tooltips that overflow the screen's height wrap into another column, which starts level with the main tooltip
+// instead of with the topmost box placed so far. The game's own clamp still keeps it on screen.
+static void column_top_patch()
+{
+    auto layout = image.vtable_slot_get(TOOLTIP_RTTI, TOOLTIP_LAYOUT_SLOT);
+    auto at = layout ? image.immediate_find_in(COLUMN_TOP_MIN, layout) : 0;
+    logger.write("event_odds: column top %p", (void*)at);
+    if (!at) return;
+
+    DWORD protection;
+    auto jump = (uint8_t*)(at + COLUMN_TOP_JUMP);
+    VirtualProtect(jump, 1, PAGE_EXECUTE_READWRITE, &protection);
+    *jump = JUMP_SHORT;
+    VirtualProtect(jump, 1, protection, &protection);
+}
+
 // The hovered option button's click callback is the game's own lambda holding the event and the option.
 void EventOdds::update(uintptr_t event)
 {
@@ -746,4 +769,5 @@ void EventOdds::load()
     logger.write("event_odds: keyword tooltips %p, item name %p, item desc %p, item icon %p, portraits %d", (void*)keyword_tooltips_show,
         (void*)item_name_get, (void*)item_desc_get, (void*)item_icon_create, game::is_display_ready());
     if (stats_get && tag_check) optionLambdaVtable = vtable;
+    column_top_patch();
 }

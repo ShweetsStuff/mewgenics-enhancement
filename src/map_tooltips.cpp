@@ -34,7 +34,7 @@ constexpr char HARD_PATH_CHILD[] = "MAP_HARDPATH_BANNER";
 constexpr char HARD_PATH_KEY[] = "HARDPATH";
 constexpr char SHOP_KEY[] = "SHOP";
 constexpr char ASH_SHOP_KEY[] = "SHOP_ASH";
-constexpr char BUTCH_ART_SUFFIX[] = "_Butch";
+constexpr char CORPSE_ART_PREFIX[] = "MapNode_Dead";
 constexpr char LEVEL_EXTENSION = '.';
 constexpr char ASH_AREA[] = "theend";
 constexpr char HOVER_SOUND[] = "Map_Node_Hover";
@@ -164,19 +164,18 @@ static bool is_cleared(uintptr_t node)
     return *(uint8_t*)(node + NODE_IS_VISITED_OFFSET);
 }
 
-// Butch quest homes stand in for a boss corpse: their disabled frame is the corpse and every other frame a house.
-static bool is_butch_home(uintptr_t node)
+// Boss corpse nodes use their disabled frame for a different picture: the living boss before it falls, or the corpse on
+// Butch quest homes, whose other frames are a house.
+static bool is_corpse_art(uintptr_t node)
 {
-    auto art = game::text_get(*(MsvcString*)(node + NODE_ART_OFFSET));
-    auto length = strlen(art);
-    return length >= sizeof(BUTCH_ART_SUFFIX) - 1 && !strcmp(art + length - (sizeof(BUTCH_ART_SUFFIX) - 1), BUTCH_ART_SUFFIX);
+    return !strncmp(game::text_get(*(MsvcString*)(node + NODE_ART_OFFSET)), CORPSE_ART_PREFIX, sizeof(CORPSE_ART_PREFIX) - 1);
 }
 
 // A disabled node shows its "over" frame through its disabled-state label, so it highlights but stays unclickable.
-// Butch quest homes keep their corpse frame.
+// Boss corpse nodes keep their disabled frame.
 static void disabled_highlight_set(uintptr_t node, bool isHighlighted)
 {
-    if (is_butch_home(node)) return;
+    if (is_corpse_art(node)) return;
 
     game::string_assign(*(MsvcString*)(node_button(node) + BUTTON_DISABLED_LABEL_OFFSET), isHighlighted ? LABEL_OVER : LABEL_NONE);
 }

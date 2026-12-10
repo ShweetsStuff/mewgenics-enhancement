@@ -14,6 +14,7 @@ Every feature can be turned off in `settings.ini` (see [Settings](#settings)).
 - **Skip EVERYTHING:** Click to skip through many of the game's animations, dialogues, cutscenes and other disruptions. Time to skip cutscenes reduced. With all of these changes, I would estimate a run is about **1.5x faster**. There is a LOT of downtime in this game and I'm surprised it hasn't bugged a lot of people.
 - **Auto-continue:** The game now skips the intro, main menu, and file select, and will go immediately into the file you played last. (Needing to do that song and dance on a lot of games is a pet peeve I have...)
 - **Steven:** Dialogue reduced heavily.
+- **Auto equip:** An *Auto Equip* button in the pre-run storage screen equips the shown cat from storage, weighing each item's stats, rarity and passives against the cat's collar, stats and abilities, plus item sets. Press it again for the next best selection. Quest items, consumables, cursed items and the Fancy Bow are left alone.
 
 ### Clarity
 **English, Español, Français, Deutsch, Italiano, Português (Brasil), Русский, 한국어, 日本語, 简体中文 OK!**
@@ -65,6 +66,7 @@ Every feature can be turned off in `settings.ini` (see [Settings](#settings)).
 | `skip_cutscenes` | Faster cutscene skip and run cutscene skips |
 | `skip_dialogue` | Hold to skip scripted dialogue |
 | `treasure_room` | Faster treasure chests |
+| `auto_equip` | Auto Equip button in storage |
 | `map_camera` | World map zoom and pan |
 | `house_camera` | House zoom and pan |
 | `map_tooltips` | World map node tooltips |
