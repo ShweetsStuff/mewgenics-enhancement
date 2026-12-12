@@ -17,7 +17,9 @@ Sequences sequences;
 
 constexpr int COMPONENT_UPDATE_SLOT = 10;
 constexpr int CUTSCENE_SKIP_SLOT = 16;
+constexpr uintptr_t CUTSCENE_FADE_OFFSET = 0x120;
 constexpr uintptr_t CUTSCENE_HOLD_OFFSET = 0x128;
+constexpr double CUTSCENE_FADE_SPEEDUP = 2.0;
 constexpr double CUTSCENE_HOLD_SPEEDUP = 2.0;
 constexpr int SKIP_TAIL_FRAMES = 15;
 constexpr double TRANSITION_DELAY_SKIPPED = 1e-6;
@@ -266,16 +268,19 @@ static void cutscene_update_hook(uintptr_t cutscene)
     cutscene_update_original(cutscene);
 }
 
-// Holding skip fills the cutscene's hold meter, and the cutscene skips once it is full. Whatever the game added this frame
-// is scaled, so the hold takes half as long.
+// Holding skip fills the cutscene's hold meter, and the cutscene skips once it is full. A skipped cutscene then fades out
+// over a second. Whatever the game added to either this frame is scaled, so each takes half as long.
 static Update cutscene_skip_original;
 
 static void cutscene_skip_hook(uintptr_t cutscene)
 {
     auto hold = (double*)(cutscene + CUTSCENE_HOLD_OFFSET);
-    auto before = *hold;
+    auto fade = (double*)(cutscene + CUTSCENE_FADE_OFFSET);
+    auto holdBefore = *hold;
+    auto fadeBefore = *fade;
     cutscene_skip_original(cutscene);
-    if (*hold > before) *hold = before + (*hold - before) * CUTSCENE_HOLD_SPEEDUP;
+    if (*hold > holdBefore) *hold = holdBefore + (*hold - holdBefore) * CUTSCENE_HOLD_SPEEDUP;
+    if (*fade > fadeBefore) *fade = fadeBefore + (*fade - fadeBefore) * CUTSCENE_FADE_SPEEDUP;
 }
 
 static void hook_create(const char* rttiName, int slot, void* detour, Update* original)

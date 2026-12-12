@@ -1,4 +1,5 @@
 #include "free_camera.hpp"
+#include "game.hpp"
 #include "image.hpp"
 #include "input.hpp"
 #include "log.hpp"
@@ -15,6 +16,10 @@ FreeCamera freeCamera;
 constexpr int COMPONENT_UPDATE_SLOT = 10;
 constexpr int ZOOM_LEVELS = 3;
 constexpr char HOUSE_RTTI[] = ".?AVHouse@glaiel@@";
+constexpr char ROOM_RTTI[] = ".?AVCatPlacementArea@glaiel@@";
+constexpr int ROOM_TYPE_SLOT = 1;
+constexpr int ROOM_RECT_SLOT = 28;
+constexpr double ROOM_FOCUS_COVERAGE = 0.5;
 constexpr char MOUSE_FOCUS_EXPORT[] = "SDL_GetMouseFocus";
 constexpr char WINDOW_SIZE_EXPORT[] = "SDL_GetWindowSize";
 constexpr double TICK_SECONDS = 1.0 / 60.0;
@@ -46,6 +51,10 @@ constexpr uintptr_t HOUSE_CAMERA_OFFSET = 0x58;
 constexpr uintptr_t HOUSE_TARGET_OFFSET = 0x68;
 constexpr uintptr_t HOUSE_FOCUSED_ROOM_OFFSET = 0x88;
 constexpr uintptr_t HOUSE_IS_SNAPPING_OFFSET = 0xb2;
+constexpr uintptr_t COMPONENT_IS_READY_OFFSET = 0xe;
+constexpr uintptr_t COMPONENT_IS_DYING_OFFSET = 0xf;
+constexpr uintptr_t COMPONENT_IS_ENABLED_OFFSET = 0x10;
+constexpr uintptr_t ROOM_IS_FOCUSABLE_OFFSET = 0x61;
 constexpr uintptr_t MARKER_NEXT_NODE_OFFSET = 0x58;
 constexpr uintptr_t MARKER_DESTINATION_OFFSET = 0x60;
 constexpr uintptr_t NODE_BUTTON_OFFSET = 0x198;
@@ -101,12 +110,23 @@ struct View
     uintptr_t owner = 0;
 };
 
+// The room the mod focuses while zoomed in, and the game's own focus it stands in for.
+struct HouseFocus
+{
+    uintptr_t game;
+    uintptr_t written;
+};
+
 using Update = void (*)(uintptr_t component);
+using RoomTypeGet = uint64_t (*)();
+using RoomRectGet = Bounds* (*)(uintptr_t room, Bounds* rect);
 using MouseFocusGet = uintptr_t (*)();
 using WindowSizeGet = bool (*)(uintptr_t window, int* width, int* height);
 static MouseFocusGet mouse_focus_get;
 static WindowSizeGet window_size_get;
 static Update house_update_original;
+static RoomTypeGet room_type_get;
+static HouseFocus houseFocus;
 static View mapView;
 static View houseView;
 static int mapZoomLevel;
@@ -280,10 +300,39 @@ static double house_ease_get(uintptr_t house)
     return timeScale * *(double*)(root + ROOT_DELTA_OFFSET) * HOUSE_EASE_RATE;
 }
 
+// The focusable room covering at least half of the view, or 0.
+static uintptr_t room_covering_get(uintptr_t house, const Bounds& view)
+{
+    auto rooms = game::components_get(*(uintptr_t*)(house + COMPONENT_SCENE_OFFSET), room_type_get());
+    auto viewArea = (view.right - view.left) * (view.bottom - view.top);
+
+    for (uint32_t i = 0; i < rooms.count; i++)
+    {
+        auto room = rooms.components[i];
+        auto isLive = room && *(uint8_t*)(room + COMPONENT_IS_READY_OFFSET) && !*(uint8_t*)(room + COMPONENT_IS_DYING_OFFSET)
+            && *(uint8_t*)(room + COMPONENT_IS_ENABLED_OFFSET);
+        if (!isLive || !*(uint8_t*)(room + ROOM_IS_FOCUSABLE_OFFSET)) continue;
+
+        Bounds rect;
+        (*(RoomRectGet*)(*(uintptr_t*)room + ROOM_RECT_SLOT * sizeof(uintptr_t)))(room, &rect);
+        auto width = std::min(rect.right, view.right) - std::max(rect.left, view.left);
+        auto height = std::min(rect.bottom, view.bottom) - std::max(rect.top, view.top);
+        if (width > 0.0 && height > 0.0 && width * height >= viewArea * ROOM_FOCUS_COVERAGE) return room;
+    }
+
+    return 0;
+}
+
 // The house eases its camera from wherever it is, and finds the hovered room with it, so the mod's camera stays in place.
 // The game's own camera is then worked back out of its ease, and the wheel zoom and middle drag go on top of it.
+// A room filling the zoomed view becomes the focused room between updates, so cat cycling keeps to it, but the house update
+// itself sees the game's own focus.
 static void house_update_hook(uintptr_t house)
 {
+    auto focus = (uintptr_t*)(house + HOUSE_FOCUSED_ROOM_OFFSET);
+    if (houseFocus.written && *focus == houseFocus.written) *focus = houseFocus.game;
+    houseFocus = {};
+
     auto scene = *(uintptr_t*)(house + COMPONENT_SCENE_OFFSET);
     auto camera = *(uintptr_t*)(house + HOUSE_CAMERA_OFFSET);
     auto transform = transform_get(camera);
@@ -335,6 +384,13 @@ static void house_update_hook(uintptr_t house)
     view.writtenScale = scale;
     view.writtenX = *x;
     view.writtenY = *y;
+
+    auto halfWidth = VIEW_WIDTH / 2 * viewToWorld * view.zoom;
+    auto halfHeight = VIEW_HEIGHT / 2 * viewToWorld * view.zoom;
+    houseFocus.game = *focus;
+    Bounds shown = { *x - halfWidth, *x + halfWidth, *y - halfHeight, *y + halfHeight };
+    houseFocus.written = *focus || !houseZoomLevel || !room_type_get ? 0 : room_covering_get(house, shown);
+    if (houseFocus.written) *focus = houseFocus.written;
 }
 
 void FreeCamera::load()
@@ -346,6 +402,8 @@ void FreeCamera::load()
     if (!settings.is_enabled("house_camera")) return;
 
     auto update = image.vtable_slot_get(HOUSE_RTTI, COMPONENT_UPDATE_SLOT);
+    room_type_get = (RoomTypeGet)image.vtable_slot_get(ROOM_RTTI, ROOM_TYPE_SLOT);
+    logger.write("free_camera: room type getter at %p", (void*)room_type_get);
     auto status = update ? MH_CreateHook(update, (void*)house_update_hook, (void**)&house_update_original) : MH_ERROR_FUNCTION_NOT_FOUND;
     logger.write("free_camera: House update at %p, %s", update, MH_StatusToString(status));
 }

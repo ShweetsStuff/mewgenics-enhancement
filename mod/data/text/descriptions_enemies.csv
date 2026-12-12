@@ -14456,7 +14456,7 @@ Sends in Robo-cats one after another. Once they're all destroyed, it joins the f
 Once it joins the fight:
 Has a melee attack that can't miss and tears the unit apart, destroying it.
 It prefers distant targets.
-Counterattacks melee attackers with Melee Attack.
+Counterattacks melee attackers with a melee attack with Knockback 3.
 Each turn, it tears apart an adjacent unit if it can. Otherwise it shoots. Then it moves.
 When its [img:hp] HP first runs out, every enemy cat gains +10 [img:status:128] Adrenaline. Then it keeps going as a pulp.
 [s:.7](Ich bin hier, um diese Katzen zu töten und die Kontrolle über diese wertlose Dimension zu übernehmen! Unter Hitlers Herrschaft werden alle Katzen sterben!!)[/s]",,"Su ataque a distancia tiene alcance ilimitado.
@@ -14473,7 +14473,7 @@ Envía robogatos uno tras otro. Cuando todos están destruidos, se une a la pele
 Cuando se une a la pelea:
 Tiene un ataque cuerpo a cuerpo que no puede fallar y despedaza a la unidad, lo que la destruye.
 Prefiere objetivos lejanos.
-Contrataca a los atacantes cuerpo a cuerpo con Ataque cuerpo a cuerpo.
+Contrataca a los atacantes cuerpo a cuerpo con un ataque cuerpo a cuerpo con 3 de retroceso.
 Cada turno, despedaza a una unidad adyacente si puede. Si no, dispara. Luego se mueve.
 Cuando sus [img:hp] PS se agotan por primera vez, todos los gatos enemigos obtienen +10 de [img:status:128] adrenalina. Después, sigue luchando como una pulpa.
 [s:.7](Ich bin hier, um diese Katzen zu töten und die Kontrolle über diese wertlose Dimension zu übernehmen! Unter Hitlers Herrschaft werden alle Katzen sterben!!)[/s]","Son attaque à distance a une portée illimitée.
@@ -14490,7 +14490,7 @@ Envoie des Robo-chats les uns après les autres. Une fois qu'ils sont tous détr
 Une fois qu'il a rejoint le combat&nbsp;:
 Possède une attaque au corps-à-corps qui ne rate jamais et met l'unité en pièces, ce qui la détruit.
 Privilégie les cibles éloignées.
-Contre-attaque les attaquants au corps-à-corps avec Attaque au corps-à-corps.
+Contre-attaque les attaquants au corps-à-corps avec une attaque au corps-à-corps avec Recul +3.
 À chaque tour, il met en pièces une unité adjacente s'il le peut. Sinon, il tire. Ensuite, il se déplace.
 La première fois que ses [img:hp] PV tombent à zéro, chaque chat ennemi gagne [img:status:128] Adrénaline +10. Il continue ensuite sous forme de bouillie.
 [s:.7](Ich bin hier, um diese Katzen zu töten und die Kontrolle über diese wertlose Dimension zu übernehmen! Unter Hitlers Herrschaft werden alle Katzen sterben!!)[/s]","Sein Fernkampfangriff hat unbegrenzte Reichweite.
@@ -14507,7 +14507,7 @@ Schickt nacheinander Robokatzen in den Kampf. Sobald alle zerstört sind, greift
 Sobald er selbst eingreift:
 Hat einen Nahkampfangriff, der nicht verfehlen kann und die Einheit zerreißt, wodurch sie zerstört wird.
 Er bevorzugt weit entfernte Ziele.
-Kontert Nahkämpfer mit Nahkampfangriff.
+Kontert Nahkämpfer mit einem Nahkampfangriff mit Rückstoß&nbsp;3.
 In jedem Zug zerreißt er eine angrenzende Einheit, falls möglich. Ansonsten schießt er. Dann bewegt er sich.
 Wenn seine [img:hp] LP zum ersten Mal aufgebraucht sind, erhält jede gegnerische Katze +10&nbsp;[img:status:128] Adrenalin. Danach kämpft er als Brei weiter.
 [s:.7](Ich bin hier, um diese Katzen zu töten und die Kontrolle über diese wertlose Dimension zu übernehmen! Unter Hitlers Herrschaft werden alle Katzen sterben!!)[/s]","Il suo attacco a distanza ha gittata illimitata.
@@ -14524,7 +14524,7 @@ Manda in campo i Robo-Gatti uno dopo l'altro. Quando sono stati tutti distrutti,
 Quando si unisce alla battaglia:
 Ha un attacco corpo a corpo che non può mancare il bersaglio e fa a pezzi l'unità, distruggendola.
 Preferisce i bersagli lontani.
-Contrattacca chi lo attacca in corpo a corpo con Attacco Corpo a Corpo.
+Contrattacca chi lo attacca in corpo a corpo con un attacco corpo a corpo con Contraccolpo 3.
 Ogni turno, fa a pezzi un'unità adiacente se può. Altrimenti spara. Poi si muove.
 La prima volta che i suoi [img:hp] PS si esauriscono, ogni gatto nemico ottiene +10 [img:status:128] Adrenalina. Poi continua a combattere ridotto in poltiglia.
 [s:.7](Ich bin hier, um diese Katzen zu töten und die Kontrolle über diese wertlose Dimension zu übernehmen! Unter Hitlers Herrschaft werden alle Katzen sterben!!)[/s]","Seu ataque à distância tem alcance ilimitado.
@@ -14541,7 +14541,7 @@ Envia Robogatos um após o outro. Quando todos são destruídos, entra na luta.
 Depois de entrar na luta:
 Possui um ataque corpo-a-corpo que não pode errar e despedaça a unidade, destruindo-a.
 Prefere alvos distantes.
-Contra-ataca quem o ataca corpo-a-corpo com Ataque Corpo-a-Corpo.
+Contra-ataca quem o ataca corpo-a-corpo com um ataque corpo-a-corpo com Empurrão 3.
 A cada turno, despedaça uma unidade adjacente se puder. Senão, atira. Depois, se move.
 Na primeira vez que seus [img:hp] PV acabam, cada gato inimigo obtém +10 de [img:status:128] Adrenalina. Depois, continua lutando como um mingau.
 [s:.7](Ich bin hier, um diese Katzen zu töten und die Kontrolle über diese wertlose Dimension zu übernehmen! Unter Hitlers Herrschaft werden alle Katzen sterben!!)[/s]","Его дальняя атака имеет неограниченную дальность.
@@ -14558,7 +14558,7 @@ Na primeira vez que seus [img:hp] PV acabam, cada gato inimigo obtém +10 de [im
 После вступления в бой:
 Ближняя атака без промаха, которая разрывает юнита на части, уничтожая его.
 Предпочитает дальние цели.
-Контратакует атакующих в ближнем бою Ближней атакой.
+Контратакует атакующих в ближнем бою ближней атакой с Отбрасыванием 3.
 Каждый ход разрывает соседнего юнита, если может. Иначе стреляет. Затем перемещается.
 Когда его [img:hp] ОЗ впервые заканчиваются, все вражеские коты получают [img:status:128] Адреналин +10. Затем он продолжает бой в виде месива.
 [s:.7](Их бин прийти, чтобы убить этих кацен и захватить кöнтролен над дизен никчёмный измерение! Под властью Гитлера всем кöшкам капут!!)[/s]","원거리 공격의 사거리가 무제한입니다.
@@ -14575,7 +14575,7 @@ Na primeira vez que seus [img:hp] PV acabam, cada gato inimigo obtém +10 de [im
 전투에 합류한 후:
 빗나가지 않으며 유닛을 갈기갈기 찢어 파괴하는 근접 공격을 합니다.
 멀리 있는 대상을 선호합니다.
-근접 공격한 대상에게 근접 공격으로 반격합니다.
+근접 공격한 대상에게 넉백 3을 유발하는 근접 공격으로 반격합니다.
 매 턴 가능하면 인접한 유닛을 찢어버리고, 그렇지 않으면 사격합니다. 그 후 이동합니다.
 [img:hp] 체력이 처음으로 바닥나면 모든 적 고양이가 [img:status:128] 아드레날린 +10을 얻습니다. 그 후 곤죽이 된 채로 계속 싸웁니다.
 [s:.7](Ich bin hier, um diese Katzen zu töten und die Kontrolle über diese wertlose Dimension zu übernehmen! Unter Hitlers Herrschaft werden alle Katzen sterben!!)[/s]","遠​距​離​攻​撃​は​射​程​無​制​限。
@@ -14592,7 +14592,7 @@ Na primeira vez que seus [img:hp] PV acabam, cada gato inimigo obtém +10 de [im
 戦​い​に​加​わっ​た​後：
 必​中​で、​ユニット​を​引​き​裂​い​て​破​壊​す​る​近​接​攻​撃​を​持​つ。
 遠​く​の​ターゲット​を​優​先​す​る。
-近​接​攻​撃​し​て​き​た​相​手​に、​近​接​攻​撃​で​反​撃​す​る。
+近​接​攻​撃​し​て​き​た​相​手​に、​ノックバック3を​持​つ​近​接​攻​撃​で​反​撃​す​る。
 毎​ターン、​可​能​な​ら​隣​接​す​る​ユニット​を​引​き​裂​く。​で​き​な​け​れ​ば​撃​つ。​そ​の​後​移​動​す​る。
 [img:hp] 体​力​が​初​め​て​尽​き​る​と、​す​べ​て​の​敵​ネコ​が [img:status:128] アドレナリン​を+10ゲット​す​る。​そ​の​後、​肉​塊​と​なっ​て​戦​い​続​け​る。
 [s:.7](Ich bin hier, um diese Katzen zu töten und die Kontrolle über diese wertlose Dimension zu übernehmen! Unter Hitlers Herrschaft werden alle Katzen sterben!!)[/s]","它​的​远​程​攻​击​范​围​无​限。
@@ -14609,7 +14609,7 @@ Na primeira vez que seus [img:hp] PV acabam, cada gato inimigo obtém +10 de [im
 加​入​战​斗​后：
 拥​有​一​种​不​会​落​空​的​近​身​攻​击，​把​单​位​撕​成​碎​片，​将​其​摧​毁。
 优​先​攻​击​远​处​的​目​标。
-用​【近​身​攻​击】​反​击​近​身​攻​击​者。
+用​近​身​攻​击​反​击​近​身​攻​击​者，​击​退3格。
 每​个​回​合，​如​果​可​以，​它​会​撕​碎​一​个​相​邻​单​位。​否​则​就​射​击。​然​后​移​动。
 它​的[img:hp]生​命​第​一​次​耗​尽​时，​每​只​敌​方​猫​获​得[img:status:128]【肾​上​腺​素】+10。​然​后​它​会​变​成​一​摊​肉​泥​继​续​战​斗。
 [s:.7](Ich bin hier, um diese Katzen zu töten und die Kontrolle über diese wertlose Dimension zu übernehmen! Unter Hitlers Herrschaft werden alle Katzen sterben!!)[/s]"

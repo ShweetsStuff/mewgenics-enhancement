@@ -286,7 +286,9 @@ void MapTooltips::update(uintptr_t mapScreen)
     }
     isPressHandled = isPressed;
 
+    // A boss corpse node still showing the living boss reads like the Butch quest home, with the boss's own text.
     auto type = node ? *(int*)(node + NODE_TYPE_OFFSET) : 0;
+    if (node && is_node_disabled(node) && is_corpse_art(node)) type = NODE_TYPE_HOME;
     auto stem = type >= 0 && type < NODE_TYPE_COUNT ? NODE_KEYS[type] : nullptr;
     char levelStem[KEY_LENGTH_MAX];
     auto isLevelText = stem && (type != NODE_TYPE_HOME || is_node_disabled(node)) && level_stem_build(levelStem, stem, node);

@@ -1,0 +1,6 @@
+FightersPoppet { keyword_tooltips.overwrite { FreeSpell 1 } }
+HuntersPoppet { keyword_tooltips.overwrite { Quivered 1 } }
+TinkerersPoppet { keyword_tooltips.overwrite { AllStatsUp 1 } }
+NecromancersPoppet { keyword_tooltips.overwrite { FreeSpell 1 } }
+ButchsBlade { keyword_tooltips.overwrite { Bruise 1 Bleed 1 } }
+StrayBladder { keyword_tooltips.overwrite { Poison 1 } }

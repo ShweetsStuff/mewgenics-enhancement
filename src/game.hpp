@@ -37,6 +37,13 @@ struct Matrix
     float y;
 };
 
+// A scene's components of one type: every component whose class chain holds that type.
+struct ComponentList
+{
+    uintptr_t* components;
+    uint32_t count;
+};
+
 // Runs once a tooltip's clip exists, with its renderer and the data handed to game::tooltip_callback_set.
 using TooltipRun = void (*)(uintptr_t renderer, const char* data);
 
@@ -107,4 +114,5 @@ namespace game
     void text_set(uintptr_t textBox, const char* key);
     uintptr_t renderer_add(uintptr_t scene, uintptr_t entity, const char* symbol);
     uint8_t* rng_get();
+    ComponentList components_get(uintptr_t scene, uint64_t type);
 }

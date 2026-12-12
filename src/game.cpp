@@ -34,6 +34,10 @@ namespace game
     constexpr int COMPONENT_UPDATE_SLOT = 10;
     constexpr char ABILITY_TOOLTIP_RTTI[] = ".?AVAbilityTooltip@glaiel@@";
     constexpr uintptr_t COMPONENT_ENTITY_OFFSET = 0x18;
+    constexpr uintptr_t SCENE_TYPE_LISTS_OFFSET = 0x18;
+    constexpr uintptr_t TYPE_LIST_SIZE = 0x10;
+    constexpr uintptr_t TYPE_LIST_COUNT_OFFSET = 0x4;
+    constexpr uintptr_t TYPE_LIST_DATA_OFFSET = 0x8;
     constexpr uintptr_t GON_TYPE_OFFSET = 0xa8;
     constexpr uintptr_t GON_TEXT_OFFSET = 0x68;
     constexpr int GON_TYPE_STRING = 1;
@@ -396,6 +400,15 @@ namespace game
     {
         auto tlsSlots = (uintptr_t*)__readgsqword(TEB_TLS_OFFSET);
         return (uint8_t*)(tlsSlots[0] + RNG_TLS_OFFSET);
+    }
+
+    ComponentList components_get(uintptr_t scene, uint64_t type)
+    {
+        auto lists = *(uintptr_t*)(scene + SCENE_TYPE_LISTS_OFFSET);
+        if (!lists || type >= *(uint64_t*)(lists - sizeof(uint64_t))) return {};
+
+        auto list = lists + type * TYPE_LIST_SIZE;
+        return { *(uintptr_t**)(list + TYPE_LIST_DATA_OFFSET), *(uint32_t*)(list + TYPE_LIST_COUNT_OFFSET) };
     }
 
     uintptr_t director_get()

@@ -1,0 +1,2 @@
+ButchsTshirt { keyword_tooltips.overwrite { Bruise 1 } }
+TanksAmulet { keyword_tooltips.overwrite { AbilityTooltip ToadJump_BasicMove } }

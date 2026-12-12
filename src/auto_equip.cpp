@@ -47,6 +47,7 @@ constexpr int OWNER_GET_CALL = 2;
 constexpr int LAYOUT_CALL = 2;
 constexpr int CAT_GET_CALL = 0;
 constexpr int SLOT_LOCKED_CALL = 3;
+constexpr int LOC_BACKPACK = 0;
 constexpr int LOC_STORAGE = 1;
 constexpr int64_t OWNER_STORAGE = -1;
 constexpr int64_t UID_EMPTY = -1;
@@ -115,6 +116,12 @@ using OwnerGet = int64_t (*)(uintptr_t screen, int64_t uid);
 using CatGet = uintptr_t (*)(uintptr_t cats, int64_t id);
 using SlotLocked = bool (*)(uintptr_t cat, int slot);
 
+enum class FillMode
+{
+    EMPTY_SLOTS,
+    ALL_SLOTS
+};
+
 // What a cat brings: per-stat weights and the keywords its abilities, passives and collar name, each with a weight.
 struct Kit
 {
@@ -148,12 +155,14 @@ struct Loadout
 };
 
 // The builds already shown to a cat, so each press on the same cat wearing the last one gives a different build.
+// A first press on a cat only fills its empty slots.
 struct Cycle
 {
     int64_t builds[BUILDS_MAX][SLOT_COUNT];
     int64_t worn[SLOT_COUNT];
     int64_t catId;
     int buildCount;
+    FillMode mode;
 };
 
 struct Button
@@ -319,22 +328,32 @@ static void slot_offer(Slot& slot, const Candidate& candidate)
     if (worst->score < candidate.score) *worst = candidate;
 }
 
-// Fills the slots from the cat's own items and storage. A locked slot, or one holding something auto equip never picks, keeps
-// only what it holds.
+static void worn_get(uintptr_t cat, int64_t* uids)
+{
+    for (int slot = 0; slot < SLOT_COUNT; slot++)
+    {
+        auto equipment = cat + CAT_EQUIPMENT_OFFSET + slot * EQUIPMENT_SIZE;
+        uids[slot] = *game::text_get(*(MsvcString*)(equipment + EQUIPMENT_KEY_OFFSET)) ? *(int64_t*)equipment : UID_EMPTY;
+    }
+}
+
+// Fills the slots from the cat's own items and the screen's storage or backpack. A locked slot, one holding something auto equip
+// never picks, or any filled slot when only empty ones are filled, keeps only what it holds.
 static void slots_fill(uintptr_t screen, uintptr_t cat, const Kit& kit, uintptr_t synergy, int partyCount)
 {
     auto items = game::database_get() + DATABASE_ITEMS_OFFSET;
     bool isFixed[SLOT_COUNT];
+    int64_t worn[SLOT_COUNT];
+    worn_get(cat, worn);
 
     for (int slot = 0; slot < SLOT_COUNT; slot++)
     {
         auto equipment = cat + CAT_EQUIPMENT_OFFSET + slot * EQUIPMENT_SIZE;
         auto key = game::text_get(*(MsvcString*)(equipment + EQUIPMENT_KEY_OFFSET));
-        auto uid = *key ? *(int64_t*)equipment : UID_EMPTY;
-        auto item = uid == UID_EMPTY ? 0 : game::gon_child(items, key);
-        slots[slot] = { .currentUid = uid };
-        isFixed[slot] = is_slot_locked(cat, slot) || (item && item_slot_get(item, key, kit) != slot);
-        if (isFixed[slot] && item) slots[slot].candidates[slots[slot].count++] = candidate_build(uid, item, key, kit, synergy, 0);
+        auto item = worn[slot] == UID_EMPTY ? 0 : game::gon_child(items, key);
+        slots[slot] = { .currentUid = worn[slot] };
+        isFixed[slot] = is_slot_locked(cat, slot) || (item && (cycle.mode == FillMode::EMPTY_SLOTS || item_slot_get(item, key, kit) != slot));
+        if (isFixed[slot] && item) slots[slot].candidates[slots[slot].count++] = candidate_build(worn[slot], item, key, kit, synergy, 0);
     }
 
     owners_refresh(screen);
@@ -447,8 +466,8 @@ static const Loadout& build_pick(int count, const int64_t* worn)
     return loadouts[0];
 }
 
-// Equips the best build, or the next different one when the cat still wears the build this applied last.
-// Returns the first slot it changed, or -1.
+// Fills the cat's empty slots, then equips the best build, then the next different one each time the cat still wears the
+// build this applied last. Returns the first slot it changed, or -1.
 static int loadout_apply(uintptr_t screen)
 {
     auto catId = *(int64_t*)(screen + SCREEN_CAT_ID_OFFSET);
@@ -456,14 +475,23 @@ static int loadout_apply(uintptr_t screen)
     auto cat = director ? cat_get(*(uintptr_t*)(director + DIRECTOR_CATS_OFFSET), catId) : 0;
     if (!cat) return -1;
 
+    int64_t worn[SLOT_COUNT];
+    worn_get(cat, worn);
+    auto isRepeat = cycle.catId == catId && std::equal(worn, worn + SLOT_COUNT, cycle.worn);
+    if (!isRepeat || cycle.mode == FillMode::EMPTY_SLOTS) cycle = { .catId = catId, .mode = isRepeat ? FillMode::ALL_SLOTS : FillMode::EMPTY_SLOTS };
+
     auto synergy = game::gon_file_load(SYNERGY_FILE);
     auto kit = kit_load(cat, catId, synergy);
-    slots_fill(screen, cat, kit, synergy, party_load(director, catId, synergy));
-    auto count = loadouts_rank();
+    auto partyCount = party_load(director, catId, synergy);
+    slots_fill(screen, cat, kit, synergy, partyCount);
+    auto isAnyFillable = std::any_of(slots, slots + SLOT_COUNT, [](auto& slot) { return slot.currentUid == UID_EMPTY && slot.count; });
+    if (cycle.mode == FillMode::EMPTY_SLOTS && !isAnyFillable)
+    {
+        cycle.mode = FillMode::ALL_SLOTS;
+        slots_fill(screen, cat, kit, synergy, partyCount);
+    }
 
-    int64_t worn[SLOT_COUNT];
-    for (int slot = 0; slot < SLOT_COUNT; slot++) worn[slot] = slots[slot].currentUid;
-    if (cycle.catId != catId || !std::equal(worn, worn + SLOT_COUNT, cycle.worn)) cycle = { .catId = catId };
+    auto count = loadouts_rank();
 
     auto& loadout = build_pick(count, worn);
     auto loc = *(int*)(screen + SCREEN_LOC_OFFSET);
@@ -482,11 +510,7 @@ static int loadout_apply(uintptr_t screen)
 
     layout(screen);
     if (cycle.buildCount < BUILDS_MAX) std::copy(uids, uids + SLOT_COUNT, cycle.builds[cycle.buildCount++]);
-    for (int slot = 0; slot < SLOT_COUNT; slot++)
-    {
-        auto equipment = cat + CAT_EQUIPMENT_OFFSET + slot * EQUIPMENT_SIZE;
-        cycle.worn[slot] = *game::text_get(*(MsvcString*)(equipment + EQUIPMENT_KEY_OFFSET)) ? *(int64_t*)equipment : UID_EMPTY;
-    }
+    worn_get(cat, cycle.worn);
 
     logger.write("auto_equip: cat %lld, build %d, score %d of best %d, %d loadouts", (long long)catId, cycle.buildCount, loadout.score,
         loadouts[0].score, count);
@@ -515,7 +539,8 @@ static void button_create(uintptr_t screen, uintptr_t root)
 
 static void button_update(uintptr_t screen)
 {
-    auto isShown = *(int*)(screen + SCREEN_LOC_OFFSET) == LOC_STORAGE && !*(uint8_t*)(screen + SCREEN_READ_ONLY_OFFSET);
+    auto loc = *(int*)(screen + SCREEN_LOC_OFFSET);
+    auto isShown = (loc == LOC_BACKPACK || loc == LOC_STORAGE) && !*(uint8_t*)(screen + SCREEN_READ_ONLY_OFFSET);
     auto panel = *(uintptr_t*)(screen + SCREEN_PANEL_OFFSET);
     auto renderer = panel ? *(uintptr_t*)(panel + PANEL_RENDERER_OFFSET) : 0;
     auto root = renderer ? *(uintptr_t*)(renderer + RENDERER_ROOT_OFFSET) : 0;
