@@ -4,6 +4,14 @@
 
 An enhancement mod for *Mewgenics*. This mod is intended to be a grouped address for a lot of issues with the game which I've had, without infringing on any (major) game balance or broader design decisions. Some of these are addressed by other mods, but I wanted an experience that feels very faithful to the game's presentation and doesn't stick out as an obvious modded addition.
 
+### Quick ramble: "quality of life"
+
+Some might disparage a mod like this and say, "oh, quality of life? That just means you HATE a game and want to sand off all the edges, conflict and design the game has". Truthfully, this mod does do quite a bit in likely diminishing intentional design: the chaos of the house, decorating it, breeding cats, the invisible traps, etc.
+
+In a way, YES, actually! I am completely okay with mods that claim to be "quality of life". Video games are meant to be fun for the user. A player might find a lot of fun in a specific aspect of a game; for Mewgenics, I'm a player who loves the adventuring part of the game most, because that's where the richest, most complex part of it is. Can you blame for wanting to enjoy that part of the game for my playtime instead of the flavorful-yet-rather-irksome part of the house gameplay, or all the animations which were nice at first and a little bothersome to see for the 297th time? 
+
+Maybe "quality of life" isn't the best term to paint a mod like this, but it's what's stuck for it. A mod exists like this to emphasize parts of the game a player enjoys the most. Maybe someone will understand what I mean.
+
 ### Clarification
 This mod was developed with the assistance of a large language model.
 
@@ -49,14 +57,16 @@ Every feature can be turned off in `settings.ini` (see [Settings](#settings)).
 ![House Zoom](screenshots/house.png)
 
 ### House
-- **Cat selection:** Drag a box over cats in the house to select them, or Ctrl click cats one by one. Pick up any selected cat to carry them all as a bundle. Drop the bundle on the adventure box to fill it with the first cats of the selection, or on the pipe to shove them all down it and send them to the NPC you pick. Cats that NPC does not want come back out.
-- **Furniture menu:** Grows like the inventory grid. When your furniture no longer fits one page, the menu adds columns and shrinks its icons until it does. Its sort buttons show what they sort by, and in which order, when hovered. The stat sort button also sorts lowest first.
-- **Furniture editing:** Right click a placed piece to store it, along with everything stacked on it. Drag a box over placed furniture to select it, then drag any selected piece to move them all, or right click one to store them all. Placed furniture is hovered and clicked only on its own grid cells, not from a cell away.
-- **Auto furnish:** An *Auto Furnish* button on the furniture menu empties a room you pick and packs it with stored furniture. Five stat buttons beside it each set a stat to favour high, to keep low (nothing that raises it), or to leave alone.
+- **Cat selection:** You can now multiselect cats by either drawing a box (with left click) or Ctrl + clicking them. This also extends to piping them. NPCs will be able to take multiple cats at once now (with new animations)! 
+- **Furniture editing:** You can now multiselect furniture and move it around in bulk! Right click a placed piece to bring it instantly back into storage!
+- **Furniture menu:** Your collection of furniture expands like the inventory does rather than being limited to showing 21 at a time.
+- **Auto furnish:** Automatically optimize a house's room with this feature. Choose which stats you'd like the room to optimize (Comfort, Stimulation, Appeal, Health, and Mutation), hit Auto Furnish, then click a room. You can choose to prioritize high stats, low stats (negative), or neutral (don't care).
 
 ![Cat Selection](screenshots/cat_select.png)
 
 ![Cats Down the Pipe](screenshots/cat_pipe.png)
+
+![Wee](screenshots/pipe_stuff_5.gif)
 
 ![Auto Furnish](screenshots/auto_furnish.png)
 
