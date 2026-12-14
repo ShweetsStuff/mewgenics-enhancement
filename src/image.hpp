@@ -18,6 +18,7 @@ public:
     uintptr_t string_find(const char* text);
     uintptr_t function_find(const char* anchorText, const char* callerAnchorText = nullptr);
     uintptr_t function_find_immediate(const char* immediateText, const char* callerAnchorText);
+    uintptr_t function_find_code(const char* codeText);
     uintptr_t immediate_find_in(const char* immediateText, void* function);
     uintptr_t function_find_calling(const char* anchorText, uintptr_t callee);
     uintptr_t function_find_containing(uintptr_t address);
@@ -29,6 +30,7 @@ public:
     uintptr_t global_store_find(uintptr_t function);
     uintptr_t call_find(uintptr_t at, CallSide side, int index = 0);
     uintptr_t call_site_find(uintptr_t function, uintptr_t target);
+    uintptr_t jump_find(uintptr_t from);
     uintptr_t lea_rcx_find(uintptr_t from);
     uintptr_t callee_common_find(uintptr_t function, const char* anchorText);
     const char* rtti_name_get(uintptr_t object);

@@ -1,0 +1,3 @@
+// Own tooltip keys for units that share a vanilla description key but fight differently.
+PyrophinaFamiliar { graphics { tooltip "MOD_ENEMY_PYROPHINAFRIENDLY_DESC" } }
+ZaratanaFamiliar { graphics { tooltip "MOD_ENEMY_ZARATANAFRIENDLY_DESC" } }

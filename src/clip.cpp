@@ -1,8 +1,10 @@
 #include "clip.hpp"
 #include <algorithm>
+#include "game.hpp"
 #include "image.hpp"
 #include "log.hpp"
 
+#include <cstring>
 namespace clip
 {
     constexpr int DISPLAY_TYPE_SLOT = 0;
@@ -24,6 +26,7 @@ namespace clip
     constexpr int HOLD_FRAMES_MIN = 30;
     constexpr uintptr_t PLAY_FLAGS_OFFSET = 0x9;
     constexpr uintptr_t TIMELINE_LABEL_LIST_OFFSET = 0x28;
+    constexpr uintptr_t LABEL_NODE_NAME_OFFSET = 0x10;
     constexpr uintptr_t LABEL_NODE_FRAME_OFFSET = 0x30;
     constexpr uint8_t IS_PLAYING_BIT = 0x2;
 
@@ -48,6 +51,21 @@ namespace clip
     void go_to(uintptr_t movieClip, int frame)
     {
         if (goto_frame) goto_frame(movieClip, frame);
+    }
+
+    // Plays a clip from one of its labels, as ActionScript's gotoAndPlay does. A clip without the label is left alone.
+    void play(uintptr_t movieClip, const char* label)
+    {
+        auto head = *(uintptr_t*)(*(uintptr_t*)(movieClip + TIMELINE_OFFSET) + TIMELINE_LABEL_LIST_OFFSET);
+
+        for (auto node = head ? *(uintptr_t*)head : 0; node && node != head; node = *(uintptr_t*)node)
+        {
+            if (strcmp(game::text_get(*(MsvcString*)(node + LABEL_NODE_NAME_OFFSET)), label)) continue;
+
+            go_to(movieClip, *(int*)(node + LABEL_NODE_FRAME_OFFSET));
+            *(uint8_t*)(movieClip + PLAY_FLAGS_OFFSET) |= IS_PLAYING_BIT;
+            return;
+        }
     }
 
     uintptr_t from_renderer(uintptr_t renderer)

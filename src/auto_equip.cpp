@@ -19,6 +19,7 @@ constexpr char LAYOUT_ANCHOR[] = "InventoryLockOverlay";
 constexpr char SYNERGY_FILE[] = "data/auto_equip.gon";
 constexpr char BUTTON_SYMBOL[] = "AutoEquipButton";
 constexpr char BUTTON_NAME[] = "auto_equip";
+constexpr char SORT_BUTTON_NAME[] = "sort_abc";
 constexpr char TOOLTIP_ID[] = "auto_equip";
 constexpr char TOOLTIP_CLIP[] = "ObjectTooltip";
 constexpr char TOOLTIP_TITLE_FIELD[] = "itemname";
@@ -517,13 +518,19 @@ static int loadout_apply(uintptr_t screen)
     return changedSlot;
 }
 
-static bool is_child_of(uintptr_t root, uintptr_t object)
+// A direct child of the panel by instance name, or 0.
+static uintptr_t child_find(uintptr_t root, const char* name)
 {
     auto children = game::children_get(root);
     for (uint32_t i = 0; i < *(uint32_t*)(root + CONTAINER_COUNT_OFFSET); i++)
-        if (children[i] == object) return true;
+    {
+        if (!children[i]) continue;
 
-    return false;
+        auto childName = *(const char**)(children[i] + DISPLAY_NAME_OFFSET);
+        if (childName && !strcmp(childName, name)) return children[i];
+    }
+
+    return 0;
 }
 
 // Puts the button on the screen's panel once per screen.
@@ -546,8 +553,17 @@ static void button_update(uintptr_t screen)
     auto root = renderer ? *(uintptr_t*)(renderer + RENDERER_ROOT_OFFSET) : 0;
     if (!isShown || !root) return;
 
-    if (button.screen != screen || button.root != root || !is_child_of(root, button.object)) button_create(screen, root);
+    if (button.screen != screen || button.root != root || child_find(root, BUTTON_NAME) != button.object) button_create(screen, root);
     if (!button.object) return;
+
+    if (!game::is_visible(child_find(root, SORT_BUTTON_NAME)))
+    {
+        game::display_hide(button.object);
+        button.isHovered = false;
+        return;
+    }
+
+    game::display_show(button.object);
 
     auto isHovered = game::is_child_hovered(renderer, BUTTON_NAME);
     if (isHovered && !button.isHovered) game::sound_play(renderer, HOVER_SOUND);

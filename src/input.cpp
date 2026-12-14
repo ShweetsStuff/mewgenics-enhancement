@@ -72,9 +72,14 @@ namespace input
         return processId == GetCurrentProcessId();
     }
 
+    bool is_key_held(int key)
+    {
+        return is_focused() && (GetAsyncKeyState(key) & KEY_DOWN_BIT);
+    }
+
     bool is_mouse_held()
     {
-        return is_focused() && (GetAsyncKeyState(VK_LBUTTON) & KEY_DOWN_BIT);
+        return is_key_held(VK_LBUTTON);
     }
 
     void frame_begin()

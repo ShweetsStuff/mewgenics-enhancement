@@ -23,6 +23,7 @@ constexpr char OBJECT_FIELD[] = "object";
 constexpr char GRAPHICS_FIELD[] = "graphics";
 constexpr char OVERRIDE_PORTRAIT_FIELD[] = "override_portrait";
 constexpr char MOVIECLIP_FIELD[] = "movieclip";
+constexpr char CUSTOM_CAT_FIELD[] = "custom_cat_data";
 constexpr char PROPERTIES_FIELD[] = "properties";
 constexpr char FACTION_FIELD[] = "faction";
 constexpr char TYPE_FIELD[] = "type";
@@ -289,7 +290,8 @@ static void character_add(uintptr_t characters, const char* object, bool isOptio
     auto champion = game::gon_text(game::gon_child(properties, CHAMPION_FIELD));
     auto graphics = game::gon_child(character, GRAPHICS_FIELD);
     auto portrait = game::gon_text(game::gon_child(graphics, OVERRIDE_PORTRAIT_FIELD));
-    auto clip = game::gon_text(game::gon_child(graphics, MOVIECLIP_FIELD));
+    auto cat = game::gon_text(game::gon_child(graphics, CUSTOM_CAT_FIELD));
+    auto clip = cat ? cat : game::gon_text(game::gon_child(graphics, MOVIECLIP_FIELD));
     auto isSmall = type && (!strcmp(type, TYPE_SMALL) || !strcmp(type, TYPE_OBJECT));
     auto isBoss = type && !strcmp(type, TYPE_BOSS);
 
@@ -371,6 +373,7 @@ static void string_clip(uintptr_t card, const TagStyle& style)
 }
 
 // Portraits are named after the unit key, or after its movieclip for units sharing another unit's art (BrainDrain is MindFetus).
+// Cats take their custom cat's name instead of the movieclip (StacyMutant is Stacy2p0).
 static uintptr_t portrait_create(const Enemy& enemy)
 {
     char symbol[NAME_LENGTH_MAX * 2];

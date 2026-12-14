@@ -1,0 +1,2 @@
+// Own tooltip keys for units that share a vanilla description key but fight differently.
+OrganZodiac { graphics { tooltip "MOD_ENEMY_ORGANZODIAC_DESC" } }

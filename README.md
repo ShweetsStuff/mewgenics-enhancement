@@ -16,15 +16,19 @@ Every feature can be turned off in `settings.ini` (see [Settings](#settings)).
 - **Steven:** Dialogue reduced heavily.
 - **Auto equip:** An *Auto Equip* button in the inventory, before and during a run, equips the shown cat from storage or the backpack, weighing each item's stats, rarity and passives against the cat's collar, stats and abilities, plus item sets. It fills empty slots first. Press it again to swap everything, and again for the next best selection. Quest items, consumables, cursed items and the Fancy Bow are left alone.
 
+![Auto Equip](screenshots/auto_equip.png)
+
 ### Clarity
 **English, Español, Français, Deutsch, Italiano, Português (Brasil), Русский, 한국어, 日本語, 简体中文 OK!**
 
 - **Map tooltips:** Every world map node has a title and description upon hover. I wrote these myself, hopefully they slot in nicely!
-- **Battle preview:** Click (or right click) on a battle node to preview the encounter. The game isn't deterministic on run start, so this might not always be accurate.
+- **Battle preview:** Hover over a battle node to see portraits of its enemies. Click (or right click) on it to preview the encounter. The game isn't deterministic on run start, so this might not always be accurate.
 - **Event outcomes:** Hover over an option in an event to preview its outcomes and chances.
 - **Rewritten descriptions:** All enemy, item, and ability descriptions have been touched up to be far more detailed. There's a new icon set .swf borrowing from the game's to visually depict descriptions better. Flavor text is preserved when present, so it's not overly clerical. These can be extremely overzealous, but this IS a strategy game, so the more information the better, yeah? 
-- **Upgrade tooltips:** Hovering over an ability will also preview its upgraded version.
+- **Upgrade tooltips:** Hovering over an ability will also preview its upgraded version. Items that grant an upgraded passive show both the passive and its upgrade. A cat's mutation tooltips also explain the keywords they mention.
 - **Item sets:** item tooltips show each set the item belongs to and how far the cat is to getting them (i.e., `Medical Set (0/3)`).
+
+![Battle Portraits](screenshots/preview_hover.png)
 
 ![Battle Preview](screenshots/preview.png)
 
@@ -43,6 +47,18 @@ Every feature can be turned off in `settings.ini` (see [Settings](#settings)).
 ![Map Zoom](screenshots/map.png)
 
 ![House Zoom](screenshots/house.png)
+
+### House
+- **Cat selection:** Drag a box over cats in the house to select them, or Ctrl click cats one by one. Pick up any selected cat to carry them all as a bundle. Drop the bundle on the adventure box to fill it with the first cats of the selection, or on the pipe to shove them all down it and send them to the NPC you pick. Cats that NPC does not want come back out.
+- **Furniture menu:** Grows like the inventory grid. When your furniture no longer fits one page, the menu adds columns and shrinks its icons until it does. Its sort buttons show what they sort by, and in which order, when hovered. The stat sort button also sorts lowest first.
+- **Furniture editing:** Right click a placed piece to store it, along with everything stacked on it. Drag a box over placed furniture to select it, then drag any selected piece to move them all, or right click one to store them all. Placed furniture is hovered and clicked only on its own grid cells, not from a cell away.
+- **Auto furnish:** An *Auto Furnish* button on the furniture menu empties a room you pick and packs it with stored furniture. Five stat buttons beside it each set a stat to favour high, to keep low (nothing that raises it), or to leave alone.
+
+![Cat Selection](screenshots/cat_select.png)
+
+![Cats Down the Pipe](screenshots/cat_pipe.png)
+
+![Auto Furnish](screenshots/auto_furnish.png)
 
 ### Battles
 - **Manual unit pathing:** You can now manually draw a cat's path rather than it being determined by the game's algorithm (this behavior is still in the game).
@@ -69,6 +85,14 @@ Every feature can be turned off in `settings.ini` (see [Settings](#settings)).
 | `auto_equip` | Auto Equip button in the inventory |
 | `map_camera` | World map zoom and pan |
 | `house_camera` | House zoom and pan |
+| `furniture_grid` | Furniture menu grows to fit |
+| `furniture_sort_tooltips` | Tooltips on the furniture menu's sort buttons |
+| `furniture_store` | Right click stores placed furniture |
+| `furniture_select` | Box select to move or store furniture together |
+| `furniture_click_exact` | Furniture is clicked only on its own cells |
+| `furniture_sort_lowest` | Stat sort button also sorts lowest first |
+| `furniture_furnish` | Auto Furnish button refurnishes a room by its stat buttons |
+| `cat_select` | Box select and Ctrl click cats to carry them together |
 | `map_tooltips` | World map node tooltips |
 | `battle_preview` | Enemy portraits in battle node tooltips |
 | `encounter_preview` | Right click preview of a battle |

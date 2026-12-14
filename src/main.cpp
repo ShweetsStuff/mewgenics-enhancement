@@ -1,16 +1,20 @@
 #include "auto_continue.hpp"
 #include "auto_equip.hpp"
+#include "cat_select.hpp"
 #include "clip.hpp"
 #include "crash.hpp"
 #include "dialogue_skip.hpp"
 #include "encounter_preview.hpp"
 #include "frame.hpp"
 #include "free_camera.hpp"
+#include "furniture_edit.hpp"
+#include "furniture_grid.hpp"
 #include "image.hpp"
 #include "input.hpp"
 #include "item_sets.hpp"
 #include "log.hpp"
 #include "game.hpp"
+#include "house_select.hpp"
 #include "map_screen.hpp"
 #include "path_drawing.hpp"
 #include "sequences.hpp"
@@ -65,6 +69,10 @@ BOOL WINAPI DllMain(HMODULE module, DWORD reason, LPVOID)
     itemSets.load();
     upgradeTooltips.load();
     autoEquip.load();
+    furnitureGrid.load();
+    house_select::load();
+    furnitureEdit.load();
+    catSelect.load(directory);
 
     logger.write("hooks enabled: %s", MH_StatusToString(MH_EnableHook(MH_ALL_HOOKS)));
     return TRUE;

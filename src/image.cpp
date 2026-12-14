@@ -188,6 +188,18 @@ uintptr_t Image::call_site_find(uintptr_t function, uintptr_t target)
     return 0;
 }
 
+// The target of the first near jump after an address, inside its function. A tail call ends a function this way.
+uintptr_t Image::jump_find(uintptr_t from)
+{
+    constexpr uint8_t JUMP_OPCODE = 0xe9;
+    auto bounds = function_bounds_get(from);
+
+    for (auto jump = from + 1; jump + CALL_LENGTH <= bounds.end; jump++)
+        if (*(uint8_t*)jump == JUMP_OPCODE) return jump + CALL_LENGTH + *(int32_t*)(jump + 1);
+
+    return 0;
+}
+
 // Finds the one function that a function calls and that some function referencing the anchor string also calls.
 uintptr_t Image::callee_common_find(uintptr_t function, const char* anchorText)
 {
@@ -260,6 +272,17 @@ uintptr_t Image::function_find_immediate(const char* immediateText, const char* 
 
     for (auto at = text.begin; at + IMMEDIATE_LENGTH <= text.end; at++)
         if (!memcmp((void*)at, immediateText, IMMEDIATE_LENGTH) && !is_candidate_added(at, caller, found)) return 0;
+
+    return found;
+}
+
+// Finds the one function holding an 8-byte code sequence.
+uintptr_t Image::function_find_code(const char* codeText)
+{
+    uintptr_t found = 0;
+
+    for (auto at = text.begin; at + IMMEDIATE_LENGTH <= text.end; at++)
+        if (!memcmp((void*)at, codeText, IMMEDIATE_LENGTH) && !is_candidate_added(at, 0, found)) return 0;
 
     return found;
 }

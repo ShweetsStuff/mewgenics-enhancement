@@ -381,12 +381,15 @@ namespace game
     // Puts localized text, markup included, into one of a clip's dynamic text boxes.
     void text_set(uintptr_t textBox, const char* key)
     {
-        if (!text_set_native || !textBox) return;
-
         MsvcString wide;
         wide_localize(wide, key);
-        text_set_native(textBox, &wide, false, true);
+        text_set(textBox, wide);
         wide_destroy(wide);
+    }
+
+    void text_set(uintptr_t textBox, MsvcString& wide)
+    {
+        if (text_set_native && textBox) text_set_native(textBox, &wide, false, true);
     }
 
     // Adds a swf renderer showing a library symbol to an entity. Its root display object sits at +0x80.
@@ -555,6 +558,11 @@ namespace game
     void display_hide(uintptr_t object)
     {
         if (object) *(uint8_t*)(object + DISPLAY_FLAGS_OFFSET) &= ~IS_VISIBLE_BIT;
+    }
+
+    void display_show(uintptr_t object)
+    {
+        if (object) *(uint8_t*)(object + DISPLAY_FLAGS_OFFSET) |= IS_VISIBLE_BIT;
     }
 
     bool is_visible(uintptr_t object)

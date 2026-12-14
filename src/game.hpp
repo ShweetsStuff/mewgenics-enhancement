@@ -88,6 +88,7 @@ namespace game
     bool is_display_ready();
     uintptr_t display_create(const char* symbol);
     void display_hide(uintptr_t object);
+    void display_show(uintptr_t object);
     bool is_visible(uintptr_t object);
     uintptr_t* children_get(uintptr_t container);
     uintptr_t child_get(uintptr_t container, uint32_t depth);
@@ -112,6 +113,7 @@ namespace game
     bool is_child_hovered(uintptr_t renderer, const char* child);
     void cursor_point();
     void text_set(uintptr_t textBox, const char* key);
+    void text_set(uintptr_t textBox, MsvcString& wide);
     uintptr_t renderer_add(uintptr_t scene, uintptr_t entity, const char* symbol);
     uint8_t* rng_get();
     ComponentList components_get(uintptr_t scene, uint64_t type);

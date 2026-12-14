@@ -7,6 +7,7 @@ namespace clip
 {
     void load();
     void go_to(uintptr_t movieClip, int frame);
+    void play(uintptr_t movieClip, const char* label);
     uintptr_t from_renderer(uintptr_t renderer);
     int handoff_frame_find(uintptr_t movieClip);
     int script_frame_next_find(uintptr_t movieClip);

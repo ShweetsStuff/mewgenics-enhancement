@@ -14,6 +14,7 @@ namespace input
 {
     void load();
     void frame_begin();
+    bool is_key_held(int key);
     bool is_mouse_held();
     bool is_button_held(MouseButton button);
     bool is_button_pressed(MouseButton button);

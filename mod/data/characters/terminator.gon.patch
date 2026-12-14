@@ -1,0 +1,11 @@
+// Own tooltip keys for robo-cats, which otherwise show the text of the cat they copy.
+MageCat_Terminator { graphics { tooltip "MOD_ENEMY_TERMINATOR3_MAGE_DESC" } }
+ThiefCat_Terminator { graphics { tooltip "MOD_ENEMY_TERMINATOR3_THIEF_DESC" } }
+MedicCat_Terminator { graphics { tooltip "MOD_ENEMY_TERMINATOR3_CLERIC_DESC" } }
+FighterCat_Terminator { graphics { tooltip "MOD_ENEMY_TERMINATOR3_FIGHTER_DESC" } }
+NecroCat_Terminator { graphics { tooltip "MOD_ENEMY_TERMINATOR3_NECRO_DESC" } }
+TinkererCat_Terminator { graphics { tooltip "MOD_ENEMY_TERMINATOR3_TINKERER_DESC" } }
+ButcherCat_Terminator { graphics { tooltip "MOD_ENEMY_TERMINATOR3_BUTCHER_DESC" } }
+PsychicCat_Terminator { graphics { tooltip "MOD_ENEMY_TERMINATOR3_PSYCHIC_DESC" } }
+MonkCat_Terminator { graphics { tooltip "MOD_ENEMY_TERMINATOR3_MONK_DESC" } }
+JesterCat_Terminator { graphics { tooltip "MOD_ENEMY_TERMINATOR3_JESTER_DESC" } }
