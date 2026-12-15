@@ -16,6 +16,7 @@
 #include "game.hpp"
 #include "house_select.hpp"
 #include "map_screen.hpp"
+#include "mod_data.hpp"
 #include "path_drawing.hpp"
 #include "sequences.hpp"
 #include "settings.hpp"
@@ -55,6 +56,7 @@ BOOL WINAPI DllMain(HMODULE module, DWORD reason, LPVOID)
     clip::load();
     frame.load();
     game::load();
+    modData.load(directory);
     autoContinue.load();
     dialogueSkip.load();
     sequences.load();

@@ -80,7 +80,6 @@ Every feature can be turned off in `settings.ini` (see [Settings](#settings)).
 
 | Key | Feature |
 |---|---|
-| `auto_continue` | Launch straight into the last save |
 | `skip_battle_start` | Click skips the battle intro banners |
 | `skip_battle_end` | Click skips victory and defeat banners |
 | `skip_level_up` | Click skips the level-up transition |
@@ -92,23 +91,26 @@ Every feature can be turned off in `settings.ini` (see [Settings](#settings)).
 | `skip_cutscenes` | Faster cutscene skip and run cutscene skips |
 | `skip_dialogue` | Hold to skip scripted dialogue |
 | `treasure_room` | Faster treasure chests |
+| `steven_dialogue` | Steven's lectures cut to one line |
+| `auto_continue` | Launch straight into the last save |
 | `auto_equip` | Auto Equip button in the inventory |
-| `map_camera` | World map zoom and pan |
-| `house_camera` | House zoom and pan |
-| `furniture_grid` | Furniture menu grows to fit |
-| `furniture_sort_tooltips` | Tooltips on the furniture menu's sort buttons |
-| `furniture_store` | Right click stores placed furniture |
-| `furniture_select` | Box select to move or store furniture together |
-| `furniture_click_exact` | Furniture is clicked only on its own cells |
-| `furniture_sort_lowest` | Stat sort button also sorts lowest first |
-| `furniture_furnish` | Auto Furnish button refurnishes a room by its stat buttons |
-| `cat_select` | Box select and Ctrl click cats to carry them together |
 | `map_tooltips` | World map node tooltips |
 | `battle_preview` | Enemy portraits in battle node tooltips |
 | `encounter_preview` | Right click preview of a battle |
 | `event_odds` | Event outcome chances and results |
-| `item_sets` | Item set progress tooltips |
+| `rewritten_descriptions` | Rewritten descriptions and keyword tooltips |
 | `upgrade_tooltips` | Upgraded ability and passive tooltips |
+| `item_sets` | Item set progress tooltips |
+| `map_camera` | World map zoom and pan |
+| `house_camera` | House zoom and pan |
+| `cat_select` | Box select and Ctrl click cats to carry them together |
+| `furniture_select` | Box select to move or store furniture together |
+| `furniture_store` | Right click stores placed furniture |
+| `furniture_click_exact` | Furniture is clicked only on its own cells |
+| `furniture_grid` | Furniture menu grows to fit |
+| `furniture_sort_tooltips` | Tooltips on the furniture menu's sort buttons |
+| `furniture_sort_lowest` | Stat sort button also sorts lowest first |
+| `furniture_furnish` | Auto Furnish button refurnishes a room by its stat buttons |
 | `path_drawing` | Draw movement paths |
 | `visible_traps` | Enemy traps stay visible |
 | `toadie_tell` | Disguised Toadies give themselves away |

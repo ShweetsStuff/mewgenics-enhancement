@@ -20,7 +20,7 @@ namespace game
     constexpr char BANNER_ANCHOR[] = "CutsceneSkipBanner";
     constexpr char TEXT_SET_ANCHOR[] = "HOUSEBOSS_COUNTDOWN";
     constexpr char GON_LOAD_ANCHOR[] = "data/difficulties.gon";
-    constexpr char LEVEL_INIT_ANCHOR[] = "void __cdecl glaiel::Level::init(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)";
+    constexpr int GON_LOAD_CALL = 1;
     constexpr uintptr_t GON_RESOURCE_ROOT_OFFSET = 0x28;
     constexpr char CURSOR_POINT_MODE[] = "btn_over";
     constexpr char CURSOR_ANCHOR_RTTI[] = ".?AVSaveSelection@glaiel@@";
@@ -209,8 +209,8 @@ namespace game
         symbol_create = portrait ? (SymbolCreate)image.call_find(portrait, CallSide::AFTER, SYMBOL_CREATE_CALL) : nullptr;
         add_child = (AddChild)image.function_find(ADD_CHILD_ANCHOR);
         databaseHolder = characterInit ? (uintptr_t*)image.lea_rcx_find(characterInit) : nullptr;
-        auto gonLoad = image.reference_find_in(GON_LOAD_ANCHOR, (void*)image.function_find(GON_LOAD_ANCHOR, LEVEL_INIT_ANCHOR));
-        gon_load = gonLoad ? (GonLoad)image.call_find(gonLoad, CallSide::AFTER) : nullptr;
+        auto gonLoad = image.reference_find(GON_LOAD_ANCHOR);
+        gon_load = gonLoad ? (GonLoad)image.call_find(gonLoad, CallSide::AFTER, GON_LOAD_CALL) : nullptr;
         resourceManager = gonLoad ? image.lea_rcx_find(gonLoad) : 0;
 
         logger.write("game: strings %p, localize %p, assign %p, sound %p, director %p, show %p, show_sub %p, free %p", (void*)strings,
